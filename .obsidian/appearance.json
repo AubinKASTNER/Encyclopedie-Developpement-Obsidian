@@ -1,0 +1,9 @@
+{
+  "showRibbon": false,
+  "enabledCssSnippets": [
+    "dashboard"
+  ],
+  "cssTheme": "Primary Simplified",
+  "theme": "moonstone",
+  "interfaceFontFamily": "Cascadia Code"
+}
