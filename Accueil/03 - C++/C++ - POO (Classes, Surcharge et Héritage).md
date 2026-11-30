@@ -188,8 +188,8 @@ Si la classe mère n'a pas `virtual ~Date()`, faire `delete ptrDate;` sur une `D
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
-- [[CSharp - Héritage, Polymorphisme et Interfaces]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - Héritage, Polymorphisme et Interfaces]]
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture

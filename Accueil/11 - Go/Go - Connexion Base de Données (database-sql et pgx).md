@@ -20,7 +20,7 @@ projets_bts: []
 # 🐹 Go — Connexion Base de Données (`database/sql` et `pgx`)
 
 > [!info] Pourquoi du comment
-> Comme PDO en [[PHP - Connexion Base de Données (PDO et mysqli)|PHP]] ou ADO.NET en [[CSharp - Connexion Base de Données (ADO.NET)|C#]], Go fournit une interface standard intégrée — **`database/sql`** — qui unifie l'accès à tous les SGBD (PostgreSQL, MySQL/MariaDB, SQLite, SQL Server).
+> Comme PDO en [[PHP - Connexion Base de Données (PDO et mysqli)|PHP]] ou ADO.NET en [[C♯ - Connexion Base de Données (ADO.NET)|C#]], Go fournit une interface standard intégrée — **`database/sql`** — qui unifie l'accès à tous les SGBD (PostgreSQL, MySQL/MariaDB, SQLite, SQL Server).
 >
 > La particularité de Go : un objet `*sql.DB` n'est **pas** une connexion unique, mais déjà un **pool de connexions thread-safe** prêt à gérer des centaines de goroutines simultanées !
 
@@ -221,7 +221,7 @@ func TransfererSolde(ctx context.Context, db *sql.DB, sourceID, cibleID int, mon
 - [[Go - Serveurs HTTP, API REST et JSON]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
 > [[Go - Interfaces, Génériques et Architecture par Packages|← Interfaces & Packages]] [[_Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP & JSON →]]

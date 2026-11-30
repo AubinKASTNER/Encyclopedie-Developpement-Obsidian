@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Bases, Variables et Console"
 categorie: Fondamentaux
 niveau: Fondamental
 tags:
@@ -18,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Conditions et Boucles|Conditions & Boucles →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|Conditions & Boucles →]]
 
 # C# — Bases, Variables et Console
 
@@ -178,12 +180,12 @@ double pourcentage = alea.NextDouble();   // Flottant entre 0.0 inclus et 1.0 ex
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Conditions et Boucles]]
-- [[CSharp - Dates, Exceptions et Fichiers]]
+- [[C♯ - Conditions et Boucles]]
+- [[C♯ - Dates, Exceptions et Fichiers]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
-> [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - Conditions et Boucles|Conditions & Boucles →]]
+> [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Conditions et Boucles|Conditions & Boucles →]]

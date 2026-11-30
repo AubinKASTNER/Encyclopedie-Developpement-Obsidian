@@ -22,7 +22,7 @@ projets_bts:
 > Au-delà du typage de variables et de classes, TypeScript dispose d'un véritable **langage de programmation au niveau des types**. Combiné à une architecture modulaire propre et à des tests unitaires automatisés (**Vitest**), il permet de rendre des catégories entières de bugs littéralement impossibles à compiler.
 
 > [!example] Passerelle avec tes acquis BTS
-> Si tu découvres aussi [[_Index Rust]], les **unions discriminées** de TypeScript sont l'équivalent direct des `enum` algébriques de Rust (`Result`, `Option`). Quant aux **décorateurs**, ils jouent un rôle très proche des attributs `[Authorize]` ou `[HttpGet]` de [[_Index CSharp|C#]].
+> Si tu découvres aussi [[_Index Rust]], les **unions discriminées** de TypeScript sont l'équivalent direct des `enum` algébriques de Rust (`Result`, `Option`). Quant aux **décorateurs**, ils jouent un rôle très proche des attributs `[Authorize]` ou `[HttpGet]` de [[_Index C♯|C#]].
 
 ---
 
@@ -242,7 +242,7 @@ describe("calculerNotePourcentage", () => {
 - [[_Index TypeScript]]
 - [[TS - Génériques, Type Narrowing et Types Utilitaires]]
 - [[_Index Rust]]
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[_Index Go]]
 
 > [!nav] Continuer la lecture

@@ -22,7 +22,7 @@ projets_bts:
 > Dès qu'un projet dépasse quelques dizaines de lignes, manipuler des objets anonymes sans contrat devient source d'erreurs. TypeScript propose les **`interface`**, les alias **`type`** et les **`class`** pour modéliser tes entités métier (utilisateurs, quiz, commandes) avec une rigueur équivalente à celle de C#.
 
 > [!example] Passerelle avec tes acquis BTS
-> Tout ce que tu as pratiqué dans [[CSharp - POO - Classes, Encapsulation et Composition]] et [[CSharp - Héritage, Polymorphisme et Interfaces]] se transpose presque mot pour mot en TypeScript : `class`, `constructor`, `public`, `private`, `protected`, `readonly`, `extends`, `abstract` et `implements`.
+> Tout ce que tu as pratiqué dans [[C♯ - POO - Classes, Encapsulation et Composition]] et [[C♯ - Héritage, Polymorphisme et Interfaces]] se transpose presque mot pour mot en TypeScript : `class`, `constructor`, `public`, `private`, `protected`, `readonly`, `extends`, `abstract` et `implements`.
 
 ---
 
@@ -158,7 +158,7 @@ console.log(aubin.domaineEmail); // "eduquiz.fr"
 
 ## 4. Héritage, Classes Abstraites et Implémentation d'Interfaces
 
-Exactement comme dans [[CSharp - Héritage, Polymorphisme et Interfaces]], tu peux définir des contrats (`interface`), factoriser du code dans une `abstract class` et redéfinir des méthodes avec `override`.
+Exactement comme dans [[C♯ - Héritage, Polymorphisme et Interfaces]], tu peux définir des contrats (`interface`), factoriser du code dans une `abstract class` et redéfinir des méthodes avec `override`.
 
 ```typescript
 interface Notifiable {
@@ -250,8 +250,8 @@ demarrerQuiz("DIFFICILE");
 ## 🔗 Liens connexes
 
 - [[_Index TypeScript]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
-- [[CSharp - Héritage, Polymorphisme et Interfaces]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - Héritage, Polymorphisme et Interfaces]]
 - [[TS - Génériques, Type Narrowing et Types Utilitaires]]
 
 > [!nav] Continuer la lecture

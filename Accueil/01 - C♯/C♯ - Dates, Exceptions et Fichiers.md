@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Dates, Exceptions et Fichiers"
 categorie: Bibliothèque Standard
 niveau: Intermédiaire
 tags:
@@ -18,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Connexion Base de Données (ADO.NET)|← ADO.NET]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]]
 
 # C# — Dates, Exceptions et Fichiers
 
@@ -203,11 +205,11 @@ List<Vendeur> charges = JsonSerializer.Deserialize<List<Vendeur>>(contenu);
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Bases, Variables et Console]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Bases, Variables et Console]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[VB.NET - WinForms, Événements et Dates]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Connexion Base de Données (ADO.NET)|← ADO.NET]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]]
+> [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]]

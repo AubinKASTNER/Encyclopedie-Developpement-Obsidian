@@ -22,7 +22,7 @@ projets_bts:
 > En [[_Index JavaScript|JavaScript]], une variable peut contenir un nombre, puis une chaîne, puis `undefined` sans que rien ne t'avertisse avant le crash en production (`Cannot read properties of undefined`). **TypeScript** vérifie tous tes types **avant** l'exécution grâce au compilateur `tsc`, puis retire les annotations de types pour produire du JavaScript pur.
 
 > [!example] Passerelle avec tes acquis BTS
-> Si tu as apprécié la rigueur de [[_Index CSharp]] (où `int age = "20";` refuse de compiler) et la souplesse de [[JS - Bases, Variables, Conditions, Boucles et Fonctions]] (dans ton `site_portfolio`), TypeScript combine le meilleur des deux mondes : **la syntaxe JavaScript + la sécurité statique de C#**.
+> Si tu as apprécié la rigueur de [[_Index C♯]] (où `int age = "20";` refuse de compiler) et la souplesse de [[JS - Bases, Variables, Conditions, Boucles et Fonctions]] (dans ton `site_portfolio`), TypeScript combine le meilleur des deux mondes : **la syntaxe JavaScript + la sécurité statique de C#**.
 
 ---
 
@@ -332,7 +332,7 @@ const numero = parserIdentifiant("ID-42"); // type inféré : number (42)
 
 - [[_Index TypeScript]]
 - [[JS - Bases, Variables, Conditions, Boucles et Fonctions]]
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[TS - Interfaces, Types, Classes et POO]]
 
 > [!nav] Continuer la lecture

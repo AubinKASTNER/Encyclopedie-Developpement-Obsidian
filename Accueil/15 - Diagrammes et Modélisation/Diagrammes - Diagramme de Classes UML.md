@@ -290,8 +290,8 @@ class CsrfMiddleware implements MiddlewareInterface
 - [[_Index SQL]] — Index SQL & Bases de Données
 - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Passer des classes métier aux tables relationnelles
 - [[SQL - DDL - Création de Tables, Types et Contraintes]] — Traduire les classes persistantes en tables SQL
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
-- [[CSharp - Héritage, Polymorphisme et Interfaces]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - Héritage, Polymorphisme et Interfaces]]
 - [[PHP - Architecture MVC et Routage]]
 - [[00 - Accueil]]
 

@@ -71,7 +71,7 @@ copie[0] = 0 // original n'est pas affecté
 
 ## 2. Les Maps (`map[K]V`)
 
-Une `map` est une table de hachage clé-valeur (équivalent de `dict` en [[_Index Python|Python]] ou `Dictionary<K,V>` en [[_Index CSharp|C#]]).
+Une `map` est une table de hachage clé-valeur (équivalent de `dict` en [[_Index Python|Python]] ou `Dictionary<K,V>` en [[_Index C♯|C#]]).
 
 ```go
 package main

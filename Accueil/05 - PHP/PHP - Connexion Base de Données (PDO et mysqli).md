@@ -221,7 +221,7 @@ try {
 - [[_Index SQL]]
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture

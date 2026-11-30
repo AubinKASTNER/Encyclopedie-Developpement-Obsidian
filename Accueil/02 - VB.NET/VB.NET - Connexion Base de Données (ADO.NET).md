@@ -124,7 +124,7 @@ projets_bts:
 - [[_Index VB.NET]]
 - [[00 - Accueil]]
 - [[VB.NET - WinForms, Événements et Dates]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]

@@ -197,7 +197,7 @@ print(q)  # Question(nombre=1, x=6, y=7, operator='*', answer=42, user_answer=42
 - [[Python - Fonctions, Récursivité et Lambdas]]
 - [[Python - Web Scraping et Interfaces Graphiques (PySide6)]]
 - [[Python - Tests Unitaires et Mocking (unittest)]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
 
 > [!nav] Continuer la lecture
 > [[Python - Algorithmique Mathématique, Matrices et Graphes|← Maths, Matrices & Graphes]] [[_Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON & SQLite →]]

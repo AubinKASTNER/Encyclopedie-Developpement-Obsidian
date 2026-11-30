@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Conditions et Boucles"
 categorie: Structures de contrôle
 niveau: Fondamental
 tags:
@@ -20,7 +22,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Bases, Variables et Console|← Bases & Console]] [[CSharp - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bases, Variables et Console|← Bases & Console]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
 
 # C# — Conditions et Boucles
 
@@ -229,12 +231,12 @@ foreach (int note in notes)
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Bases, Variables et Console]]
-- [[CSharp - Tableaux, Listes et LINQ]]
+- [[C♯ - Bases, Variables et Console]]
+- [[C♯ - Tableaux, Listes et LINQ]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Bases, Variables et Console|← Bases & Console]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
+> [[C♯ - Bases, Variables et Console|← Bases & Console]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]

@@ -103,7 +103,7 @@ class Option
 
 ### 1. Visibilité (`public`, `protected`, `private`) et `readonly`
 
-- `private` : accessible uniquement à l'intérieur de la classe elle-même (principe d'encapsulation, comme en [[CSharp - POO - Classes, Encapsulation et Composition]]).
+- `private` : accessible uniquement à l'intérieur de la classe elle-même (principe d'encapsulation, comme en [[C♯ - POO - Classes, Encapsulation et Composition]]).
 - `protected` : accessible dans la classe et ses classes filles (`extends`).
 - `public` : accessible partout.
 - `readonly` (PHP 8.1+) : une propriété initialisée une fois dans le constructeur qui ne pourra plus jamais être modifiée.
@@ -238,7 +238,7 @@ use PDO;                    // les classes natives PHP sont dans le namespace gl
 ## 🔗 Liens connexes
 - [[_Index PHP]]
 - [[00 - Accueil]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[PHP - Architecture MVC et Routage]]
 - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]]
 - [[PHP - Introduction à Symfony]]

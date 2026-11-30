@@ -19,7 +19,7 @@ projets_bts: []
 # 🦀 Rust — Structs, Enums, Pattern Matching et Gestion d'Erreurs
 
 > [!info] Pourquoi du comment
-> Rust ne propose **ni classes avec héritage**, **ni valeur `null`**, **ni exceptions `try/catch`**. Cela peut surprendre quand on vient de [[_Index CSharp|C#]], [[_Index PHP|PHP]] ou [[_Index Python|Python]] !
+> Rust ne propose **ni classes avec héritage**, **ni valeur `null`**, **ni exceptions `try/catch`**. Cela peut surprendre quand on vient de [[_Index C♯|C#]], [[_Index PHP|PHP]] ou [[_Index Python|Python]] !
 >
 > À la place, Rust s'appuie sur des outils issus de la programmation fonctionnelle qui rendent les états invalides impossibles à représenter : les **`struct`**, les **`enum` algébriques**, le **`match` exhaustif**, **`Option<T>`** et **`Result<T, E>`**.
 

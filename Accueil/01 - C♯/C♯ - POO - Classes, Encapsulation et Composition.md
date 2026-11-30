@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - POO - Classes, Encapsulation et Composition"
 categorie: POO
 niveau: Intermédiaire
 tags:
@@ -22,7 +24,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[CSharp - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
 
 # C# — POO : Classes, Encapsulation et Composition
 
@@ -246,12 +248,12 @@ fen.BringToFront();
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Héritage, Polymorphisme et Interfaces]]
-- [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]]
+- [[C♯ - Héritage, Polymorphisme et Interfaces]]
+- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
 - [[C++ - POO (Classes, Surcharge et Héritage)]]
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
+> [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]

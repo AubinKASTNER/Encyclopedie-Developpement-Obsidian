@@ -12,7 +12,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index CSharp|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
 
 # 🦀 Index — Rust
 
@@ -36,7 +36,7 @@ projets_bts: []
 
 ## 🧭 Quand choisir Rust ? (Parallèles avec tes langages BTS)
 
-| Critère | [[_Index C++|C++]] | [[_Index CSharp|C#]] / [[_Index Python|Python]] | **Rust** |
+| Critère | [[_Index C++|C++]] | [[_Index C♯|C#]] / [[_Index Python|Python]] | **Rust** |
 | :--- | :--- | :--- | :--- |
 | **Gestion mémoire** | Manuelle (`new`/`delete`, RAII) | Automatique (*Garbage Collector*) | Automatique à la compilation (*Ownership*) |
 | **Pointeur `null`** | `nullptr` (crash possible) | `null` / `None` (`NullReferenceException`) | Aucun `null` : type `Option<T>` obligatoire |

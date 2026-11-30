@@ -15,11 +15,11 @@ tags:
 # Encyclopédie du Développement — BTS SIO SLAM & Au-delà
 
 > [!nav] Accès rapide — 102 fiches · 16 chapitres
-> **Langages BTS :** [[_Index CSharp|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]]
+> **Langages BTS :** [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]]
 >
 > **Langages, Formats & Cours :** [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] · [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] · [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
 >
-> **Accès directs :** [[00 - Index par Catégorie|Comparatif par Catégorie]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO (PHP)]] [[CSharp - Connexion Base de Données (ADO.NET)|ADO.NET (C#)]] [[Diagrammes - Cas d'Utilisation (Use Case UML)|Use Case UML]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|MCD / MLD]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Droits Linux]]
+> **Accès directs :** [[00 - Index par Catégorie|Comparatif par Catégorie]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO (PHP)]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET (C#)]] [[Diagrammes - Cas d'Utilisation (Use Case UML)|Use Case UML]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|MCD / MLD]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Droits Linux]]
 
 ---
 
@@ -28,16 +28,16 @@ tags:
 *Clique sur un langage pour dérouler directement toutes ses fiches en 2 colonnes, ou ouvre son index dédié.*
 
 > [!note]- C# (.NET) — 9 fiches · POO, DLL, WinForms, LINQ, ADO.NET
-> **Index complet :** [[_Index CSharp|Ouvrir l'index C#]]
-> - [[CSharp - Bases, Variables et Console|Bases, Variables & Console]]
-> - [[CSharp - Conditions et Boucles|Conditions & Boucles]]
-> - [[CSharp - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ]]
-> - [[CSharp - POO - Classes, Encapsulation et Composition|POO : Classes & Composition]]
-> - [[CSharp - Héritage, Polymorphisme et Interfaces|Héritage, Polymorphisme & Interfaces]]
-> - [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interopérabilité VB.NET]]
-> - [[CSharp - WinForms et Événements|WinForms & Événements]]
-> - [[CSharp - Connexion Base de Données (ADO.NET)|Connexion BDD (ADO.NET)]]
-> - [[CSharp - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers]]
+> **Index complet :** [[_Index C♯|Ouvrir l'index C#]]
+> - [[C♯ - Bases, Variables et Console|Bases, Variables & Console]]
+> - [[C♯ - Conditions et Boucles|Conditions & Boucles]]
+> - [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ]]
+> - [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition]]
+> - [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage, Polymorphisme & Interfaces]]
+> - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interopérabilité VB.NET]]
+> - [[C♯ - WinForms et Événements|WinForms & Événements]]
+> - [[C♯ - Connexion Base de Données (ADO.NET)|Connexion BDD (ADO.NET)]]
+> - [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers]]
 
 > [!note]- VB.NET — 4 fiches · WinForms, DLL Financière, ADO.NET Déconnecté
 > **Index complet :** [[_Index VB.NET|Ouvrir l'index VB.NET]]
@@ -183,7 +183,7 @@ tags:
 
 > [!abstract]- Connexion Base de Données & Persistance
 > - [[PHP - Connexion Base de Données (PDO et mysqli)|PHP — PDO & mysqli]]
-> - [[CSharp - Connexion Base de Données (ADO.NET)|C# — ADO.NET (SqlDataReader)]]
+> - [[C♯ - Connexion Base de Données (ADO.NET)|C# — ADO.NET (SqlDataReader)]]
 > - [[VB.NET - Connexion Base de Données (ADO.NET)|VB.NET — ADO.NET (DataSet)]]
 > - [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Python — JSON & SQLite]]
 > - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|Rust — SQLx (PostgreSQL / SQLite)]]
@@ -193,8 +193,8 @@ tags:
 > - [[_Index SQL|SQL — Modélisation, DDL, DQL, DML]]
 
 > [!abstract]- Bases, Variables, Conditions & Boucles
-> - [[CSharp - Bases, Variables et Console|C# — Bases & Console]]
-> - [[CSharp - Conditions et Boucles|C# — Conditions & Boucles]]
+> - [[C♯ - Bases, Variables et Console|C# — Bases & Console]]
+> - [[C♯ - Conditions et Boucles|C# — Conditions & Boucles]]
 > - [[VB.NET - Bases, Variables, Conditions et Boucles|VB.NET — Bases & Boucles]]
 > - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles|C++ — Bases & Boucles]]
 > - [[Python - Bases, Conditions, Boucles et Exceptions|Python — Bases & Boucles]]
@@ -205,9 +205,9 @@ tags:
 > - [[Go - Bases, Variables, Conditions, Boucles et Fonctions|Go — Bases & Boucles]]
 
 > [!abstract]- POO, Traits, Interfaces & Architecture
-> - [[CSharp - POO - Classes, Encapsulation et Composition|C# — Classes & Composition]]
-> - [[CSharp - Héritage, Polymorphisme et Interfaces|C# — Héritage & Interfaces]]
-> - [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET|C# / VB.NET — DLL & Interop]]
+> - [[C♯ - POO - Classes, Encapsulation et Composition|C# — Classes & Composition]]
+> - [[C♯ - Héritage, Polymorphisme et Interfaces|C# — Héritage & Interfaces]]
+> - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|C# / VB.NET — DLL & Interop]]
 > - [[VB.NET - Procédures, Fonctions et POO (DLL)|VB.NET — POO & DLL]]
 > - [[C++ - POO (Classes, Surcharge et Héritage)|C++ — POO]]
 > - [[Python - POO en Python|Python — POO]]
@@ -237,7 +237,7 @@ tags:
 > - [[JSON - Sérialisation Multi-Langages et API REST|JSON & API REST]]
 > - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|YAML (Docker, CI/CD, Symfony)]]
 > - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|XML (XSD, XPath & XSLT)]]
-> - [[CSharp - WinForms et Événements|C# — WinForms]]
+> - [[C♯ - WinForms et Événements|C# — WinForms]]
 > - [[VB.NET - WinForms, Événements et Dates|VB.NET — WinForms]]
 > - [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Python — PySide6 & Scraping]]
 > - [[HTML - Structure Sémantique et Accessibilité|HTML5 Sémantique]]

@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index CSharp|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
 
 # 🏷️ Index — XML (eXtensible Markup Language)
 
@@ -54,7 +54,7 @@ projets_bts:
 
 ## 🔗 Passerelles avec les autres fiches
 
-- [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]] — Références `<Reference Include="CalculVb...">` dans les `.csproj`
+- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] — Références `<Reference Include="CalculVb...">` dans les `.csproj`
 - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — Utilisation de PHPUnit en contexte PHP
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Panorama sécurité OWASP (complémentaire à XXE)
 - [[_Index HTML & CSS]] — HTML5 et SVG (XML embarqué dans le Web)

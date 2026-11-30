@@ -214,7 +214,7 @@ with sqlite3.connect("agenda.db") as conn:
 - [[Python - Tests Unitaires et Mocking (unittest)]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
 > [[Python - POO en Python|← POO]] [[_Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Scraping & PySide6 →]]

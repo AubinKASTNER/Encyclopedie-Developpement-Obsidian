@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - WinForms et Événements"
 categorie: Interface Graphique
 niveau: Intermédiaire
 tags:
@@ -14,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[CSharp - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]
 
 # C# — WinForms et Événements
 
@@ -141,19 +143,19 @@ dgvVendeurs.DataSource = Globales.uneConcession.GetVendeurs(); // Exploite les p
 
 > [!warning] Point de vigilance
 > 1. **Processus fantôme lors de `this.Hide()`** : dans `frmAccueil.cs`, si tu caches la fenêtre principale avec `this.Hide()` et que l'utilisateur clique sur la croix rouge `[X]` de `frmIntroduction`, `frmAccueil` reste ouverte mais **invisible** en mémoire : l'application ne se ferme jamais ! Pense à gérer `FormClosed` (ex. `Globales.fenAccueil.Show();` ou `Application.Exit();`).
-> 2. **Éviter les instances multiples** : cliquer plusieurs fois sur un bouton faisant `new frmIntroduction().Show()` ouvre plusieurs fenêtres identiques. Utilise soit `ShowDialog()`, soit le pattern **Singleton** (voir [[CSharp - POO - Classes, Encapsulation et Composition]]).
+> 2. **Éviter les instances multiples** : cliquer plusieurs fois sur un bouton faisant `new frmIntroduction().Show()` ouvre plusieurs fenêtres identiques. Utilise soit `ShowDialog()`, soit le pattern **Singleton** (voir [[C♯ - POO - Classes, Encapsulation et Composition]]).
 > 3. **Ne jamais supprimer un événement dans `.cs` sans le débrancher dans le Designer** : sinon Visual Studio génère une erreur de compilation dans `.Designer.cs`. Passe par l'onglet *Événements (éclair ⚡)* de la fenêtre Propriétés pour le détacher proprement.
 > 4. **Séparer l'IHM du métier** : évite d'écrire les requêtes SQL ou calculs complexes directement dans un `_Click`. Place-les dans des classes dédiées (DAO / Métier).
 
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[VB.NET - WinForms, Événements et Dates]]
-- [[CSharp - Tableaux, Listes et LINQ]]
+- [[C♯ - Tableaux, Listes et LINQ]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]

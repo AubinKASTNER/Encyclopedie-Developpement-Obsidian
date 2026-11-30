@@ -20,7 +20,7 @@ projets_bts: []
 > [!info] Pourquoi du comment
 > C'est **la** fiche la plus importante de Rust. Dans les autres langages, la gestion de la mémoire suit deux voies opposées :
 > - **Manuelle** ([[_Index C++|C++]]) : rapide, mais un oubli de `delete` crée une fuite mémoire, et un double `delete` ou un pointeur pendant (*dangling pointer*) provoque un crash ou une faille de sécurité.
-> - **Ramasse-miettes / Garbage Collector** ([[_Index CSharp|C#]], [[_Index Python|Python]], [[_Index Go|Go]]) : confortable, mais consomme plus de RAM et déclenche des pauses.
+> - **Ramasse-miettes / Garbage Collector** ([[_Index C♯|C#]], [[_Index Python|Python]], [[_Index Go|Go]]) : confortable, mais consomme plus de RAM et déclenche des pauses.
 >
 > Rust invente une **troisième voie** : l'**Ownership** (propriété). Le compilateur trace exactement *qui possède quelle donnée* et insère automatiquement sa libération dès que le propriétaire sort de portée — coût nul à l'exécution, zéro bug mémoire !
 

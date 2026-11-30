@@ -178,8 +178,8 @@ int alea(int min, int max)
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
-- [[CSharp - Bases, Variables et Console]]
-- [[CSharp - Conditions et Boucles]]
+- [[C♯ - Bases, Variables et Console]]
+- [[C♯ - Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
 > [[_Index C++|Index C++]] [[00 - Accueil|Accueil]] [[C++ - Fonctions, Références et Pointeurs|Fonctions & Pointeurs →]]

@@ -12,7 +12,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> **Retour :** [[00 - Accueil|Accueil]] · **Chapitres :** [[_Index CSharp|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> **Retour :** [[00 - Accueil|Accueil]] · **Chapitres :** [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
 >
 > **Catégories :** [[#1. Connexion Base de Données & Persistance|BDD]] [[#2. Bases, Variables, Conditions & Boucles|Bases]] [[#3. Fonctions, Génériques & Typage Avancé|Fonctions & Types]] [[#4. Tableaux, Collections & Algorithmique|Collections]] [[#5. POO, Traits, Interfaces & Modularité|POO & Traits]] [[#6. Concurrence, Mémoire & Asynchrone|Concurrence & Async]] [[#7. Interfaces Utilisateur (Desktop & Web)|IHM]] [[#8. Architecture Web, API REST & Frameworks|API & Web]] [[#9. Formats de Données & Configuration (JSON, YAML, XML)|JSON/YAML/XML]] [[#10. Sécurité, Auth & Administration|Sécurité]] [[#11. Tests Unitaires, Documentation & CI/CD|Tests & CI]] [[#12. Diagrammes, Conception UML & Merise|Diagrammes]] [[#13. Système Linux, Administration & Bash|Linux]]
 
@@ -28,7 +28,7 @@ tags:
 | Langage / Techno | Mécanisme principal | Fiche détaillée |
 | :--- | :--- | :--- |
 | **PHP** | `PDO` (recommandé, requêtes préparées) & `mysqli` | [[PHP - Connexion Base de Données (PDO et mysqli)]] |
-| **C#** | `ADO.NET` (`SqlConnection`, `SqlCommand`, `SqlDataReader`) | [[CSharp - Connexion Base de Données (ADO.NET)]] |
+| **C#** | `ADO.NET` (`SqlConnection`, `SqlCommand`, `SqlDataReader`) | [[C♯ - Connexion Base de Données (ADO.NET)]] |
 | **VB.NET** | `ADO.NET` mode déconnecté (`SqlDataAdapter`, `DataSet`) & connecté | [[VB.NET - Connexion Base de Données (ADO.NET)]] |
 | **Python** | Fichiers JSON (`json`), `.env` et base locale `sqlite3` | [[Python - Fichiers, JSON, Dates, SMTP et SQLite]] |
 | **Rust** | `SQLx` (pool async, requêtes paramétrées vérifiées) | [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]] |
@@ -44,7 +44,7 @@ tags:
 
 ## 2. Bases, Variables, Conditions & Boucles
 
-- **C#** : [[CSharp - Bases, Variables et Console]] · [[CSharp - Conditions et Boucles]]
+- **C#** : [[C♯ - Bases, Variables et Console]] · [[C♯ - Conditions et Boucles]]
 - **VB.NET** : [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - **C++** : [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]]
 - **Python** : [[Python - Bases, Conditions, Boucles et Exceptions]]
@@ -93,7 +93,7 @@ for i := 0; i < 5; i++ {
 
 ## 4. Tableaux, Collections & Algorithmique
 
-- **C#** (`T[]`, `T[,]`, `List<T>`, `Dictionary`, LINQ) : [[CSharp - Tableaux, Listes et LINQ]]
+- **C#** (`T[]`, `T[,]`, `List<T>`, `Dictionary`, LINQ) : [[C♯ - Tableaux, Listes et LINQ]]
 - **C++** (tableaux statiques 1D/2D, `std::vector`, `std::map`) : [[C++ - Tableaux 1D-2D et Conteneurs STL]]
 - **Python** (`list`, `dict`, `set`, slicing, compréhensions, matrices & graphes) : [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]] · [[Python - Algorithmique Mathématique, Matrices et Graphes]]
 - **Rust** (`Vec<T>`, `HashMap`, slices `&[T]`, itérateurs *zero-cost*) : [[Rust - Traits, Génériques, Collections et Itérateurs]]
@@ -104,7 +104,7 @@ for i := 0; i < 5; i++ {
 
 ## 5. POO, Traits, Interfaces & Modularité
 
-- **C#** : [[CSharp - POO - Classes, Encapsulation et Composition]] · [[CSharp - Héritage, Polymorphisme et Interfaces]] · [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]]
+- **C#** : [[C♯ - POO - Classes, Encapsulation et Composition]] · [[C♯ - Héritage, Polymorphisme et Interfaces]] · [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
 - **VB.NET** : [[VB.NET - Procédures, Fonctions et POO (DLL)]]
 - **C++** : [[C++ - POO (Classes, Surcharge et Héritage)]]
 - **Python** : [[Python - POO en Python]]
@@ -127,7 +127,7 @@ for i := 0; i < 5; i++ {
 
 ## 7. Interfaces Utilisateur (Desktop & Web)
 
-- **Desktop WinForms (.NET)** : [[CSharp - WinForms et Événements]] · [[VB.NET - WinForms, Événements et Dates]]
+- **Desktop WinForms (.NET)** : [[C♯ - WinForms et Événements]] · [[VB.NET - WinForms, Événements et Dates]]
 - **Desktop Qt (Python)** : [[Python - Web Scraping et Interfaces Graphiques (PySide6)]]
 - **Web Front-end** :
   - [[HTML - Structure Sémantique et Accessibilité]] · [[HTML - Formulaires et Contrôles IHM]]
@@ -169,7 +169,7 @@ for i := 0; i < 5; i++ {
 - **Faille RCE YAML (`yaml.load` vs `yaml.safe_load`)** : [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]]
 - **Faille XXE XML (OWASP)** : [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]]
 - **Sécurité & Droits SQL (DCL, Moindre privilège, Transactions ACID)** : [[SQL - DML, Transactions, Administration et Sécurité]]
-- **Dates, Exceptions & Fichiers (.NET)** : [[CSharp - Dates, Exceptions et Fichiers]]
+- **Dates, Exceptions & Fichiers (.NET)** : [[C♯ - Dates, Exceptions et Fichiers]]
 
 ---
 

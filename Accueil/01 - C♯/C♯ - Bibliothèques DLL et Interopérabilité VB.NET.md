@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Bibliothèques DLL et Interopérabilité VB.NET"
 categorie: Architecture
 niveau: Intermédiaire
 tags:
@@ -21,7 +23,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[CSharp - WinForms et Événements|WinForms & Événements →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[C♯ - WinForms et Événements|WinForms & Événements →]]
 
 # C# — Bibliothèques DLL et Interopérabilité VB.NET
 
@@ -174,12 +176,12 @@ Grâce au **CTS** (*Common Type System*) de .NET, les types correspondent exacte
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
-- [[CSharp - WinForms et Événements]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - WinForms et Événements]]
 - [[VB.NET - Procédures, Fonctions et POO (DLL)]]
 - [[_Index VB.NET]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - WinForms et Événements|WinForms & Événements →]]
+> [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - WinForms et Événements|WinForms & Événements →]]

@@ -151,8 +151,8 @@ End Sub
 - [[00 - Accueil]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - [[VB.NET - Connexion Base de Données (ADO.NET)]]
-- [[CSharp - WinForms et Événements]]
-- [[CSharp - Dates, Exceptions et Fichiers]]
+- [[C♯ - WinForms et Événements]]
+- [[C♯ - Dates, Exceptions et Fichiers]]
 
 > [!nav] Continuer la lecture
 > [[VB.NET - Procédures, Fonctions et POO (DLL)|← Fonctions & POO (DLL)]] [[_Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - Connexion Base de Données (ADO.NET)|ADO.NET →]]

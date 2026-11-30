@@ -63,7 +63,7 @@ DATABASE_URL=postgres://utilisateur:motdepasse@localhost:5432/ma_base
 
 ## 2. Connexion et Pool SQLx (PostgreSQL / SQLite)
 
-Comme avec [[PHP - Connexion Base de Données (PDO et mysqli)]] ou [[CSharp - Connexion Base de Données (ADO.NET)]], on n'ouvre pas une connexion par requête : on crée un **pool de connexions** réutilisables, partagé entre toutes les routes HTTP.
+Comme avec [[PHP - Connexion Base de Données (PDO et mysqli)]] ou [[C♯ - Connexion Base de Données (ADO.NET)]], on n'ouvre pas une connexion par requête : on crée un **pool de connexions** réutilisables, partagé entre toutes les routes HTTP.
 
 ```rust
 use sqlx::postgres::PgPoolOptions;

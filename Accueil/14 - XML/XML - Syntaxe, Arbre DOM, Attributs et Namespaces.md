@@ -117,7 +117,7 @@ Imagine que tu fusionnes dans un même document un schéma **Facture** (qui poss
 
 > [!example] Dans tes projets BTS
 > Tu as déjà rencontré des fichiers XML riches en namespaces, attributs et références dans tes projets C#/.NET et Symfony :
-> - **`CreditCeleste2partie/Crédit/Crédit/Credit.csproj`** : décrit ton projet C# WinForms avec le namespace MSBuild par défaut et les références vers ta DLL VB.NET (`CalculVb.dll`, voir [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]]).
+> - **`CreditCeleste2partie/Crédit/Crédit/Credit.csproj`** : décrit ton projet C# WinForms avec le namespace MSBuild par défaut et les références vers ta DLL VB.NET (`CalculVb.dll`, voir [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]).
 > - **`SymfonyProject/my_project/phpunit.dist.xml`** : déclare le préfixe `xmlns:xsi` pour lier la configuration de tes tests à son schéma officiel `phpunit.xsd`.
 > - **`CreditCeleste/App.config`** : indique la version du runtime `.NET Framework 4.7.2`.
 
@@ -182,7 +182,7 @@ Extrait réel de `CreditCeleste/App.config` :
 
 - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)]] — Valider avec XSD, interroger avec XPath et transformer avec XSLT
 - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]] — Parsing en Python/C#/PHP et sécurité XXE
-- [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]] — Comprendre `<Reference>` et `<HintPath>` dans `CreditCeleste2partie`
+- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] — Comprendre `<Reference>` et `<HintPath>` dans `CreditCeleste2partie`
 - [[_Index XML]]
 
 > [!nav] Continuer la lecture

@@ -187,7 +187,7 @@ $dom->loadXML($xmlUtilisateur, LIBXML_NONET);
 - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)]] — Schémas XSD, XPath et transformations XSLT
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Autres failles OWASP incontournables
 - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — Comparer XXE avec la faille `yaml.load()`
-- [[CSharp - Dates, Exceptions et Fichiers]] · [[_Index Python]]
+- [[C♯ - Dates, Exceptions et Fichiers]] · [[_Index Python]]
 
 > [!nav] Continuer la lecture
 > [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|← Validation & XPath/XSLT]] [[_Index XML|Index XML]] [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Catégories →]]

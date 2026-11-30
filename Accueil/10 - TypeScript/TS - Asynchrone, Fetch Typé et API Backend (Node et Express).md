@@ -29,7 +29,7 @@ projets_bts:
 
 ## 1. `Promise<T>`, `async`/`await`, `Promise.all` et `Promise.allSettled`
 
-Une fonction marquée `async` retourne **toujours** une `Promise<T>`, exactement comme `async Task<T>` en [[_Index CSharp|C#]].
+Une fonction marquée `async` retourne **toujours** une `Promise<T>`, exactement comme `async Task<T>` en [[_Index C♯|C#]].
 
 ```typescript
 interface QuizResume {

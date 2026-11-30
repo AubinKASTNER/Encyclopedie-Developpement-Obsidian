@@ -204,9 +204,9 @@ End Class
 - [[_Index VB.NET]]
 - [[00 - Accueil]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
-- [[CSharp - Bibliothèques DLL et Interopérabilité VB.NET]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
-- [[CSharp - Héritage, Polymorphisme et Interfaces]]
+- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - Héritage, Polymorphisme et Interfaces]]
 
 > [!nav] Continuer la lecture
 > [[VB.NET - Bases, Variables, Conditions et Boucles|← Bases & Boucles]] [[_Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - WinForms, Événements et Dates|WinForms & Dates →]]

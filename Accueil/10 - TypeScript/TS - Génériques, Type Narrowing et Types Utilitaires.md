@@ -21,7 +21,7 @@ projets_bts:
 > C'est ici que TypeScript devient vraiment puissant. Les **génériques** permettent d'écrire du code réutilisable sans perdre le typage, le **Type Narrowing** permet de prouver au compilateur le type réel d'une variable à un endroit précis, et les **Types Utilitaires** dérivent automatiquement de nouveaux types sans jamais dupliquer tes interfaces.
 
 > [!example] Passerelle avec tes acquis BTS
-> En [[_Index CSharp]], tu connais déjà les génériques à travers `List<T>` ou `Dictionary<TKey, TValue>`. TypeScript reprend cette syntaxe `<T>`, mais l'intègre à un système de types encore plus expressif capable de transformer des structures entières en une ligne.
+> En [[_Index C♯]], tu connais déjà les génériques à travers `List<T>` ou `Dictionary<TKey, TValue>`. TypeScript reprend cette syntaxe `<T>`, mais l'intègre à un système de types encore plus expressif capable de transformer des structures entières en une ligne.
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Tableaux, Listes et LINQ"
 categorie: Structures de données
 niveau: Intermédiaire
 tags:
@@ -21,7 +23,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - Conditions et Boucles|← Conditions & Boucles]] [[CSharp - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
 
 # C# — Tableaux, Listes et LINQ
 
@@ -206,19 +208,19 @@ Vehicule v = lesVehicules.FirstOrDefault(x => x.getNumImma() == "AB-123-CD");
 >     return true;
 > }
 > ```
-> 2. Ou redéfinir `Equals(object obj)` et `GetHashCode()` dans la classe `Etape` (voir [[CSharp - POO - Classes, Encapsulation et Composition]]).
+> 2. Ou redéfinir `Equals(object obj)` et `GetHashCode()` dans la classe `Etape` (voir [[C♯ - POO - Classes, Encapsulation et Composition]]).
 >
 > **Autre oubli dans `MiniExcursion.cs`** : le constructeur `public MiniExcursion() { }` n'initialisait pas `lesEtapes = new List<Etape>();` ! Appeler `lesEtapes.Add(...)` sans initialisation provoque une `NullReferenceException`.
 
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - Conditions et Boucles]]
-- [[CSharp - POO - Classes, Encapsulation et Composition]]
+- [[C♯ - Conditions et Boucles]]
+- [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - Conditions et Boucles|← Conditions & Boucles]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
+> [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]

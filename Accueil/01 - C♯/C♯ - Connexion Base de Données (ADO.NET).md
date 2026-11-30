@@ -1,5 +1,7 @@
 ---
 langage: C#
+aliases:
+  - "C# - Connexion Base de Données (ADO.NET)"
 categorie: Base de données
 niveau: Intermédiaire
 tags:
@@ -15,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index CSharp|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[CSharp - WinForms et Événements|← WinForms & Événements]] [[CSharp - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
+> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - WinForms et Événements|← WinForms & Événements]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
 
 # C# — Connexion Base de Données (ADO.NET)
 
@@ -182,10 +184,10 @@ public class VendeurDAO
 ---
 
 ## 🔗 Liens connexes
-- [[_Index CSharp]]
+- [[_Index C♯]]
 - [[00 - Accueil]]
-- [[CSharp - WinForms et Événements]]
-- [[CSharp - Dates, Exceptions et Fichiers]]
+- [[C♯ - WinForms et Événements]]
+- [[C♯ - Dates, Exceptions et Fichiers]]
 - [[VB.NET - Connexion Base de Données (ADO.NET)]]
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
@@ -193,4 +195,4 @@ public class VendeurDAO
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[CSharp - WinForms et Événements|← WinForms & Événements]] [[_Index CSharp|Index C#]] [[00 - Accueil|Accueil]] [[CSharp - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
+> [[C♯ - WinForms et Événements|← WinForms & Événements]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]

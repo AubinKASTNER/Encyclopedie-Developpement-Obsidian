@@ -156,7 +156,7 @@ mysql -u root -p EDUQUIZ < backup_eduquiz_2026-11-30.sql
 ### Protection contre les injections SQL côté applicatif
 La sécurité ne s'arrête pas au serveur SQL : côté code (PHP, Python, C#, VB.NET), **n'insère jamais** une variable utilisateur directement dans une chaîne SQL. Utilise **systématiquement des requêtes préparées / paramétrées** :
 - **PHP (PDO)** : `$stmt = $pdo->prepare('SELECT * FROM utilisateur WHERE emailUtilisateur = :email');` → voir [[PHP - Connexion Base de Données (PDO et mysqli)]] et [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]].
-- **C# / VB.NET (ADO.NET)** : `cmd.Parameters.AddWithValue("@email", email);` → voir [[CSharp - Connexion Base de Données (ADO.NET)]] et [[VB.NET - Connexion Base de Données (ADO.NET)]].
+- **C# / VB.NET (ADO.NET)** : `cmd.Parameters.AddWithValue("@email", email);` → voir [[C♯ - Connexion Base de Données (ADO.NET)]] et [[VB.NET - Connexion Base de Données (ADO.NET)]].
 - **Python (`sqlite3`)** : `cur.execute("SELECT * FROM rendez_vous WHERE email = ?", (email,))` → voir [[Python - Fichiers, JSON, Dates, SMTP et SQLite]].
 
 ---
@@ -169,7 +169,7 @@ La sécurité ne s'arrête pas au serveur SQL : côté code (PHP, Python, C#, VB
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- [[CSharp - Connexion Base de Données (ADO.NET)]]
+- [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
 > [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|← DQL : SELECT & JOIN]] [[_Index SQL|Index SQL]] [[00 - Accueil|Accueil]]

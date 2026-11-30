@@ -17,7 +17,7 @@ projets_bts: []
 # 🐹 Go — Interfaces, Génériques et Architecture par Packages
 
 > [!info] Pourquoi du comment
-> C'est l'une des idées les plus élégantes de Go : les **interfaces implicites**. Contrairement à [[_Index CSharp|C#]] ou [[_Index PHP|PHP]], tu n'écris **jamais** `implements MonInterface`.
+> C'est l'une des idées les plus élégantes de Go : les **interfaces implicites**. Contrairement à [[_Index C♯|C#]] ou [[_Index PHP|PHP]], tu n'écris **jamais** `implements MonInterface`.
 >
 > Dès qu'une `struct` possède les méthodes demandées par une interface, elle la satisfait automatiquement ! Cela permet de découpler complètement tes modules et de créer des interfaces *côté consommateur*, exactement là où tu en as besoin (idéal pour les tests et les mocks).
 

@@ -181,7 +181,7 @@ while (getline(entree, ligne))
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - POO (Classes, Surcharge et Héritage)]]
-- [[CSharp - Tableaux, Listes et LINQ]]
+- [[C♯ - Tableaux, Listes et LINQ]]
 - [[Python - Algorithmique Mathématique, Matrices et Graphes]]
 
 > [!nav] Continuer la lecture

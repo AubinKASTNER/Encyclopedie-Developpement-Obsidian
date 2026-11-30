@@ -215,8 +215,8 @@ End Try
 - [[00 - Accueil]]
 - [[VB.NET - Procédures, Fonctions et POO (DLL)]]
 - [[VB.NET - WinForms, Événements et Dates]]
-- [[CSharp - Bases, Variables et Console]]
-- [[CSharp - Conditions et Boucles]]
+- [[C♯ - Bases, Variables et Console]]
+- [[C♯ - Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
 > [[_Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - Procédures, Fonctions et POO (DLL)|Fonctions & POO (DLL) →]]

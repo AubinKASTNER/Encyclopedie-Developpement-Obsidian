@@ -62,7 +62,7 @@ fn main() {
 
 ## 2. Variables : immuables par défaut (`let`, `let mut`, `const`)
 
-En [[_Index CSharp|C#]], [[_Index Python|Python]] ou [[_Index PHP|PHP]], une variable est modifiable par défaut. En Rust, c'est l'inverse : **toute variable déclarée avec `let` est immuable** tant que tu n'écris pas explicitement `mut`.
+En [[_Index C♯|C#]], [[_Index Python|Python]] ou [[_Index PHP|PHP]], une variable est modifiable par défaut. En Rust, c'est l'inverse : **toute variable déclarée avec `let` est immuable** tant que tu n'écris pas explicitement `mut`.
 
 > [!info] Pourquoi ce choix ?
 > Quand tu lis une fonction de 50 lignes, savoir qu'une variable ne changera *jamais* de valeur allège immédiatement ta charge mentale et permet au compilateur d'optimiser davantage.
