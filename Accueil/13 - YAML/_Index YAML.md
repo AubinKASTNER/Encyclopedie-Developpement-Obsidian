@@ -1,9 +1,13 @@
 ---
 langage: YAML
+aliases:
+  - "Index YML"
+  - "YML"
 categorie: Index
 niveau: Fondamental
 tags:
   - yaml
+  - yml
   - index
   - configuration
   - devops

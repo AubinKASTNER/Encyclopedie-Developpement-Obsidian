@@ -1,9 +1,12 @@
 ---
 langage: YAML
+aliases:
+  - "YML - Syntaxe, Types, Listes, Blocs et Pièges"
 categorie: Configuration
 niveau: Fondamental
 tags:
   - yaml
+  - yml
   - syntaxe
   - configuration
   - norway-problem
@@ -20,6 +23,11 @@ projets_bts:
 
 > [!info] Pourquoi du comment
 > **YAML** (*YAML Ain't Markup Language*) a été conçu pour écrire des fichiers de configuration confortables à lire et à modifier par un humain — contrairement à JSON (sans commentaires) ou XML (très verbeux). Depuis **YAML 1.2**, tout document JSON valide est aussi un document YAML valide : YAML est donc un **sur-ensemble de JSON**.
+
+> [!tip] `.yaml` ou `.yml` : quelle différence ?
+> **Aucune !** Ce sont exactement les deux extensions du **même langage YAML**.
+> - `.yaml` est l'extension officielle recommandée par la spécification YAML (utilisée par exemple dans Symfony `doctrine.yaml` ou `compose.yaml`).
+> - `.yml` est la variante raccourcie à 3 lettres (héritage des anciens systèmes Windows 8.3), très fréquente dans GitHub Actions (`.github/workflows/doxygen.yml`), GitLab CI (`.gitlab-ci.yml`) et `docker-compose.yml`. Tous les outils acceptent les deux.
 
 ---
 
