@@ -44,7 +44,7 @@ projets_bts:
 ## 2. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> Dans **`VB/DATABASE/vb/vb/Form1.vb`** (`C:\BTS\TP\KREYDER\VB\DATABASE\vb\vb\Form1.vb`), tu as combiné les **deux modes** sur la table `VENDEUR` de `CreditCeleste` :
+> Dans **`VB/DATABASE/vb/vb/Form1.vb`** (`C:\BTS\TP\****\VB\DATABASE\vb\vb\Form1.vb`), tu as combiné les **deux modes** sur la table `VENDEUR` de `CreditCeleste` :
 >
 > - **Chargement déconnecté** dans `Form1_Load` :
 > ```vbnet

@@ -84,7 +84,7 @@ En UML, la multiplicité se place **du côté de la classe cible** (à l'opposé
 ## 3. Étude de cas complète : ton projet C# BTS-BLANC (Atelier)
 
 > [!example] Dans tes projets BTS
-> Dans `TP/KREYDER/C#/BTS-BLANC/`, tu as codé 5 classes métier dans le namespace `BTSBLANC` : `Atelier.cs`, `Vehicule.cs`, `VehiculeSousGarantie.cs`, `Entretien.cs` et `EntretienType.cs`. Elles illustrent en un seul projet l'agrégation, la composition, l'association et l'héritage !
+> Dans `TP/****/C#/BTS-BLANC/`, tu as codé 5 classes métier dans le namespace `BTSBLANC` : `Atelier.cs`, `Vehicule.cs`, `VehiculeSousGarantie.cs`, `Entretien.cs` et `EntretienType.cs`. Elles illustrent en un seul projet l'agrégation, la composition, l'association et l'héritage !
 
 ```mermaid
 classDiagram

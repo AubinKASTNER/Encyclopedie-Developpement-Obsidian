@@ -128,7 +128,7 @@ Si la classe mère n'a pas `virtual ~Date()`, faire `delete ptrDate;` sur une `D
 ## 4. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> **`Date/gestionDate2026.cpp`** (`C:\BTS\TP\KREYDER\C++\Date\gestionDate2026.cpp`) est ton projet phare de POO en C++ (618 lignes !) :
+> **`Date/gestionDate2026.cpp`** (`C:\BTS\TP\****\C++\Date\gestionDate2026.cpp`) est ton projet phare de POO en C++ (618 lignes !) :
 > - Déclaration de `class Date` avec `public:` / `private:`, constructeurs surchargés `Date()` et `Date(int aa, int mm, int jj)`, destructeur `~Date()`, et pointeur `this`.
 > - Définition de toutes les méthodes hors classe avec `Date::...` (`bissextile()`, `totJourAnnee()`, `NbjourAnnee()`, `CtrlDate()`).
 > - **Surcharge de méthode** : `rajout(int jj)`, `rajout(int jj, int mm)`, `rajout(int jj, int mm, int aa)`.

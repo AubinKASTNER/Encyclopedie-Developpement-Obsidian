@@ -113,8 +113,8 @@ End Sub
 ## 4. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> - **`Calcul`** (`C:\BTS\TP\KREYDER\VB\Calcul\Calcul\Calcul\Form1.vb`) : mini-calculatrice 4 opérations utilisant `KeyPress` (`Char.IsDigit(e.KeyChar)`, `e.Handled = True`) et `Val(zt1.Text)`.
-> - **`Chronometre`** (`C:\BTS\TP\KREYDER\VB\Chronometre\Chronometre\Chronometre\Form1.vb`) : gestion de l'état des boutons (`cmdDebut.Enabled = False`, `cmdFin.Enabled = True`), capture de `Debut = Now` / `Fin = Now`, `Format(Now, "hh:mm:ss")` et `DateDiff(DateInterval.Second, Debut, Fin)` :
+> - **`Calcul`** (`C:\BTS\TP\****\VB\Calcul\Calcul\Calcul\Form1.vb`) : mini-calculatrice 4 opérations utilisant `KeyPress` (`Char.IsDigit(e.KeyChar)`, `e.Handled = True`) et `Val(zt1.Text)`.
+> - **`Chronometre`** (`C:\BTS\TP\****\VB\Chronometre\Chronometre\Chronometre\Form1.vb`) : gestion de l'état des boutons (`cmdDebut.Enabled = False`, `cmdFin.Enabled = True`), capture de `Debut = Now` / `Fin = Now`, `Format(Now, "hh:mm:ss")` et `DateDiff(DateInterval.Second, Debut, Fin)` :
 >
 > ```vbnet
 > ' Extrait réel de Chronometre/Form1.vb
@@ -127,7 +127,7 @@ End Sub
 >     cmdFin.Enabled = False
 > End Sub
 > ```
-> - **`PIZZA_VB`** (`C:\BTS\TP\KREYDER\VB\PIZZA_VB\PIZZA_VB\Form1.vb`) : `Handles` multi-contrôles sur 6 `CheckBox`, limitation dynamique à 4 ingrédients maximum avec décochage automatique (`chk.Checked = False`) et alerte `MessageBox.Show(..., MessageBoxButtons.OK, MessageBoxIcon.Exclamation)`.
+> - **`PIZZA_VB`** (`C:\BTS\TP\****\VB\PIZZA_VB\PIZZA_VB\Form1.vb`) : `Handles` multi-contrôles sur 6 `CheckBox`, limitation dynamique à 4 ingrédients maximum avec décochage automatique (`chk.Checked = False`) et alerte `MessageBox.Show(..., MessageBoxButtons.OK, MessageBoxIcon.Exclamation)`.
 
 ---
 

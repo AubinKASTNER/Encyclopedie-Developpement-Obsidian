@@ -34,7 +34,7 @@ projets_bts:
 Pour supporter tous les caractères français (`é, è, ç, œ`), internationaux et les emojis (ex. dans un quiz ou un forum), utilise **toujours** `utf8mb4` (et jamais l'ancien `utf8` de MySQL qui ne gère que 3 octets).
 
 > [!example] Dans tes projets BTS
-> Tu as appliqué cette excellente pratique dans `TROESTLER/JPO/JPO.sql` et `EDUQUIZ/database/init.sql` :
+> Tu as appliqué cette excellente pratique dans `****/JPO/JPO.sql` et `EDUQUIZ/database/init.sql` :
 > ```sql
 > DROP DATABASE IF EXISTS EDUQUIZ;
 > CREATE DATABASE EDUQUIZ
@@ -178,7 +178,7 @@ CREATE TABLE Signature (
 
 > [!warning] Point de vigilance — 3 vrais pièges repérés dans tes fichiers DDL
 >
-> 1. **Points-virgules `;` manquants après `CREATE TABLE`** (`TROESTLER/JPO/JPO.sql`) :
+> 1. **Points-virgules `;` manquants après `CREATE TABLE`** (`****/JPO/JPO.sql`) :
 >    Dans `JPO.sql`, il manquait le `;` après la parenthèse fermante de `CREATE TABLE FORMATION(...)` et `CREATE TABLE VISITEUR(...)`, ce qui provoque une erreur de syntaxe bloquante à l'importation MySQL ! Termine **chaque** instruction SQL par `;`.
 >
 > 2. **`REFERENCES` en ligne ignoré par MySQL + FK dupliquées** (`PIZZA.sql`, `SOPREMA.sql`) :

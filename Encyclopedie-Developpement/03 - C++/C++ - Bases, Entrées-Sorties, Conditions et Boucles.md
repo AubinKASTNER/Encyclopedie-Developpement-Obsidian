@@ -146,8 +146,8 @@ int alea(int min, int max)
 ## 4. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> - **`PremierProgramme.cpp`** (`C:\BTS\TP\KREYDER\C++\Premier programme\`) : calcul du **PPCM** de deux entiers positifs par additions successives dans un `while (ma != mb)`.
-> - **`justeprix.cpp`** (`C:\BTS\TP\KREYDER\C++\Société de voyage\`) : boucle `while (nbChoix != nbATrouve and i < 10)` avec indices « Trop grand » / « Trop petit ».
+> - **`PremierProgramme.cpp`** (`C:\BTS\TP\****\C++\Premier programme\`) : calcul du **PPCM** de deux entiers positifs par additions successives dans un `while (ma != mb)`.
+> - **`justeprix.cpp`** (`C:\BTS\TP\****\C++\Société de voyage\`) : boucle `while (nbChoix != nbATrouve and i < 10)` avec indices « Trop grand » / « Trop petit ».
 > - **`societe_voyage.cpp`** : menu complet à 9 options piloté par `switch (chMenu)`.
 > - **`Devoir-testCar-corrigé.cpp`** : détection lettre / chiffre / pair via codes ASCII et modulo `%`.
 > - **`Devoir corrigé.cpp`** : boucle `while` avec drapeau booléen `classeComplete`.

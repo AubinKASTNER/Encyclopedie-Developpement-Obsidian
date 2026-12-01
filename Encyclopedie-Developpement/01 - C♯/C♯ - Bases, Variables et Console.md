@@ -153,8 +153,8 @@ double pourcentage = alea.NextDouble();   // Flottant entre 0.0 inclus et 1.0 ex
 ## 6. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> - **`CSharp_Voyage` et `Voyage`** (`C:\BTS\TP\KREYDER\C#\CSharp_Voyage\`) : utilisation de `int.MaxValue` pour rechercher le prix minimum d'un voyage, `Random` pour générer des tarifs aléatoires, et `Console.WriteLine` / `Console.ReadLine` pour l'interaction utilisateur.
-> - **`ParticipantFormation`** (`C:\BTS\TP\KREYDER\C#\ParticipantFormation\`) : utilisation de l'interpolation `$"..."` pour formater proprement l'affichage des participants et de leurs sessions.
+> - **`CSharp_Voyage` et `Voyage`** (`C:\BTS\TP\****\C#\CSharp_Voyage\`) : utilisation de `int.MaxValue` pour rechercher le prix minimum d'un voyage, `Random` pour générer des tarifs aléatoires, et `Console.WriteLine` / `Console.ReadLine` pour l'interaction utilisateur.
+> - **`ParticipantFormation`** (`C:\BTS\TP\****\C#\ParticipantFormation\`) : utilisation de l'interpolation `$"..."` pour formater proprement l'affichage des participants et de leurs sessions.
 > - **`CreditCeleste2partie/Crédit/Crédit/Credit.cs`** : validation de champs vides avec `string.IsNullOrEmpty(...)` et conversion avec `double.Parse(...)` :
 >
 > ```csharp
@@ -165,7 +165,7 @@ double pourcentage = alea.NextDouble();   // Flottant entre 0.0 inclus et 1.0 ex
 >     MessageBox.Show("Le montant est : " + calcul.calculMontant());
 > }
 > ```
-> - **`DevoirC#`** (`C:\BTS\TP\KREYDER\Aubin-KASTNER\DevoirC#\`) : lecture Console avec `Convert.ToDouble(Console.ReadLine())` et pause avec `Console.ReadKey()`.
+> - **`DevoirC#`** (`C:\BTS\TP\****\Aubin-KASTNER\DevoirC#\`) : lecture Console avec `Convert.ToDouble(Console.ReadLine())` et pause avec `Console.ReadKey()`.
 
 ---
 

@@ -110,7 +110,7 @@ Grâce au **CTS** (*Common Type System*) de .NET, les types correspondent exacte
 > [!example] Dans tes projets BTS
 > - **Solutions multi-projets C#** : `BTS-BLANC` (5 DLL + 1 Console), `ParticipantFormation` (3 DLL + 1 Console), `ChoixDuParcours`, `MereFille`, `Restaurant2`, `Voyage`.
 > - **Interopérabilité C# ↔ VB.NET dans `CreditCeleste2partie`** :
->   1. **DLL VB.NET** (`C:\BTS\TP\KREYDER\C#\CreditCeleste2partie\CalculVb\CalculVb\CalculVb.vb`) :
+>   1. **DLL VB.NET** (`C:\BTS\TP\****\C#\CreditCeleste2partie\CalculVb\CalculVb\CalculVb.vb`) :
 >      ```vbnet
 >      Namespace Credit
 >          Public Class CalculVB
@@ -126,7 +126,7 @@ Grâce au **CTS** (*Common Type System*) de .NET, les types correspondent exacte
 >          End Class
 >      End Namespace
 >      ```
->   2. **Appel depuis WinForms C#** (`C:\BTS\TP\KREYDER\C#\CreditCeleste2partie\Crédit\Crédit\Credit.cs`) :
+>   2. **Appel depuis WinForms C#** (`C:\BTS\TP\****\C#\CreditCeleste2partie\Crédit\Crédit\Credit.cs`) :
 >      ```csharp
 >      using CalculVb.Credit; // Namespace racine de l'assembly VB ("CalculVb") + Namespace "Credit"
 >

@@ -32,7 +32,7 @@ projets_bts:
 Précise **toujours** la liste des colonnes (pour ne pas casser la requête si l'ordre des colonnes change).
 
 > [!example] Dans tes projets BTS
-> Dans `TROESTLER/JPO/JPO.sql`, tu utilises l'`INSERT` multi-lignes pour insérer les 28 formations en une seule requête (beaucoup plus rapide que 28 `INSERT` séparés !). Version propre avec guillemets simples SQL standard :
+> Dans `****/JPO/JPO.sql`, tu utilises l'`INSERT` multi-lignes pour insérer les 28 formations en une seule requête (beaucoup plus rapide que 28 `INSERT` séparés !). Version propre avec guillemets simples SQL standard :
 > ```sql
 > INSERT INTO FORMATION (NumFormation, NumSalle, SigleFormation, IntituleFormation)
 > VALUES

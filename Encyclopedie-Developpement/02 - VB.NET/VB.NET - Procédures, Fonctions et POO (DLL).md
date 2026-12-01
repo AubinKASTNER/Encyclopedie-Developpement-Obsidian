@@ -159,7 +159,7 @@ End Class
 ## 4. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> - **`DevoirVB`** (`C:\BTS\TP\KREYDER\Aubin-KASTNER\DevoirVB\`) : bibliothèque de classes `ClDevoir.vb` (champs `Private`, `Sub New()`, accesseurs `getNote`/`setNote`, `ByVal`, `message()`, `moyenne()`) consommée depuis `PPDevoir/Module1.vb` via `Dim D1 As New ClDevoir.ClDevoir`.
+> - **`DevoirVB`** (`C:\BTS\TP\****\Aubin-KASTNER\DevoirVB\`) : bibliothèque de classes `ClDevoir.vb` (champs `Private`, `Sub New()`, accesseurs `getNote`/`setNote`, `ByVal`, `message()`, `moyenne()`) consommée depuis `PPDevoir/Module1.vb` via `Dim D1 As New ClDevoir.ClDevoir`.
 > - **`CreditCeleste2partie/CalculVb/CalculVb/CalculVb.vb`** : **DLL métier VB.NET** encapsulant les 4 formules financières d'un crédit amortissable (`calculMensualite`, `calculMontant`, `calculDuree` par logarithmes, et `calculTaux` par dichotomie sur 100 itérations), appelée directement depuis le projet WinForms **C#** `Crédit` !
 >
 > ```vbnet

@@ -38,7 +38,7 @@ projets_bts:
 ## 📂 Cartographie de tes projets BTS en C++
 
 > [!example] Dans tes projets BTS
-> Tous tes fichiers C++ se trouvent dans `C:\BTS\TP\KREYDER\C++\` :
+> Tous tes fichiers C++ se trouvent dans `C:\BTS\TP\****\C++\` :
 >
 > | Dossier / Fichier | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |

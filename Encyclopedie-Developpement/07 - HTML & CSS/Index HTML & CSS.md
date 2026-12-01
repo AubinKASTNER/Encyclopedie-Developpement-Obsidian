@@ -46,8 +46,8 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > Tu as déjà construit plusieurs interfaces complètes et visuellement soignées :
 > - **`site_portfolio`** (`/mnt/c/BTS/site_portfolio/`) : ton projet vitrine le plus abouti (`index.html`, `mentions_legales.html`, `login.php`, `style.css`, `style2.css`, `login.css`) avec structure sémantique, variables CSS, Flexbox, glassmorphism (`backdrop-filter: blur`), polices personnalisées (`@font-face` + Google Fonts) et animations `@keyframes`.
-> - **`TP1-IHM` & `TP2_IHM_AUBIN_KASTNER`** (`/mnt/c/BTS/TP/TROESTLER/TP1-IHM/`) : création de formulaires complets (`formulaire.html`, `case_a_cocher.html`) reliés à un script PHP (`script.php`).
-> - **`JPO`** (`/mnt/c/BTS/TP/TROESTLER/JPO/`) : page d'inscription aux Journées Portes Ouvertes (`JPO.html`, `JPO.css`) avec formulaire et mise en page CSS.
+> - **`TP1-IHM` & `TP2_IHM_AUBIN_KASTNER`** (`/mnt/c/BTS/TP/****/TP1-IHM/`) : création de formulaires complets (`formulaire.html`, `case_a_cocher.html`) reliés à un script PHP (`script.php`).
+> - **`JPO`** (`/mnt/c/BTS/TP/****/JPO/`) : page d'inscription aux Journées Portes Ouvertes (`JPO.html`, `JPO.css`) avec formulaire et mise en page CSS.
 > - **`Pizza.html`** : ancien exercice de découverte contenant encore des balises obsolètes (`<frameset>`) — un excellent point de repère pour mesurer tout le chemin parcouru !
 
 ---

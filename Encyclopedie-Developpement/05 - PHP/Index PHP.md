@@ -14,7 +14,7 @@ projets_bts:
   - site_portfolio
   - TP JPO
   - TP2_IHM
-  - BOLIDUM
+  - ****
 ---
 
 > [!nav] Navigation
@@ -46,10 +46,10 @@ projets_bts:
 
 > [!example] Dans tes projets BTS
 > Tu as progressé en PHP de scripts procéduraux simples jusqu'à des architectures professionnelles :
-> - **`TP2_IHM_AUBIN_KASTNER`** (`/mnt/c/BTS/TP/TROESTLER/TP1-IHM/TP2_IHM_AUBIN_KASTNER/script.php`) : réception d'un formulaire HTML via `$_POST`, tableau associatif et boucle `foreach` sur des cases à cocher.
-> - **`JPO`** (`/mnt/c/BTS/TP/TROESTLER/JPO/`) : inclusion de fichiers (`include`), connexion `mysqli`, génération dynamique d'un `<select>` depuis la base de données avec `htmlspecialchars`.
+> - **`TP2_IHM_AUBIN_KASTNER`** (`/mnt/c/BTS/TP/****/TP1-IHM/TP2_IHM_AUBIN_KASTNER/script.php`) : réception d'un formulaire HTML via `$_POST`, tableau associatif et boucle `foreach` sur des cases à cocher.
+> - **`JPO`** (`/mnt/c/BTS/TP/****/JPO/`) : inclusion de fichiers (`include`), connexion `mysqli`, génération dynamique d'un `<select>` depuis la base de données avec `htmlspecialchars`.
 > - **`site_portfolio`** (`/mnt/c/BTS/site_portfolio/last version/`) : authentification par mot de passe haché (`password_verify`), configuration stricte du cookie de session (`secure`, `httponly`, `samesite=Strict`), protection des pages et `logout.php`.
-> - **`BOLIDUM`** (`/mnt/c/BTS/TP/BOLIDUM/Voiture/index.php`) & **`SymfonyProject`** (`/var/www/html/SymfonyProject/my_project/`) : premiers exercices de POO (`Option`/`Voiture`, `Produit`/`Panier`) et mise en place d'un projet **Symfony 8.1 / PHP 8.4** avec Doctrine, Twig et Docker Compose (PostgreSQL + Mailpit).
+> - **`****`** (`/mnt/c/BTS/TP/****/Voiture/index.php`) & **`SymfonyProject`** (`/var/www/html/SymfonyProject/my_project/`) : premiers exercices de POO (`Option`/`Voiture`, `Produit`/`Panier`) et mise en place d'un projet **Symfony 8.1 / PHP 8.4** avec Doctrine, Twig et Docker Compose (PostgreSQL + Mailpit).
 > - **`AP-PHP` (eduQuiz)** (`/var/www/html/Cassin-SIO25-AP-PHP-KastnerAubin-NisanciAlihan/`) : projet d'atelier professionnel en binôme posant les fondations d'une architecture **MVC maison** (Front Controller, `.htaccess`, PDO strict, dossiers `Middleware` / `Security`, CI GitHub Actions + Doxygen).
 
 ---

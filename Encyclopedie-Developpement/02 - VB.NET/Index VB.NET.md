@@ -38,7 +38,7 @@ projets_bts:
 ## 📂 Cartographie de tes projets BTS en VB.NET
 
 > [!example] Dans tes projets BTS
-> Tous tes projets VB.NET se trouvent dans `C:\BTS\TP\KREYDER\VB\`, `C:\BTS\TP\KREYDER\Aubin-KASTNER\DevoirVB\` et `C:\BTS\TP\KREYDER\C#\CreditCeleste2partie\CalculVb\` :
+> Tous tes projets VB.NET se trouvent dans `C:\BTS\TP\****\VB\`, `C:\BTS\TP\****\Aubin-KASTNER\DevoirVB\` et `C:\BTS\TP\****\C#\CreditCeleste2partie\CalculVb\` :
 >
 > | Projet | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |

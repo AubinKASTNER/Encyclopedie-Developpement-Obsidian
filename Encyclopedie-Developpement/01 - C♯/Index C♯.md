@@ -55,7 +55,7 @@ projets_bts:
 ## 📂 Cartographie de tes projets BTS en C#
 
 > [!example] Dans tes projets BTS
-> Voici la liste complète des projets C# que tu as réalisés en cours et en TP (tous ciblant **.NET Framework 4.7.2** dans `C:\BTS\TP\KREYDER\C#\` et `C:\BTS\AP-Devoir\`) :
+> Voici la liste complète des projets C# que tu as réalisés en cours et en TP (tous ciblant **.NET Framework 4.7.2** dans `C:\BTS\TP\****\C#\` et `C:\BTS\AP-Devoir\`) :
 >
 > | Projet | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |

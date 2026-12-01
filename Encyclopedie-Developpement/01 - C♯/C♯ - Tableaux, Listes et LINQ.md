@@ -177,7 +177,7 @@ Vehicule v = lesVehicules.FirstOrDefault(x => x.getNumImma() == "AB-123-CD");
 ## 5. Points de vigilance : le piège de `List.Contains()` sur un objet !
 
 > [!warning] Point de vigilance — Bug réel dans `MiniExcursion.cs` !
-> Dans `C:\BTS\TP\KREYDER\C#\MiniExcursion\MiniExcursion\MiniExcursion.cs`, regarde bien tes deux versions de `ajouteEtape` :
+> Dans `C:\BTS\TP\****\C#\MiniExcursion\MiniExcursion\MiniExcursion.cs`, regarde bien tes deux versions de `ajouteEtape` :
 >
 > ```csharp
 > // ❌ Version 1 : NE FONCTIONNE PAS comme attendu !

@@ -11,7 +11,7 @@ tags:
   - interfaces
 projets_bts:
   - SymfonyProject
-  - BOLIDUM
+  - ****
   - AP-PHP (eduQuiz)
 ---
 
@@ -29,7 +29,7 @@ projets_bts:
 
 > [!example] Dans tes projets BTS
 > - **`SymfonyProject/my_project/public/index.php`** : tu as codé l'exercice `Produit` et `Panier` avec des propriétés typées (`public string $nom`, `public float $prix`), un constructeur `__construct()`, du *type-hinting* objet (`ajouterProduit(Produit $produit)`) et un type de retour strict (`calculerTotal(): float`).
-> - **`BOLIDUM/Voiture/index.php`** : exercice similaire avec `Option` et `Voiture` (composition d'une liste d'objets `Option` dans `Voiture`).
+> - **`****/Voiture/index.php`** : exercice similaire avec `Option` et `Voiture` (composition d'une liste d'objets `Option` dans `Voiture`).
 > - **`SymfonyProject/my_project/composer.json`** : configuration PSR-4 déjà présente (`"App\\": "src/"`), tandis que `AP-PHP/composer.json` est encore un fichier vide prêt à être configuré.
 
 Extrait réel de ton exercice `Produit` / `Panier` :
@@ -66,8 +66,8 @@ class Panier {
 
 ## ⚠️ Points de vigilance repérés dans tes projets
 
-> [!warning] Point de vigilance — Propriétés inexistantes dans `BOLIDUM/Voiture/index.php`
-> Dans `BOLIDUM/Voiture/index.php`, la classe `Option` ne possède que `public string $nom;`, mais dans `Voiture::calculerTotal()` tu as écrit :
+> [!warning] Point de vigilance — Propriétés inexistantes dans `****/Voiture/index.php`
+> Dans `****/Voiture/index.php`, la classe `Option` ne possède que `public string $nom;`, mais dans `Voiture::calculerTotal()` tu as écrit :
 > ```php
 > $total += $option->prix * $option->quantite; // ❌ Warning : Undefined property Option::$prix / $quantite
 > ```

@@ -100,7 +100,7 @@ flowchart LR
 ### Exemple 2 : contexte dynamique du projet JPO
 
 > [!example] Dans tes projets BTS
-> Dans ton TP **JPO** (`TP/TROESTLER/JPO/JPO.html`, `JPO_resultat.php`, `JPO.sql`), l'application enregistre les fiches de passage des visiteurs des Journées Portes Ouvertes et associe chaque visiteur à une formation du lycée.
+> Dans ton TP **JPO** (`TP/****/JPO/JPO.html`, `JPO_resultat.php`, `JPO.sql`), l'application enregistre les fiches de passage des visiteurs des Journées Portes Ouvertes et associe chaque visiteur à une formation du lycée.
 
 ```mermaid
 flowchart LR
@@ -131,7 +131,7 @@ En examen BTS SIO, il est fréquent de confondre le contexte statique, le contex
 
 ## 5. Erreurs classiques en examen BTS SIO
 
-1. **Mettre des noms de personnes physiques au lieu de rôles** : écris `Formateur` ou `Étudiant`, jamais `M. Troestler` ou `Aubin`.
+1. **Mettre des noms de personnes physiques au lieu de rôles** : écris `Formateur` ou `Étudiant`, jamais `M. ****` ou `Aubin`.
 2. **Relier deux acteurs entre eux sans passer par le système** : un diagramme de contexte ne modélise que les échanges qui concernent le système informatique (exception : en diagramme de flux d'organisation Merise, on peut montrer un flux manuel externe en pointillés, mais pas en contexte système UML).
 3. **Confondre acteur et matériel** : l'acteur n'est pas le `Navigateur Web` ou le `PC`, mais l'`Étudiant` qui utilise le navigateur. En revanche, un lecteur de badge RFID ou un serveur SMTP externe est bien un acteur système.
 4. **Oublier un flux retour** : si un acteur soumet un formulaire ou une demande, le système renvoie presque toujours une confirmation, un résultat ou un message d'erreur.

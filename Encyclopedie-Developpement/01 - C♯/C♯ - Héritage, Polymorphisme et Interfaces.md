@@ -190,7 +190,7 @@ public class Entretien : IFacturable, IComparable<Entretien>
 ## 5. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> - **`MereFille`** (`C:\BTS\TP\KREYDER\C#\MereFille\`) :
+> - **`MereFille`** (`C:\BTS\TP\****\C#\MereFille\`) :
 >   - `Fille : Mere` avec constructeurs chaînés `: base()`, `: base(uneValeur)`, `: base(uneValeur, uneChaine)`.
 >   - Redéfinition/masquage `public new string methodeDeux()` et surcharge `methodeDeux(string unString)`.
 >   - Collection polymorphe `List<Mere> lesMeres`, ajout `lesMeres.Add(uneFille)`, test `if (xMere is Fille)` et downcast `(Fille)xMere`.

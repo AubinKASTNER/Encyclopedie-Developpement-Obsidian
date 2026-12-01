@@ -100,7 +100,7 @@ dgvVendeurs.DataSource = Globales.uneConcession.GetVendeurs(); // Exploite les p
 ## 4. Ce que tu as pratiqué en BTS
 
 > [!example] Dans tes projets BTS
-> Dans **`CreditCeleste`** et **`CreditCeleste2partie`** (`C:\BTS\TP\KREYDER\C#\CreditCeleste2partie\CreditCeleste\CreditCeleste\`), tu as construit une application WinForms complète multi-fenêtres (`frmAccueil`, `frmIntroduction`, `frmVoiture`, plus `Credit`) :
+> Dans **`CreditCeleste`** et **`CreditCeleste2partie`** (`C:\BTS\TP\****\C#\CreditCeleste2partie\CreditCeleste\CreditCeleste\`), tu as construit une application WinForms complète multi-fenêtres (`frmAccueil`, `frmIntroduction`, `frmVoiture`, plus `Credit`) :
 >
 > 1. **Chargement initial (`_Load`) et alimentation d'une `ComboBox`** (`frmIntroduction.cs`) :
 > ```csharp

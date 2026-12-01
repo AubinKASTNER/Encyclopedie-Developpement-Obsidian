@@ -40,12 +40,12 @@ projets_bts:
 ## 📂 Cartographie de tes projets & TP BTS en SQL
 
 > [!example] Dans tes projets BTS
-> Tu as pratiqué la modélisation et SQL dans `/mnt/c/BTS/TP/TROESTLER/` et dans ton projet d'atelier professionnel **EDUQUIZ** (`/var/www/html/Cassin-SIO25-AP-PHP-.../database/init.sql`) :
+> Tu as pratiqué la modélisation et SQL dans `/mnt/c/BTS/TP/****/` et dans ton projet d'atelier professionnel **EDUQUIZ** (`/var/www/html/Cassin-SIO25-AP-PHP-.../database/init.sql`) :
 >
 > | Projet / TP | Contexte | Notions phares pratiquées |
 > | :--- | :--- | :--- |
 > | **EDUQUIZ** (`database/init.sql`) | AP BTS SIO PHP | Schéma complet 13 tables dont 4 tables N:N (`caracteriser`, `composer`, `cibler`, `passer`), `AUTO_INCREMENT`, `UNIQUE`, `CREATE USER` / `GRANT` |
-> | **JPO** (`TROESTLER/JPO/JPO.sql`) | Journée Portes Ouvertes | `utf8mb4`, `FORMATION` & `VISITEUR`, `INSERT` multi-lignes (28 formations), requêtes PHP |
+> | **JPO** (`****/JPO/JPO.sql`) | Journée Portes Ouvertes | `utf8mb4`, `FORMATION` & `VISITEUR`, `INSERT` multi-lignes (28 formations), requêtes PHP |
 > | **TP1_neptune** | Hôtel Neptune | 4 tables, clé primaire composite `[num_chbre] + [Jour]`, intégrité référentielle |
 > | **Looping & Scripts DDL** | `MANPOWER`, `PIZZA`, `SOPREMA` | MCD/MLD sous Looping, clés composites 4 colonnes (`SOPREMA`), normalisation 1FN/2FN/3FN (`PIZZA`) |
 > | **LOCAFLOT** (`SQL_Decouverte_GROUP_BY`) | Location d'embarcations | Agrégations `COUNT`, `GROUP BY`, jointures, relation N:N `louer` |
