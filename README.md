@@ -87,6 +87,27 @@ git push
 
 > **Bonne pratique :** synchronise toujours en fermant Obsidian sur le PC 1 avant d'éditer la même fiche sur le PC 2 afin d'éviter les conflits de fusion.
 
+### Utilisation derrière un proxy (école / entreprise)
+Si tu rencontres l'erreur `Failed to connect to github.com:443` lors d'un `push` ou d'un `pull` via **Obsidian Git** (même si un plugin comme *Global Proxy* est activé dans Obsidian), c'est parce que le binaire `git` lancé en arrière-plan n'utilise pas le proxy d'Obsidian.
+
+Configure le proxy **localement** pour ce dépôt (le fichier `.git/config` n'est jamais poussé sur GitHub, donc tes autres PC ne sont pas impactés) :
+
+```bash
+# Activer le proxy (remplace <IP_PROXY>:<PORT> par ton proxy, ex: 10.x.x.x:3128)
+git config http.proxy http://<IP_PROXY>:<PORT>
+
+# Si le proxy demande une authentification :
+git config http.proxy http://<UTILISATEUR>:<MOT_DE_PASSE>@<IP_PROXY>:<PORT>
+```
+
+Si tu utilises un PC portable et que tu rentres sur un réseau **sans proxy** (maison, partage de connexion), désactive-le simplement avec :
+
+```bash
+git config --unset http.proxy
+```
+
+> **Note :** utilise bien le préfixe `http://` (et non `https://`) pour `http.proxy` avec les proxys HTTP classiques (type Squid sur le port `3128`).
+
 ---
 
 ## Raccourcis utiles dans Obsidian
