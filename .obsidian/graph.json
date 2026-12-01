@@ -1,22 +1,128 @@
 {
-  "collapse-filter": true,
-  "search": "",
+  "collapse-filter": false,
+  "search": "-file:README -file:Bienvenue",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Accueil/00 - Sommaire\"",
+      "color": {
+        "a": 1,
+        "rgb": 15114496
+      }
+    },
+    {
+      "query": "path:\"Accueil/01 - C♯\"",
+      "color": {
+        "a": 1,
+        "rgb": 8141549
+      }
+    },
+    {
+      "query": "path:\"Accueil/02 - VB.NET\"",
+      "color": {
+        "a": 1,
+        "rgb": 5195493
+      }
+    },
+    {
+      "query": "path:\"Accueil/03 - C++\"",
+      "color": {
+        "a": 1,
+        "rgb": 2450411
+      }
+    },
+    {
+      "query": "path:\"Accueil/04 - Python\"",
+      "color": {
+        "a": 1,
+        "rgb": 165063
+      }
+    },
+    {
+      "query": "path:\"Accueil/05 - PHP\"",
+      "color": {
+        "a": 1,
+        "rgb": 9647082
+      }
+    },
+    {
+      "query": "path:\"Accueil/06 - JavaScript\"",
+      "color": {
+        "a": 1,
+        "rgb": 14251782
+      }
+    },
+    {
+      "query": "path:\"Accueil/07 - HTML & CSS\"",
+      "color": {
+        "a": 1,
+        "rgb": 15357964
+      }
+    },
+    {
+      "query": "path:\"Accueil/08 - SQL & Bases de Données\"",
+      "color": {
+        "a": 1,
+        "rgb": 890008
+      }
+    },
+    {
+      "query": "path:\"Accueil/09 - Rust\"",
+      "color": {
+        "a": 1,
+        "rgb": 12730636
+      }
+    },
+    {
+      "query": "path:\"Accueil/10 - TypeScript\"",
+      "color": {
+        "a": 1,
+        "rgb": 3242182
+      }
+    },
+    {
+      "query": "path:\"Accueil/11 - Go\"",
+      "color": {
+        "a": 1,
+        "rgb": 44504
+      }
+    },
+    {
+      "query": "path:\"Accueil/12 - JSON\" OR path:\"Accueil/13 - YAML\" OR path:\"Accueil/14 - XML\"",
+      "color": {
+        "a": 1,
+        "rgb": 366185
+      }
+    },
+    {
+      "query": "path:\"Accueil/15 - Diagrammes et Modélisation\"",
+      "color": {
+        "a": 1,
+        "rgb": 14362487
+      }
+    },
+    {
+      "query": "path:\"Accueil/16 - OS\"",
+      "color": {
+        "a": 1,
+        "rgb": 4674921
+      }
+    }
+  ],
   "collapse-display": true,
-  "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "showArrow": true,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 0.9,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.7197676585620864,
+  "centerStrength": 0.35,
+  "repelStrength": 16,
+  "linkStrength": 0.85,
+  "linkDistance": 180,
+  "scale": 0.3306952256265173,
   "close": true
 }
