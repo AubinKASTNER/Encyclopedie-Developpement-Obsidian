@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|← Noyau & FHS]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Utilisateurs & Droits →]]
+> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|← Noyau & FHS]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Utilisateurs & Droits →]]
 
 # ⌨️ Linux — Commandes Utiles et Manipulation de Fichiers
 
@@ -272,4 +272,4 @@ Les raccourcis sont affichés en bas d'écran (`^` signifie la touche `Ctrl`).
 - [[Linux - Scripts Bash et Automatisation (Cron)]] — Automatiser `find` et `tar` dans un script de sauvegarde
 
 > [!nav] Continuer la lecture
-> [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|← Noyau & FHS]] [[_Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Utilisateurs & Droits →]]
+> [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|← Noyau & FHS]] [[Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Utilisateurs & Droits →]]

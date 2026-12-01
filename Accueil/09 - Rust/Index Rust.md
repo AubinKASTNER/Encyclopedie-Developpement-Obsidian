@@ -12,12 +12,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 🦀 Index — Rust
 
 > [!info] Pourquoi du comment
-> **Rust** est un langage compilé en code machine natif, conçu pour offrir les performances de **[[_Index C++|C++]]** tout en éliminant à la compilation les bugs mémoire les plus dangereux (pointeurs nuls, fuites, débordements, *data races*), **sans ramasse-miettes** (*garbage collector*).
+> **Rust** est un langage compilé en code machine natif, conçu pour offrir les performances de **[[Index C++|C++]]** tout en éliminant à la compilation les bugs mémoire les plus dangereux (pointeurs nuls, fuites, débordements, *data races*), **sans ramasse-miettes** (*garbage collector*).
 >
 > Là où C# ou Python paient un coût à l'exécution pour gérer la mémoire automatiquement, Rust confie cette vérification au compilateur via un système unique : l'**Ownership** et le **Borrow Checker**. Si ton code compile, toute une catégorie de plantages en production est déjà éliminée.
 
@@ -36,7 +36,7 @@ projets_bts: []
 
 ## 🧭 Quand choisir Rust ? (Parallèles avec tes langages BTS)
 
-| Critère | [[_Index C++|C++]] | [[_Index C♯|C#]] / [[_Index Python|Python]] | **Rust** |
+| Critère | [[Index C++|C++]] | [[Index C♯|C#]] / [[Index Python|Python]] | **Rust** |
 | :--- | :--- | :--- | :--- |
 | **Gestion mémoire** | Manuelle (`new`/`delete`, RAII) | Automatique (*Garbage Collector*) | Automatique à la compilation (*Ownership*) |
 | **Pointeur `null`** | `nullptr` (crash possible) | `null` / `None` (`NullReferenceException`) | Aucun `null` : type `Option<T>` obligatoire |
@@ -53,6 +53,6 @@ projets_bts: []
 
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[_Index C++]] *(gestion mémoire bas niveau, références et pointeurs)*
-- [[_Index Go]] *(autre langage moderne compilé pour le backend et le cloud)*
+- [[Index C++]] *(gestion mémoire bas niveau, références et pointeurs)*
+- [[Index Go]] *(autre langage moderne compilé pour le backend et le cloud)*
 - [[JSON - Sérialisation Multi-Langages et API REST]]

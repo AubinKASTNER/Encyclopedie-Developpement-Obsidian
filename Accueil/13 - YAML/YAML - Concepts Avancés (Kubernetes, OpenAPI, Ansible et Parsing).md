@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|← Ancres & Cas Réels]] [[_Index XML|XML →]]
+> [[00 - Accueil|Accueil]] [[Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|← Ancres & Cas Réels]] [[Index XML|XML →]]
 
 # 🛡️ YAML — Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)
 
@@ -238,7 +238,7 @@ try {
 - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] — Ancres DRY et fichiers réels BTS
 - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] — Valider YAML et JSON via JSON Schema
 - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]] — Comparer la faille `yaml.load` avec la faille XXE en XML
-- [[_Index XML]] · [[_Index Python]] · [[_Index Go]]
+- [[Index XML]] · [[Index Python]] · [[Index Go]]
 
 > [!nav] Continuer la lecture
-> [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|← Ancres & Cas Réels]] [[_Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[_Index XML|XML →]]
+> [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|← Ancres & Cas Réels]] [[Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[Index XML|XML →]]

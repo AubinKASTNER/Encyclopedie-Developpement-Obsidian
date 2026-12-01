@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 🐘 Index PHP
 
@@ -57,7 +57,7 @@ projets_bts:
 ## 🎯 Feuille de route recommandée
 
 1. Consolider les réflexes de sécurité de base (`??`, `htmlspecialchars`, `declare(strict_types=1)`) dans [[PHP - Bases, Boucles, Fonctions et Formulaires]].
-2. Maîtriser le dialogue sécurisé avec MariaDB/PostgreSQL via [[PHP - Connexion Base de Données (PDO et mysqli)]] et [[_Index SQL]].
+2. Maîtriser le dialogue sécurisé avec MariaDB/PostgreSQL via [[PHP - Connexion Base de Données (PDO et mysqli)]] et [[Index SQL]].
 3. Finaliser l'architecture objet et MVC de ton projet **eduQuiz** avec [[PHP - POO, Namespaces et Autoloading PSR-4]], [[PHP - Architecture MVC et Routage]] et [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]].
 4. Industrialiser ton code avec [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] et découvrir la puissance d'un framework complet dans [[PHP - Introduction à Symfony]].
 
@@ -66,6 +66,6 @@ projets_bts:
 ## 🔗 Liens connexes
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[_Index SQL]]
-- [[_Index HTML & CSS]]
-- [[_Index JavaScript]]
+- [[Index SQL]]
+- [[Index HTML & CSS]]
+- [[Index JavaScript]]

@@ -12,12 +12,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|← Slices, Maps & Structs]] [[Go - Connexion Base de Données (database-sql et pgx)|Base de Données →]]
+> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|← Slices, Maps & Structs]] [[Go - Connexion Base de Données (database-sql et pgx)|Base de Données →]]
 
 # 🐹 Go — Interfaces, Génériques et Architecture par Packages
 
 > [!info] Pourquoi du comment
-> C'est l'une des idées les plus élégantes de Go : les **interfaces implicites**. Contrairement à [[_Index C♯|C#]] ou [[_Index PHP|PHP]], tu n'écris **jamais** `implements MonInterface`.
+> C'est l'une des idées les plus élégantes de Go : les **interfaces implicites**. Contrairement à [[Index C♯|C#]] ou [[Index PHP|PHP]], tu n'écris **jamais** `implements MonInterface`.
 >
 > Dès qu'une `struct` possède les méthodes demandées par une interface, elle la satisfait automatiquement ! Cela permet de découpler complètement tes modules et de créer des interfaces *côté consommateur*, exactement là où tu en as besoin (idéal pour les tests et les mocks).
 
@@ -192,11 +192,11 @@ mon-api/
 
 ## 🔗 Liens connexes
 
-- [[_Index Go]]
+- [[Index Go]]
 - [[00 - Accueil]]
 - [[Go - Tableaux, Slices, Maps, Pointeurs et Structs]]
 - [[Go - Connexion Base de Données (database-sql et pgx)]]
 - [[Rust - Traits, Génériques, Collections et Itérateurs]]
 
 > [!nav] Continuer la lecture
-> [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|← Slices, Maps & Structs]] [[_Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Connexion Base de Données (database-sql et pgx)|Base de Données →]]
+> [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|← Slices, Maps & Structs]] [[Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Connexion Base de Données (database-sql et pgx)|Base de Données →]]

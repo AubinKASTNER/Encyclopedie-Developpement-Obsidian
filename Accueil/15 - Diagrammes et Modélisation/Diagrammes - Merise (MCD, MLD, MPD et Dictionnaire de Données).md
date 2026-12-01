@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Séquence, Activité et États-Transitions|← Séquence & États]] [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture →]]
+> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Séquence, Activité et États-Transitions|← Séquence & États]] [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture →]]
 
 # Diagrammes — Merise (MCD, MLD, MPD et Dictionnaire de Données)
 
@@ -258,8 +258,8 @@ erDiagram
 
 ## 🔗 Liens connexes
 
-- [[_Index Diagrammes]]
-- [[_Index SQL]] — Index complet du chapitre SQL & Bases de Données
+- [[Index Diagrammes]]
+- [[Index SQL]] — Index complet du chapitre SQL & Bases de Données
 - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Fiche BDD dédiée à la normalisation et à l'intégrité
 - [[SQL - DDL - Création de Tables, Types et Contraintes]] — Traduction concrète du MLD/MPD en `CREATE TABLE`
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]] — Exploiter les clés étrangères et tables N-N en `JOIN`
@@ -269,4 +269,4 @@ erDiagram
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[Diagrammes - Séquence, Activité et États-Transitions|← Séquence & États]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture →]]
+> [[Diagrammes - Séquence, Activité et États-Transitions|← Séquence & États]] [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture →]]

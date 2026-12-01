@@ -15,7 +15,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Serveurs HTTP, API REST et JSON|← Serveurs HTTP & JSON]]
+> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Serveurs HTTP, API REST et JSON|← Serveurs HTTP & JSON]]
 
 # 🐹 Go — Concurrence (Goroutines, Channels) et Tests
 
@@ -224,17 +224,17 @@ go test -bench=. -benchmem ./...
 ```
 
 > [!tip] Active toujours `-race` dans ta CI et en local !
-> Contrairement à [[_Index Rust|Rust]] qui interdit les *data races* à la compilation, Go les laisse compiler mais offre un **détecteur dynamique redoutablement précis (`-race`)**. Lancer `go test -race ./...` repère instantanément deux goroutines qui accèdent à la même variable sans synchronisation.
+> Contrairement à [[Index Rust|Rust]] qui interdit les *data races* à la compilation, Go les laisse compiler mais offre un **détecteur dynamique redoutablement précis (`-race`)**. Lancer `go test -race ./...` repère instantanément deux goroutines qui accèdent à la même variable sans synchronisation.
 
 ---
 
 ## 🔗 Liens connexes
 
-- [[_Index Go]]
+- [[Index Go]]
 - [[00 - Accueil]]
 - [[Go - Serveurs HTTP, API REST et JSON]]
 - [[Go - Connexion Base de Données (database-sql et pgx)]]
 - [[Rust - Concurrence, Asynchrone et Concepts Avancés]]
 
 > [!nav] Continuer la lecture
-> [[Go - Serveurs HTTP, API REST et JSON|← Serveurs HTTP & JSON]] [[_Index Go|Index Go]] [[00 - Accueil|Accueil]]
+> [[Go - Serveurs HTTP, API REST et JSON|← Serveurs HTTP & JSON]] [[Index Go|Index Go]] [[00 - Accueil|Accueil]]

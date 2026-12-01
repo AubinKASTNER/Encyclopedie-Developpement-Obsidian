@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Manipulation du DOM et Événements|DOM & Événements →]]
+> [[00 - Accueil|Accueil]] [[Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Manipulation du DOM et Événements|DOM & Événements →]]
 
 # JS - Bases, Variables, Conditions, Boucles et Fonctions
 
@@ -185,11 +185,11 @@ additionner(10, 20, 5); // 35
 ---
 
 ## 🔗 Liens connexes
-- [[_Index JavaScript]]
+- [[Index JavaScript]]
 - [[00 - Accueil]]
 - [[JS - Manipulation du DOM et Événements]]
 - [[JS - JavaScript Moderne, Asynchrone et Fetch]]
 - [[PHP - Bases, Boucles, Fonctions et Formulaires]]
 
 > [!nav] Continuer la lecture
-> [[_Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - Manipulation du DOM et Événements|DOM & Événements →]]
+> [[Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - Manipulation du DOM et Événements|DOM & Événements →]]

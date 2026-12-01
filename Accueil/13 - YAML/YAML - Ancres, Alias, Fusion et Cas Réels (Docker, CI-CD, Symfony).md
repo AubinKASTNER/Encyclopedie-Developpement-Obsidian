@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[YAML - Syntaxe, Types, Listes, Blocs et Pièges|← Syntaxe & Pièges]] [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Kubernetes, OpenAPI & Parsing →]]
+> [[00 - Accueil|Accueil]] [[Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[YAML - Syntaxe, Types, Listes, Blocs et Pièges|← Syntaxe & Pièges]] [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Kubernetes, OpenAPI & Parsing →]]
 
 # 🔗 YAML — Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)
 
@@ -224,4 +224,4 @@ Et dans `SymfonyProject/my_project/config/packages/security.yaml`, tu configures
 - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — CI/CD GitHub Actions dans `AP-PHP`
 
 > [!nav] Continuer la lecture
-> [[YAML - Syntaxe, Types, Listes, Blocs et Pièges|← Syntaxe & Pièges]] [[_Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Kubernetes, OpenAPI & Parsing →]]
+> [[YAML - Syntaxe, Types, Listes, Blocs et Pièges|← Syntaxe & Pièges]] [[Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Kubernetes, OpenAPI & Parsing →]]

@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 📐 Index — Diagrammes et Modélisation (UML, Merise & Gestion de Projet)
 
@@ -88,7 +88,7 @@ projets_bts:
 
 ## 🔗 Liens transversaux indispensables
 
-- [[_Index SQL]] — Index complet SQL & Bases de Données
+- [[Index SQL]] — Index complet SQL & Bases de Données
 - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Complément SQL centré sur l'intégrité et le SGBDR
 - [[C♯ - POO - Classes, Encapsulation et Composition]] — Traduction concrète des classes UML en C#
 - [[C♯ - Héritage, Polymorphisme et Interfaces]] — Traduction de l'héritage et des interfaces en C#

@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 🗄️ Index — SQL & Bases de Données
 
@@ -57,10 +57,10 @@ projets_bts:
 ## 🔗 Liens connexes
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[_Index Diagrammes]] — Cours complet sur les diagrammes UML & Merise
+- [[Index Diagrammes]] — Cours complet sur les diagrammes UML & Merise
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Méthode Merise complète (Dictionnaire, MCD, MLD, 1FN/2FN/3FN, eduQuiz)
 - [[Diagrammes - Diagramme de Classes UML]] — Correspondance entre classes UML et tables SQL
-- [[_Index Python]]
+- [[Index Python]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 - [[C♯ - Connexion Base de Données (ADO.NET)]]

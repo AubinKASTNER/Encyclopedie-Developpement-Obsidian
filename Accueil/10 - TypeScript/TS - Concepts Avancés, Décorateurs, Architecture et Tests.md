@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Connexion Base de Données (Prisma et PostgreSQL)|← BDD (Prisma & PG)]] [[_Index TypeScript|Index TypeScript →]]
+> [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Connexion Base de Données (Prisma et PostgreSQL)|← BDD (Prisma & PG)]] [[Index TypeScript|Index TypeScript →]]
 
 # 🔷 TS - Concepts Avancés, Décorateurs, Architecture et Tests
 
@@ -22,7 +22,7 @@ projets_bts:
 > Au-delà du typage de variables et de classes, TypeScript dispose d'un véritable **langage de programmation au niveau des types**. Combiné à une architecture modulaire propre et à des tests unitaires automatisés (**Vitest**), il permet de rendre des catégories entières de bugs littéralement impossibles à compiler.
 
 > [!example] Passerelle avec tes acquis BTS
-> Si tu découvres aussi [[_Index Rust]], les **unions discriminées** de TypeScript sont l'équivalent direct des `enum` algébriques de Rust (`Result`, `Option`). Quant aux **décorateurs**, ils jouent un rôle très proche des attributs `[Authorize]` ou `[HttpGet]` de [[_Index C♯|C#]].
+> Si tu découvres aussi [[Index Rust]], les **unions discriminées** de TypeScript sont l'équivalent direct des `enum` algébriques de Rust (`Result`, `Option`). Quant aux **décorateurs**, ils jouent un rôle très proche des attributs `[Authorize]` ou `[HttpGet]` de [[Index C♯|C#]].
 
 ---
 
@@ -239,11 +239,11 @@ describe("calculerNotePourcentage", () => {
 
 ## 🔗 Liens connexes
 
-- [[_Index TypeScript]]
+- [[Index TypeScript]]
 - [[TS - Génériques, Type Narrowing et Types Utilitaires]]
-- [[_Index Rust]]
-- [[_Index C♯]]
-- [[_Index Go]]
+- [[Index Rust]]
+- [[Index C♯]]
+- [[Index Go]]
 
 > [!nav] Continuer la lecture
-> [[TS - Connexion Base de Données (Prisma et PostgreSQL)|← BDD (Prisma & PG)]] [[_Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[_Index TypeScript|Index TypeScript →]]
+> [[TS - Connexion Base de Données (Prisma et PostgreSQL)|← BDD (Prisma & PG)]] [[Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript →]]

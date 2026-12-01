@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Redirections, Pipes, Processus et Services (systemd)|← Pipes & Services]] [[Linux - Scripts Bash et Automatisation (Cron)|Bash & Cron →]]
+> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Redirections, Pipes, Processus et Services (systemd)|← Pipes & Services]] [[Linux - Scripts Bash et Automatisation (Cron)|Bash & Cron →]]
 
 # 🌐 Linux — Réseau, SSH, Pare-feu et Administration Serveur
 
@@ -244,4 +244,4 @@ En local, ajoute enfin `127.0.0.1 eduquiz.local` dans `/etc/hosts` (et `C:\Windo
 - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — Industrialiser toute cette configuration serveur avec Ansible
 
 > [!nav] Continuer la lecture
-> [[Linux - Redirections, Pipes, Processus et Services (systemd)|← Pipes & Services]] [[_Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Scripts Bash et Automatisation (Cron)|Bash & Cron →]]
+> [[Linux - Redirections, Pipes, Processus et Services (systemd)|← Pipes & Services]] [[Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Scripts Bash et Automatisation (Cron)|Bash & Cron →]]

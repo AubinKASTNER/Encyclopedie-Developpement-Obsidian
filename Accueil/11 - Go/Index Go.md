@@ -13,14 +13,14 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 🐹 Index — Go (Golang)
 
 > [!info] Pourquoi du comment
 > **Go** (souvent appelé *Golang*) a été conçu chez Google par des légendes de l'informatique (Ken Thompson, Rob Pike, Robert Griesemer) avec un objectif clair : **la simplicité radicale à grande échelle**.
 >
-> Là où [[_Index C++|C++]] et [[_Index Rust|Rust]] misent sur une richesse syntaxique extrême, Go n'a que **25 mots-clés**, compile en quelques millisecondes en un **binaire autonome unique** (zéro dépendance à installer sur le serveur) et intègre nativement une **concurrence légère** (*goroutines* et *channels*). C'est le langage derrière Docker, Kubernetes, Terraform et une immense part des backends cloud modernes.
+> Là où [[Index C++|C++]] et [[Index Rust|Rust]] misent sur une richesse syntaxique extrême, Go n'a que **25 mots-clés**, compile en quelques millisecondes en un **binaire autonome unique** (zéro dépendance à installer sur le serveur) et intègre nativement une **concurrence légère** (*goroutines* et *channels*). C'est le langage derrière Docker, Kubernetes, Terraform et une immense part des backends cloud modernes.
 
 ---
 
@@ -37,7 +37,7 @@ projets_bts: []
 
 ## 🧭 Quand choisir Go ? (Parallèles avec tes langages BTS)
 
-| Critère | [[_Index Python|Python]] / [[_Index PHP|PHP]] | [[_Index Rust|Rust]] | **Go** |
+| Critère | [[Index Python|Python]] / [[Index PHP|PHP]] | [[Index Rust|Rust]] | **Go** |
 | :--- | :--- | :--- | :--- |
 | **Prise en main** | Très rapide | Exigeante (Borrow Checker) | Très rapide (25 mots-clés !) |
 | **Déploiement** | Interpréteur + dépendances | Binaire natif unique | Binaire natif unique (compilation instantanée) |
@@ -54,6 +54,6 @@ projets_bts: []
 
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[_Index Rust]] *(autre langage moderne compilé)*
-- [[_Index C♯]] *(langage backend typé avec Garbage Collector)*
+- [[Index Rust]] *(autre langage moderne compilé)*
+- [[Index C♯]] *(langage backend typé avec Garbage Collector)*
 - [[JSON - Sérialisation Multi-Langages et API REST]]

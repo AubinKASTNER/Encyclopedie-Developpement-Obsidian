@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|Conditions & Boucles →]]
+> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|Conditions & Boucles →]]
 
 # C# — Bases, Variables et Console
 
@@ -180,7 +180,7 @@ double pourcentage = alea.NextDouble();   // Flottant entre 0.0 inclus et 1.0 ex
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C♯]]
+- [[Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Conditions et Boucles]]
 - [[C♯ - Dates, Exceptions et Fichiers]]
@@ -188,4 +188,4 @@ double pourcentage = alea.NextDouble();   // Flottant entre 0.0 inclus et 1.0 ex
 - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
-> [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Conditions et Boucles|Conditions & Boucles →]]
+> [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Conditions et Boucles|Conditions & Boucles →]]

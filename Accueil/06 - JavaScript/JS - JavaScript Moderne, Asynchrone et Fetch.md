@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Interactions UI, Modales et Timers|← UI, Modales & Timers]]
+> [[00 - Accueil|Accueil]] [[Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Interactions UI, Modales et Timers|← UI, Modales & Timers]]
 
 # JS - JavaScript Moderne, Asynchrone et Fetch
 
@@ -215,7 +215,7 @@ const player = new QuizPlayer(quiz);
 ---
 
 ## 🔗 Liens connexes
-- [[_Index JavaScript]]
+- [[Index JavaScript]]
 - [[00 - Accueil]]
 - [[JS - Bases, Variables, Conditions, Boucles et Fonctions]]
 - [[JS - Manipulation du DOM et Événements]]
@@ -223,4 +223,4 @@ const player = new QuizPlayer(quiz);
 - [[PHP - Architecture MVC et Routage]]
 
 > [!nav] Continuer la lecture
-> [[JS - Interactions UI, Modales et Timers|← UI, Modales & Timers]] [[_Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]]
+> [[JS - Interactions UI, Modales et Timers|← UI, Modales & Timers]] [[Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]]

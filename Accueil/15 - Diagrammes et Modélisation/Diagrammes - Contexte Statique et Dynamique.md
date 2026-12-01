@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation →]]
+> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation →]]
 
 # Diagrammes — Contexte Statique et Contexte Dynamique
 
@@ -140,10 +140,10 @@ En examen BTS SIO, il est fréquent de confondre le contexte statique, le contex
 
 ## 🔗 Liens connexes
 
-- [[_Index Diagrammes]]
+- [[Index Diagrammes]]
 - [[Diagrammes - Cas d'Utilisation (Use Case UML)]]
 - [[Diagrammes - Séquence, Activité et États-Transitions]]
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[_Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation →]]
+> [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation →]]

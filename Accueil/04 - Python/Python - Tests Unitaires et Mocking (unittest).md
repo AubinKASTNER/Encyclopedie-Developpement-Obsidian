@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Web Scraping et Interfaces Graphiques (PySide6)|← Scraping & PySide6]]
+> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Web Scraping et Interfaces Graphiques (PySide6)|← Scraping & PySide6]]
 
 # Python — Tests Unitaires et Mocking (`unittest`)
 
@@ -174,11 +174,11 @@ python3 -m unittest discover -v   # ou : pytest -v
 ---
 
 ## 🔗 Liens connexes
-- [[_Index Python]]
+- [[Index Python]]
 - [[00 - Accueil]]
 - [[Python - Fichiers, JSON, Dates, SMTP et SQLite]]
 - [[Python - POO en Python]]
 - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]]
 
 > [!nav] Continuer la lecture
-> [[Python - Web Scraping et Interfaces Graphiques (PySide6)|← Scraping & PySide6]] [[_Index Python|Index Python]] [[00 - Accueil|Accueil]]
+> [[Python - Web Scraping et Interfaces Graphiques (PySide6)|← Scraping & PySide6]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]]

@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Fonctions, Références et Pointeurs|← Fonctions & Pointeurs]] [[C++ - POO (Classes, Surcharge et Héritage)|POO C++ →]]
+> [[00 - Accueil|Accueil]] [[Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Fonctions, Références et Pointeurs|← Fonctions & Pointeurs]] [[C++ - POO (Classes, Surcharge et Héritage)|POO C++ →]]
 
 # C++ — Tableaux 1D-2D et Conteneurs STL
 
@@ -177,7 +177,7 @@ while (getline(entree, ligne))
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C++]]
+- [[Index C++]]
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - POO (Classes, Surcharge et Héritage)]]
@@ -185,4 +185,4 @@ while (getline(entree, ligne))
 - [[Python - Algorithmique Mathématique, Matrices et Graphes]]
 
 > [!nav] Continuer la lecture
-> [[C++ - Fonctions, Références et Pointeurs|← Fonctions & Pointeurs]] [[_Index C++|Index C++]] [[00 - Accueil|Accueil]] [[C++ - POO (Classes, Surcharge et Héritage)|POO C++ →]]
+> [[C++ - Fonctions, Références et Pointeurs|← Fonctions & Pointeurs]] [[Index C++|Index C++]] [[00 - Accueil|Accueil]] [[C++ - POO (Classes, Surcharge et Héritage)|POO C++ →]]

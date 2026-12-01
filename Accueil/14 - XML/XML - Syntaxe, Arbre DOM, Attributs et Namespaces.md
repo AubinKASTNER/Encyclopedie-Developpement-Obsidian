@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[_Index XML|← Index XML]] [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|Validation & XPath/XSLT →]]
+> [[00 - Accueil|Accueil]] [[Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[Index XML|← Index XML]] [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|Validation & XPath/XSLT →]]
 
 # 🏷️ XML — Syntaxe, Arbre DOM, Attributs et Namespaces
 
@@ -183,7 +183,7 @@ Extrait réel de `CreditCeleste/App.config` :
 - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)]] — Valider avec XSD, interroger avec XPath et transformer avec XSLT
 - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]] — Parsing en Python/C#/PHP et sécurité XXE
 - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] — Comprendre `<Reference>` et `<HintPath>` dans `CreditCeleste2partie`
-- [[_Index XML]]
+- [[Index XML]]
 
 > [!nav] Continuer la lecture
-> [[_Index XML|← Index XML]] [[_Index XML|Index XML]] [[00 - Accueil|Accueil]] [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|Validation & XPath/XSLT →]]
+> [[Index XML|← Index XML]] [[Index XML|Index XML]] [[00 - Accueil|Accueil]] [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|Validation & XPath/XSLT →]]

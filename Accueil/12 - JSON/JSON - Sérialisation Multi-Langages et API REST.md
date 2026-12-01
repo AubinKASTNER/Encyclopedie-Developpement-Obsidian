@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils|← Syntaxe & Outils]] [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JSON Schema, JWT & JSONB →]]
+> [[00 - Accueil|Accueil]] [[Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils|← Syntaxe & Outils]] [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JSON Schema, JWT & JSONB →]]
 
 # 🔌 JSON — Sérialisation Multi-Langages et API REST
 
@@ -280,7 +280,7 @@ Une bonne API renvoie toujours le même format d'erreur JSON afin que le front-e
 - [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils]] — Syntaxe RFC 8259 et manipulation avec `jq`
 - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] — Valider les payloads, sécuriser avec JWT et stocker en JSONB
 - [[PHP - Introduction à Symfony]] — Sérialisation et contrôleurs JSON dans ton projet Symfony
-- [[_Index Go]] · [[_Index Rust]] · [[_Index TypeScript]]
+- [[Index Go]] · [[Index Rust]] · [[Index TypeScript]]
 
 > [!nav] Continuer la lecture
-> [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils|← Syntaxe & Outils]] [[_Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JSON Schema, JWT & JSONB →]]
+> [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils|← Syntaxe & Outils]] [[Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JSON Schema, JWT & JSONB →]]

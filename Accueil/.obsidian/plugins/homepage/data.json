@@ -2,7 +2,7 @@
   "version": 5,
   "homepages": {
     "Main Homepage": {
-      "value": "Accueil/00 - Sommaire/00 - Accueil.md",
+      "value": "00 - Sommaire/00 - Accueil.md",
       "kind": "File",
       "openOnStartup": true,
       "openMode": "Replace all open notes",

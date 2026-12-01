@@ -1,7 +1,7 @@
 ---
 langage: C#
 aliases:
-  - "_Index C#"
+  - "Index C#"
 categorie: Index
 niveau: Fondamental
 tags:
@@ -24,7 +24,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[_Index C♯|C#]] [[_Index VB.NET|VB.NET]] [[_Index C++|C++]] [[_Index Python|Python]] [[_Index PHP|PHP]] [[_Index JavaScript|JavaScript]] [[_Index HTML & CSS|HTML & CSS]] [[_Index SQL|SQL]] [[_Index Rust|Rust]] [[_Index TypeScript|TypeScript]] [[_Index Go|Go]] [[_Index JSON|JSON]] [[_Index YAML|YAML]] [[_Index XML|XML]] [[_Index Diagrammes|Diagrammes]] [[_Index Linux|Linux]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
 
 # 🔷 Index — C# (.NET Framework 4.7.2)
 
@@ -75,6 +75,6 @@ projets_bts:
 ## 🔗 Liens connexes
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[_Index VB.NET]] *(même plateforme .NET / CLR que C#)*
-- [[_Index C++]] *(syntaxe parente issue de la famille C)*
-- [[_Index SQL]] *(requêtes exécutées via ADO.NET)*
+- [[Index VB.NET]] *(même plateforme .NET / CLR que C#)*
+- [[Index C++]] *(syntaxe parente issue de la famille C)*
+- [[Index SQL]] *(requêtes exécutées via ADO.NET)*

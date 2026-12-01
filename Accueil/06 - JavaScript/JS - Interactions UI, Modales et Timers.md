@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Manipulation du DOM et Événements|← DOM & Événements]] [[JS - JavaScript Moderne, Asynchrone et Fetch|ES6+, Async & Fetch →]]
+> [[00 - Accueil|Accueil]] [[Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Manipulation du DOM et Événements|← DOM & Événements]] [[JS - JavaScript Moderne, Asynchrone et Fetch|ES6+, Async & Fetch →]]
 
 # JS - Interactions UI, Modales et Timers
 
@@ -152,11 +152,11 @@ const prefsLues = JSON.parse(localStorage.getItem("preferences") ?? "{}");
 ---
 
 ## 🔗 Liens connexes
-- [[_Index JavaScript]]
+- [[Index JavaScript]]
 - [[00 - Accueil]]
 - [[JS - Manipulation du DOM et Événements]]
 - [[CSS - Responsive, Typographie, Variables et Animations]]
 - [[HTML - Structure Sémantique et Accessibilité]]
 
 > [!nav] Continuer la lecture
-> [[JS - Manipulation du DOM et Événements|← DOM & Événements]] [[_Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - JavaScript Moderne, Asynchrone et Fetch|ES6+, Async & Fetch →]]
+> [[JS - Manipulation du DOM et Événements|← DOM & Événements]] [[Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - JavaScript Moderne, Asynchrone et Fetch|ES6+, Async & Fetch →]]

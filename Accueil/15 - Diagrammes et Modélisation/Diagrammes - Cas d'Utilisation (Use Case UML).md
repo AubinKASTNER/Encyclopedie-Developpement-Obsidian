@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Contexte Statique et Dynamique|← Contexte]] [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes →]]
+> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Contexte Statique et Dynamique|← Contexte]] [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes →]]
 
 # Diagrammes — Cas d'Utilisation (Use Case UML)
 
@@ -159,7 +159,7 @@ Un schéma seul ne suffit jamais pour développer ou rédiger des tests. Chaque 
 
 ## 🔗 Liens connexes
 
-- [[_Index Diagrammes]]
+- [[Index Diagrammes]]
 - [[Diagrammes - Contexte Statique et Dynamique]]
 - [[Diagrammes - Diagramme de Classes UML]]
 - [[Diagrammes - Séquence, Activité et États-Transitions]]
@@ -167,4 +167,4 @@ Un schéma seul ne suffit jamais pour développer ou rédiger des tests. Chaque 
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[Diagrammes - Contexte Statique et Dynamique|← Contexte]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes →]]
+> [[Diagrammes - Contexte Statique et Dynamique|← Contexte]] [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes →]]

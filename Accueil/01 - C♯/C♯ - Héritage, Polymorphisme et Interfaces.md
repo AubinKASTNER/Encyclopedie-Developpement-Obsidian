@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - POO - Classes, Encapsulation et Composition|← POO : Classes & Composition]] [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interop VB.NET →]]
+> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - POO - Classes, Encapsulation et Composition|← POO : Classes & Composition]] [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interop VB.NET →]]
 
 # C# — Héritage, Polymorphisme et Interfaces
 
@@ -224,7 +224,7 @@ public class Entretien : IFacturable, IComparable<Entretien>
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C♯]]
+- [[Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
@@ -232,4 +232,4 @@ public class Entretien : IFacturable, IComparable<Entretien>
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - POO - Classes, Encapsulation et Composition|← POO : Classes & Composition]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interop VB.NET →]]
+> [[C♯ - POO - Classes, Encapsulation et Composition|← POO : Classes & Composition]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interop VB.NET →]]

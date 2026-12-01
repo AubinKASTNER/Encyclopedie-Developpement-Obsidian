@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Tableaux 1D-2D et Conteneurs STL|← Tableaux & STL]]
+> [[00 - Accueil|Accueil]] [[Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Tableaux 1D-2D et Conteneurs STL|← Tableaux & STL]]
 
 # C++ — POO (Classes, Surcharge et Héritage)
 
@@ -184,7 +184,7 @@ Si la classe mère n'a pas `virtual ~Date()`, faire `delete ptrDate;` sur une `D
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C++]]
+- [[Index C++]]
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
@@ -193,4 +193,4 @@ Si la classe mère n'a pas `virtual ~Date()`, faire `delete ptrDate;` sur une `D
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[C++ - Tableaux 1D-2D et Conteneurs STL|← Tableaux & STL]] [[_Index C++|Index C++]] [[00 - Accueil|Accueil]]
+> [[C++ - Tableaux 1D-2D et Conteneurs STL|← Tableaux & STL]] [[Index C++|Index C++]] [[00 - Accueil|Accueil]]

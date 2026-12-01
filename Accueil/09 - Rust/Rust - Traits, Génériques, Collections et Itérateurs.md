@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|← Structs & Erreurs]] [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|BDD & API Web →]]
+> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|← Structs & Erreurs]] [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|BDD & API Web →]]
 
 # 🦀 Rust — Traits, Génériques, Collections et Itérateurs
 
@@ -86,7 +86,7 @@ fn main() {
 
 ## 2. Génériques (`<T>`) : zéro duplication, zéro surcoût
 
-Comme les génériques de [[_Index C♯|C#]] ou les templates de [[_Index C++|C++]], les génériques permettent d'écrire une fonction ou une structure valable pour plusieurs types.
+Comme les génériques de [[Index C♯|C#]] ou les templates de [[Index C++|C++]], les génériques permettent d'écrire une fonction ou une structure valable pour plusieurs types.
 
 À la compilation, Rust effectue une **monomorphisation** : il génère une version machine spécialisée pour chaque type concret utilisé (`i32`, `f64`, etc.). Résultat : **aucun coût à l'exécution**.
 
@@ -114,7 +114,7 @@ fn main() {
 
 ## 3. Les Traits : le polymorphisme à la Rust
 
-Un **Trait** définit un comportement partagé par plusieurs types (très proche d'une `interface` en [[_Index C♯|C#]]). Particularité puissante : tu peux implémenter tes propres traits sur des types existants (même `i32` ou `String`), et fournir des méthodes par défaut.
+Un **Trait** définit un comportement partagé par plusieurs types (très proche d'une `interface` en [[Index C♯|C#]]). Particularité puissante : tu peux implémenter tes propres traits sur des types existants (même `i32` ou `String`), et fournir des méthodes par défaut.
 
 ```rust
 trait Facturable {
@@ -232,11 +232,11 @@ fn main() {
 
 ## 🔗 Liens connexes
 
-- [[_Index Rust]]
+- [[Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs]]
 - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]]
-- [[_Index C♯]]
+- [[Index C♯]]
 
 > [!nav] Continuer la lecture
-> [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|← Structs & Erreurs]] [[_Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|BDD & API Web →]]
+> [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|← Structs & Erreurs]] [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|BDD & API Web →]]

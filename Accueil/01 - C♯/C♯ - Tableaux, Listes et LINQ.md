@@ -23,7 +23,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
+> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
 
 # C# — Tableaux, Listes et LINQ
 
@@ -215,7 +215,7 @@ Vehicule v = lesVehicules.FirstOrDefault(x => x.getNumImma() == "AB-123-CD");
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C♯]]
+- [[Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Conditions et Boucles]]
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
@@ -223,4 +223,4 @@ Vehicule v = lesVehicules.FirstOrDefault(x => x.getNumImma() == "AB-123-CD");
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]
+> [[C♯ - Conditions et Boucles|← Conditions & Boucles]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition →]]

@@ -13,14 +13,14 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Bases, Variables, Conditions et Boucles|← Bases]] [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Structs & Erreurs →]]
+> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Bases, Variables, Conditions et Boucles|← Bases]] [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Structs & Erreurs →]]
 
 # 🦀 Rust — Ownership, Borrowing et Lifetimes
 
 > [!info] Pourquoi du comment
 > C'est **la** fiche la plus importante de Rust. Dans les autres langages, la gestion de la mémoire suit deux voies opposées :
-> - **Manuelle** ([[_Index C++|C++]]) : rapide, mais un oubli de `delete` crée une fuite mémoire, et un double `delete` ou un pointeur pendant (*dangling pointer*) provoque un crash ou une faille de sécurité.
-> - **Ramasse-miettes / Garbage Collector** ([[_Index C♯|C#]], [[_Index Python|Python]], [[_Index Go|Go]]) : confortable, mais consomme plus de RAM et déclenche des pauses.
+> - **Manuelle** ([[Index C++|C++]]) : rapide, mais un oubli de `delete` crée une fuite mémoire, et un double `delete` ou un pointeur pendant (*dangling pointer*) provoque un crash ou une faille de sécurité.
+> - **Ramasse-miettes / Garbage Collector** ([[Index C♯|C#]], [[Index Python|Python]], [[Index Go|Go]]) : confortable, mais consomme plus de RAM et déclenche des pauses.
 >
 > Rust invente une **troisième voie** : l'**Ownership** (propriété). Le compilateur trace exactement *qui possède quelle donnée* et insère automatiquement sa libération dès que le propriétaire sort de portée — coût nul à l'exécution, zéro bug mémoire !
 
@@ -228,11 +228,11 @@ fn main() {
 
 ## 🔗 Liens connexes
 
-- [[_Index Rust]]
+- [[Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Bases, Variables, Conditions et Boucles]]
 - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 
 > [!nav] Continuer la lecture
-> [[Rust - Bases, Variables, Conditions et Boucles|← Bases]] [[_Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Structs & Erreurs →]]
+> [[Rust - Bases, Variables, Conditions et Boucles|← Bases]] [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Structs & Erreurs →]]

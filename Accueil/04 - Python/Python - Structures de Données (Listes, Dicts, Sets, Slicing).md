@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fonctions, Récursivité et Lambdas|← Fonctions & Lambdas]] [[Python - Algorithmique Mathématique, Matrices et Graphes|Maths, Matrices & Graphes →]]
+> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fonctions, Récursivité et Lambdas|← Fonctions & Lambdas]] [[Python - Algorithmique Mathématique, Matrices et Graphes|Maths, Matrices & Graphes →]]
 
 # Python — Structures de Données (Listes, Dicts, Sets, Slicing)
 
@@ -229,11 +229,11 @@ initiales = {nom[0] for nom in noms}                   # {'A', 'B'}
 ---
 
 ## 🔗 Liens connexes
-- [[_Index Python]]
+- [[Index Python]]
 - [[00 - Accueil]]
 - [[Python - Bases, Conditions, Boucles et Exceptions]]
 - [[Python - Algorithmique Mathématique, Matrices et Graphes]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
 
 > [!nav] Continuer la lecture
-> [[Python - Fonctions, Récursivité et Lambdas|← Fonctions & Lambdas]] [[_Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Algorithmique Mathématique, Matrices et Graphes|Maths, Matrices & Graphes →]]
+> [[Python - Fonctions, Récursivité et Lambdas|← Fonctions & Lambdas]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Algorithmique Mathématique, Matrices et Graphes|Maths, Matrices & Graphes →]]

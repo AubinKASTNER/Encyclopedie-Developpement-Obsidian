@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|← Utilisateurs & Droits]] [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Réseau, SSH & LAMP →]]
+> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|← Utilisateurs & Droits]] [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Réseau, SSH & LAMP →]]
 
 # 🔄 Linux — Redirections, Pipes, Processus et Services (`systemd`)
 
@@ -216,4 +216,4 @@ lscpu
 - [[Linux - Scripts Bash et Automatisation (Cron)]] — Rediriger la sortie des tâches planifiées `cron` dans un fichier de log
 
 > [!nav] Continuer la lecture
-> [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|← Utilisateurs & Droits]] [[_Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Réseau, SSH & LAMP →]]
+> [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|← Utilisateurs & Droits]] [[Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Réseau, SSH & LAMP →]]

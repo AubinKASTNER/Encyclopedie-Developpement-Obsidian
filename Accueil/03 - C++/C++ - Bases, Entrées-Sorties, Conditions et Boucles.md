@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Fonctions, Références et Pointeurs|Fonctions & Pointeurs →]]
+> [[00 - Accueil|Accueil]] [[Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[C++ - Fonctions, Références et Pointeurs|Fonctions & Pointeurs →]]
 
 # C++ — Bases, Entrées-Sorties, Conditions et Boucles
 
@@ -174,7 +174,7 @@ int alea(int min, int max)
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C++]]
+- [[Index C++]]
 - [[00 - Accueil]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 - [[C++ - Tableaux 1D-2D et Conteneurs STL]]
@@ -182,4 +182,4 @@ int alea(int min, int max)
 - [[C♯ - Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
-> [[_Index C++|Index C++]] [[00 - Accueil|Accueil]] [[C++ - Fonctions, Références et Pointeurs|Fonctions & Pointeurs →]]
+> [[Index C++|Index C++]] [[00 - Accueil|Accueil]] [[C++ - Fonctions, Références et Pointeurs|Fonctions & Pointeurs →]]

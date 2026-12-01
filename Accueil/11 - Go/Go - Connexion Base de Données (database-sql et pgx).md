@@ -15,7 +15,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Interfaces, Génériques et Architecture par Packages|← Interfaces & Packages]] [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP & JSON →]]
+> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Interfaces, Génériques et Architecture par Packages|← Interfaces & Packages]] [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP & JSON →]]
 
 # 🐹 Go — Connexion Base de Données (`database/sql` et `pgx`)
 
@@ -215,7 +215,7 @@ func TransfererSolde(ctx context.Context, db *sql.DB, sourceID, cibleID int, mon
 
 ## 🔗 Liens connexes
 
-- [[_Index Go]]
+- [[Index Go]]
 - [[00 - Accueil]]
 - [[Go - Interfaces, Génériques et Architecture par Packages]]
 - [[Go - Serveurs HTTP, API REST et JSON]]
@@ -224,4 +224,4 @@ func TransfererSolde(ctx context.Context, db *sql.DB, sourceID, cibleID int, mon
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
-> [[Go - Interfaces, Génériques et Architecture par Packages|← Interfaces & Packages]] [[_Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP & JSON →]]
+> [[Go - Interfaces, Génériques et Architecture par Packages|← Interfaces & Packages]] [[Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP & JSON →]]

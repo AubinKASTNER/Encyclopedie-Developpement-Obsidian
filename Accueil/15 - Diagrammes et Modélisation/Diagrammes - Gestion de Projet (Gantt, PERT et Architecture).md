@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|← Merise]]
+> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|← Merise]]
 
 # Diagrammes — Gestion de Projet (Gantt, PERT et Architecture)
 
@@ -177,13 +177,13 @@ flowchart LR
 
 ## 🔗 Liens connexes
 
-- [[_Index Diagrammes]]
+- [[Index Diagrammes]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]]
 - [[Diagrammes - Contexte Statique et Dynamique]]
 - [[PHP - Architecture MVC et Routage]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- [[_Index SQL]]
+- [[Index SQL]]
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|← Merise]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]]
+> [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|← Merise]] [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]]

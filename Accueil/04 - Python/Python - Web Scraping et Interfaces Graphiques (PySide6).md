@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fichiers, JSON, Dates, SMTP et SQLite|← Fichiers, JSON & SQLite]] [[Python - Tests Unitaires et Mocking (unittest)|Tests Unitaires →]]
+> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fichiers, JSON, Dates, SMTP et SQLite|← Fichiers, JSON & SQLite]] [[Python - Tests Unitaires et Mocking (unittest)|Tests Unitaires →]]
 
 # Python — Web Scraping et Interfaces Graphiques (PySide6)
 
@@ -180,11 +180,11 @@ class FenetreAgenda(QtWidgets.QMainWindow):
 ---
 
 ## 🔗 Liens connexes
-- [[_Index Python]]
+- [[Index Python]]
 - [[00 - Accueil]]
 - [[Python - POO en Python]]
 - [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]]
 - [[Python - Fichiers, JSON, Dates, SMTP et SQLite]]
 
 > [!nav] Continuer la lecture
-> [[Python - Fichiers, JSON, Dates, SMTP et SQLite|← Fichiers, JSON & SQLite]] [[_Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Tests Unitaires et Mocking (unittest)|Tests Unitaires →]]
+> [[Python - Fichiers, JSON, Dates, SMTP et SQLite|← Fichiers, JSON & SQLite]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Tests Unitaires et Mocking (unittest)|Tests Unitaires →]]

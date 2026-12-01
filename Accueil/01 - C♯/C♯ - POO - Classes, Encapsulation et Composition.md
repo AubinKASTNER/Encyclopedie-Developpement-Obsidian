@@ -24,7 +24,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
+> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
 
 # C# — POO : Classes, Encapsulation et Composition
 
@@ -248,7 +248,7 @@ fen.BringToFront();
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C♯]]
+- [[Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Héritage, Polymorphisme et Interfaces]]
 - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
@@ -256,4 +256,4 @@ fen.BringToFront();
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]
+> [[C♯ - Tableaux, Listes et LINQ|← Tableaux, Listes & LINQ]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage & Polymorphisme →]]

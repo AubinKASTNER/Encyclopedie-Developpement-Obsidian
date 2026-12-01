@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|← Modélisation Merise]] [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|DQL : SELECT & JOIN →]]
+> [[00 - Accueil|Accueil]] [[Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|← Modélisation Merise]] [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|DQL : SELECT & JOIN →]]
 
 # SQL — DDL : Création de Tables, Types et Contraintes
 
@@ -200,7 +200,7 @@ CREATE TABLE Signature (
 ---
 
 ## 🔗 Liens connexes
-- [[_Index SQL]]
+- [[Index SQL]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Passage du MLD au script SQL `CREATE TABLE` (MPD)
 - [[Diagrammes - Diagramme de Classes UML]] — Correspondance classes persistantes ↔ tables DDL
 - [[00 - Accueil]]
@@ -209,4 +209,4 @@ CREATE TABLE Signature (
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 
 > [!nav] Continuer la lecture
-> [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|← Modélisation Merise]] [[_Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|DQL : SELECT & JOIN →]]
+> [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|← Modélisation Merise]] [[Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|DQL : SELECT & JOIN →]]

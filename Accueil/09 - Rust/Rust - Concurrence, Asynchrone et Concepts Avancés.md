@@ -15,7 +15,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|← BDD & API Web]]
+> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|← BDD & API Web]]
 
 # 🦀 Rust — Concurrence, Asynchrone et Concepts Avancés
 
@@ -247,11 +247,11 @@ cargo test
 
 ## 🔗 Liens connexes
 
-- [[_Index Rust]]
+- [[Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Ownership, Borrowing et Lifetimes]]
 - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]]
 - [[Go - Concurrence (Goroutines, Channels) et Tests]]
 
 > [!nav] Continuer la lecture
-> [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|← BDD & API Web]] [[_Index Rust|Index Rust]] [[00 - Accueil|Accueil]]
+> [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|← BDD & API Web]] [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]]

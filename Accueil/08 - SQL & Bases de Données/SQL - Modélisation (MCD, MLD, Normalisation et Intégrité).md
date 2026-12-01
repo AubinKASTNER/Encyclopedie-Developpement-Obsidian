@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DDL - Création de Tables, Types et Contraintes|DDL : Tables →]]
+> [[00 - Accueil|Accueil]] [[Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DDL - Création de Tables, Types et Contraintes|DDL : Tables →]]
 
 # SQL — Modélisation (MCD, MLD, Normalisation et Intégrité)
 
@@ -139,8 +139,8 @@ Tu l'as travaillée notamment dans `TP1 SQL` (pizzéria **SIONE**). Les trois fo
 ---
 
 ## 🔗 Liens connexes
-- [[_Index SQL]]
-- [[_Index Diagrammes]] — Cours complet de modélisation & diagrammes
+- [[Index SQL]]
+- [[Index Diagrammes]] — Cours complet de modélisation & diagrammes
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Cours approfondi Merise (Dictionnaire des données, règles MCD → MLD, UML vs Merise)
 - [[Diagrammes - Diagramme de Classes UML]] — Lien entre classes objet UML et tables relationnelles
 - [[00 - Accueil]]
@@ -149,4 +149,4 @@ Tu l'as travaillée notamment dans `TP1 SQL` (pizzéria **SIONE**). Les trois fo
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 
 > [!nav] Continuer la lecture
-> [[_Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DDL - Création de Tables, Types et Contraintes|DDL : Tables →]]
+> [[Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DDL - Création de Tables, Types et Contraintes|DDL : Tables →]]

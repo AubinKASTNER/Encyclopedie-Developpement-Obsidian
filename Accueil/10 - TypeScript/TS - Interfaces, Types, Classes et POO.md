@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Bases, Typage Statique, Conditions et Boucles|← Bases & Typage]] [[TS - Génériques, Type Narrowing et Types Utilitaires|Génériques & Narrowing →]]
+> [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Bases, Typage Statique, Conditions et Boucles|← Bases & Typage]] [[TS - Génériques, Type Narrowing et Types Utilitaires|Génériques & Narrowing →]]
 
 # 🔷 TS - Interfaces, Types, Classes et POO
 
@@ -249,10 +249,10 @@ demarrerQuiz("DIFFICILE");
 
 ## 🔗 Liens connexes
 
-- [[_Index TypeScript]]
+- [[Index TypeScript]]
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[C♯ - Héritage, Polymorphisme et Interfaces]]
 - [[TS - Génériques, Type Narrowing et Types Utilitaires]]
 
 > [!nav] Continuer la lecture
-> [[TS - Bases, Typage Statique, Conditions et Boucles|← Bases & Typage]] [[_Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Génériques, Type Narrowing et Types Utilitaires|Génériques & Narrowing →]]
+> [[TS - Bases, Typage Statique, Conditions et Boucles|← Bases & Typage]] [[Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Génériques, Type Narrowing et Types Utilitaires|Génériques & Narrowing →]]

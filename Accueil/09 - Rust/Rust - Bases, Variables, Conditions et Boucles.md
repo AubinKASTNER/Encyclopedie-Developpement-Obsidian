@@ -13,12 +13,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Ownership, Borrowing et Lifetimes|Ownership →]]
+> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Ownership, Borrowing et Lifetimes|Ownership →]]
 
 # 🦀 Rust — Bases, Variables, Conditions et Boucles
 
 > [!info] Pourquoi du comment
-> Rust a été créé chez Mozilla pour résoudre un dilemme vieux de 40 ans : comment écrire des programmes aussi rapides que du **[[_Index C++|C++]]** sans subir les failles de sécurité mémoire (environ 70 % des vulnérabilités critiques des grands systèmes).
+> Rust a été créé chez Mozilla pour résoudre un dilemme vieux de 40 ans : comment écrire des programmes aussi rapides que du **[[Index C++|C++]]** sans subir les failles de sécurité mémoire (environ 70 % des vulnérabilités critiques des grands systèmes).
 >
 > Sa réponse repose sur trois piliers : une **sûreté mémoire vérifiée à la compilation**, un **typage statique très expressif**, et une **immuabilité par défaut** qui réduit drastiquement les effets de bord inattendus.
 
@@ -62,7 +62,7 @@ fn main() {
 
 ## 2. Variables : immuables par défaut (`let`, `let mut`, `const`)
 
-En [[_Index C♯|C#]], [[_Index Python|Python]] ou [[_Index PHP|PHP]], une variable est modifiable par défaut. En Rust, c'est l'inverse : **toute variable déclarée avec `let` est immuable** tant que tu n'écris pas explicitement `mut`.
+En [[Index C♯|C#]], [[Index Python|Python]] ou [[Index PHP|PHP]], une variable est modifiable par défaut. En Rust, c'est l'inverse : **toute variable déclarée avec `let` est immuable** tant que tu n'écris pas explicitement `mut`.
 
 > [!info] Pourquoi ce choix ?
 > Quand tu lis une fonction de 50 lignes, savoir qu'une variable ne changera *jamais* de valeur allège immédiatement ta charge mentale et permet au compilateur d'optimiser davantage.
@@ -256,11 +256,11 @@ fn afficher_banniere(titre: &str) {
 
 ## 🔗 Liens connexes
 
-- [[_Index Rust]]
+- [[Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Ownership, Borrowing et Lifetimes]]
 - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs]]
-- [[_Index C++]]
+- [[Index C++]]
 
 > [!nav] Continuer la lecture
-> [[_Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Ownership, Borrowing et Lifetimes|Ownership →]]
+> [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Ownership, Borrowing et Lifetimes|Ownership →]]

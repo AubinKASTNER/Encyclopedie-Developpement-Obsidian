@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Cas d'Utilisation (Use Case UML)|← Cas d'Utilisation]] [[Diagrammes - Séquence, Activité et États-Transitions|Séquence & États →]]
+> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Cas d'Utilisation (Use Case UML)|← Cas d'Utilisation]] [[Diagrammes - Séquence, Activité et États-Transitions|Séquence & États →]]
 
 # Diagrammes — Diagramme de Classes UML
 
@@ -283,11 +283,11 @@ class CsrfMiddleware implements MiddlewareInterface
 
 ## 🔗 Liens connexes
 
-- [[_Index Diagrammes]]
+- [[Index Diagrammes]]
 - [[Diagrammes - Cas d'Utilisation (Use Case UML)]]
 - [[Diagrammes - Séquence, Activité et États-Transitions]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Comparaison multiplicités UML vs cardinalités Merise
-- [[_Index SQL]] — Index SQL & Bases de Données
+- [[Index SQL]] — Index SQL & Bases de Données
 - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Passer des classes métier aux tables relationnelles
 - [[SQL - DDL - Création de Tables, Types et Contraintes]] — Traduire les classes persistantes en tables SQL
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
@@ -296,4 +296,4 @@ class CsrfMiddleware implements MiddlewareInterface
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[Diagrammes - Cas d'Utilisation (Use Case UML)|← Cas d'Utilisation]] [[_Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Séquence, Activité et États-Transitions|Séquence & États →]]
+> [[Diagrammes - Cas d'Utilisation (Use Case UML)|← Cas d'Utilisation]] [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Séquence, Activité et États-Transitions|Séquence & États →]]

@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Interfaces, Types, Classes et POO|← Interfaces & POO]] [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|Async, Fetch & API →]]
+> [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Interfaces, Types, Classes et POO|← Interfaces & POO]] [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|Async, Fetch & API →]]
 
 # 🔷 TS - Génériques, Type Narrowing et Types Utilitaires
 
@@ -21,7 +21,7 @@ projets_bts:
 > C'est ici que TypeScript devient vraiment puissant. Les **génériques** permettent d'écrire du code réutilisable sans perdre le typage, le **Type Narrowing** permet de prouver au compilateur le type réel d'une variable à un endroit précis, et les **Types Utilitaires** dérivent automatiquement de nouveaux types sans jamais dupliquer tes interfaces.
 
 > [!example] Passerelle avec tes acquis BTS
-> En [[_Index C♯]], tu connais déjà les génériques à travers `List<T>` ou `Dictionary<TKey, TValue>`. TypeScript reprend cette syntaxe `<T>`, mais l'intègre à un système de types encore plus expressif capable de transformer des structures entières en une ligne.
+> En [[Index C♯]], tu connais déjà les génériques à travers `List<T>` ou `Dictionary<TKey, TValue>`. TypeScript reprend cette syntaxe `<T>`, mais l'intègre à un système de types encore plus expressif capable de transformer des structures entières en une ligne.
 
 ---
 
@@ -257,10 +257,10 @@ type ProfilResolu = Awaited<PromesseProfil>;             // { id: number; pseudo
 
 ## 🔗 Liens connexes
 
-- [[_Index TypeScript]]
+- [[Index TypeScript]]
 - [[TS - Interfaces, Types, Classes et POO]]
 - [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
 - [[TS - Concepts Avancés, Décorateurs, Architecture et Tests]]
 
 > [!nav] Continuer la lecture
-> [[TS - Interfaces, Types, Classes et POO|← Interfaces & POO]] [[_Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|Async, Fetch & API →]]
+> [[TS - Interfaces, Types, Classes et POO|← Interfaces & POO]] [[Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|Async, Fetch & API →]]

@@ -23,7 +23,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[C♯ - WinForms et Événements|WinForms & Événements →]]
+> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[C♯ - WinForms et Événements|WinForms & Événements →]]
 
 # C# — Bibliothèques DLL et Interopérabilité VB.NET
 
@@ -176,12 +176,12 @@ Grâce au **CTS** (*Common Type System*) de .NET, les types correspondent exacte
 ---
 
 ## 🔗 Liens connexes
-- [[_Index C♯]]
+- [[Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[C♯ - WinForms et Événements]]
 - [[VB.NET - Procédures, Fonctions et POO (DLL)]]
-- [[_Index VB.NET]]
+- [[Index VB.NET]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[_Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - WinForms et Événements|WinForms & Événements →]]
+> [[C♯ - Héritage, Polymorphisme et Interfaces|← Héritage & Polymorphisme]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - WinForms et Événements|WinForms & Événements →]]

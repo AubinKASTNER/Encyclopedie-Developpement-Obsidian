@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - Procédures, Fonctions et POO (DLL)|← Fonctions & POO (DLL)]] [[VB.NET - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[00 - Accueil|Accueil]] [[Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - Procédures, Fonctions et POO (DLL)|← Fonctions & POO (DLL)]] [[VB.NET - Connexion Base de Données (ADO.NET)|ADO.NET →]]
 
 # VB.NET — WinForms, Événements et Dates
 
@@ -147,7 +147,7 @@ End Sub
 ---
 
 ## 🔗 Liens connexes
-- [[_Index VB.NET]]
+- [[Index VB.NET]]
 - [[00 - Accueil]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - [[VB.NET - Connexion Base de Données (ADO.NET)]]
@@ -155,4 +155,4 @@ End Sub
 - [[C♯ - Dates, Exceptions et Fichiers]]
 
 > [!nav] Continuer la lecture
-> [[VB.NET - Procédures, Fonctions et POO (DLL)|← Fonctions & POO (DLL)]] [[_Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[VB.NET - Procédures, Fonctions et POO (DLL)|← Fonctions & POO (DLL)]] [[Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - Connexion Base de Données (ADO.NET)|ADO.NET →]]

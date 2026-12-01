@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[CSS - Sélecteurs, Box Model, Flexbox et Grid|← Flexbox & Grid]]
+> [[00 - Accueil|Accueil]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[CSS - Sélecteurs, Box Model, Flexbox et Grid|← Flexbox & Grid]]
 
 # CSS - Responsive, Typographie, Variables et Animations
 
@@ -150,11 +150,11 @@ h1 {
 ---
 
 ## 🔗 Liens connexes
-- [[_Index HTML & CSS]]
+- [[Index HTML & CSS]]
 - [[00 - Accueil]]
 - [[CSS - Sélecteurs, Box Model, Flexbox et Grid]]
 - [[HTML - Structure Sémantique et Accessibilité]]
 - [[JS - Interactions UI, Modales et Timers]]
 
 > [!nav] Continuer la lecture
-> [[CSS - Sélecteurs, Box Model, Flexbox et Grid|← Flexbox & Grid]] [[_Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]]
+> [[CSS - Sélecteurs, Box Model, Flexbox et Grid|← Flexbox & Grid]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]]

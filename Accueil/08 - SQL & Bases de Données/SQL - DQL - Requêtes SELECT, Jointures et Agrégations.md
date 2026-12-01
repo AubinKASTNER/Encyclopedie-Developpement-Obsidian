@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[_Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DDL - Création de Tables, Types et Contraintes|← DDL : Tables]] [[SQL - DML, Transactions, Administration et Sécurité|DML & Transactions →]]
+> [[00 - Accueil|Accueil]] [[Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DDL - Création de Tables, Types et Contraintes|← DDL : Tables]] [[SQL - DML, Transactions, Administration et Sécurité|DML & Transactions →]]
 
 # SQL — DQL : Requêtes `SELECT`, Jointures et Agrégations
 
@@ -232,7 +232,7 @@ JOIN Production ON Production.Id = produire.IdProduction;
 ---
 
 ## 🔗 Liens connexes
-- [[_Index SQL]]
+- [[Index SQL]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Lire le MLD (PK/FK et tables N-N) pour construire tes `JOIN` sans erreur
 - [[00 - Accueil]]
 - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]]
@@ -241,4 +241,4 @@ JOIN Production ON Production.Id = produire.IdProduction;
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 
 > [!nav] Continuer la lecture
-> [[SQL - DDL - Création de Tables, Types et Contraintes|← DDL : Tables]] [[_Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DML, Transactions, Administration et Sécurité|DML & Transactions →]]
+> [[SQL - DDL - Création de Tables, Types et Contraintes|← DDL : Tables]] [[Index SQL|Index SQL]] [[00 - Accueil|Accueil]] [[SQL - DML, Transactions, Administration et Sécurité|DML & Transactions →]]

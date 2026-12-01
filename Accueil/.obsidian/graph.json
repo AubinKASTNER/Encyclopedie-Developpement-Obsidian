@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-file:README -file:Bienvenue",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,108 +8,122 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"Accueil/00 - Sommaire\"",
+      "query": "path:\"00 - Sommaire\"",
       "color": {
         "a": 1,
         "rgb": 15114496
       }
     },
     {
-      "query": "path:\"Accueil/01 - C♯\"",
+      "query": "path:\"01 - C♯\"",
       "color": {
         "a": 1,
         "rgb": 8141549
       }
     },
     {
-      "query": "path:\"Accueil/02 - VB.NET\"",
+      "query": "path:\"02 - VB.NET\"",
       "color": {
         "a": 1,
         "rgb": 5195493
       }
     },
     {
-      "query": "path:\"Accueil/03 - C++\"",
+      "query": "path:\"03 - C++\"",
       "color": {
         "a": 1,
         "rgb": 2450411
       }
     },
     {
-      "query": "path:\"Accueil/04 - Python\"",
+      "query": "path:\"04 - Python\"",
       "color": {
         "a": 1,
         "rgb": 165063
       }
     },
     {
-      "query": "path:\"Accueil/05 - PHP\"",
+      "query": "path:\"05 - PHP\"",
       "color": {
         "a": 1,
         "rgb": 9647082
       }
     },
     {
-      "query": "path:\"Accueil/06 - JavaScript\"",
+      "query": "path:\"06 - JavaScript\"",
       "color": {
         "a": 1,
         "rgb": 14251782
       }
     },
     {
-      "query": "path:\"Accueil/07 - HTML & CSS\"",
+      "query": "path:\"07 - HTML & CSS\"",
       "color": {
         "a": 1,
         "rgb": 15357964
       }
     },
     {
-      "query": "path:\"Accueil/08 - SQL & Bases de Données\"",
+      "query": "path:\"08 - SQL & Bases de Données\"",
       "color": {
         "a": 1,
         "rgb": 890008
       }
     },
     {
-      "query": "path:\"Accueil/09 - Rust\"",
+      "query": "path:\"09 - Rust\"",
       "color": {
         "a": 1,
         "rgb": 12730636
       }
     },
     {
-      "query": "path:\"Accueil/10 - TypeScript\"",
+      "query": "path:\"10 - TypeScript\"",
       "color": {
         "a": 1,
         "rgb": 3242182
       }
     },
     {
-      "query": "path:\"Accueil/11 - Go\"",
+      "query": "path:\"11 - Go\"",
       "color": {
         "a": 1,
         "rgb": 44504
       }
     },
     {
-      "query": "path:\"Accueil/12 - JSON\" OR path:\"Accueil/13 - YAML\" OR path:\"Accueil/14 - XML\"",
+      "query": "path:\"12 - JSON\" OR path:\"13 - YAML\" OR path:\"14 - XML\"",
       "color": {
         "a": 1,
         "rgb": 366185
       }
     },
     {
-      "query": "path:\"Accueil/15 - Diagrammes et Modélisation\"",
+      "query": "path:\"15 - Diagrammes et Modélisation\"",
       "color": {
         "a": 1,
         "rgb": 14362487
       }
     },
     {
-      "query": "path:\"Accueil/16 - OS\"",
+      "query": "path:\"16 - OS\"",
       "color": {
         "a": 1,
         "rgb": 4674921
+      }
+    },
+    {
+      "query": "path:\"17 - Docker\"",
+      "color": {
+        "a": 1,
+        "rgb": 2397933
+      }
+    },
+    {
+      "query": "path:\"18 - Apache\"",
+      "color": {
+        "a": 1,
+        "rgb": 13771048
       }
     }
   ],
