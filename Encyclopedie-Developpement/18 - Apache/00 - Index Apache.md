@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
 # Apache HTTP Server — Index du cours
 
@@ -81,6 +81,6 @@ sudo tail -f /var/log/apache2/error.log
 ## Liens transversaux
 
 - **PHP & Routage** : [[PHP - Architecture MVC et Routage]], [[PHP - Introduction à Symfony]], [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- **Administration Linux** : [[Index Linux]], [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]], [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]]
-- **Conteneurisation & Backends derrière Reverse Proxy** : [[Index Docker]], [[Go - Serveurs HTTP, API REST et JSON]], [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
+- **Administration Linux** : [[00 - Index Linux|Index Linux]], [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]], [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]]
+- **Conteneurisation & Backends derrière Reverse Proxy** : [[00 - Index Docker|Index Docker]], [[Go - Serveurs HTTP, API REST et JSON]], [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
 - **Navigation générale** : [[00 - Accueil]] · [[00 - Index par Catégorie]]

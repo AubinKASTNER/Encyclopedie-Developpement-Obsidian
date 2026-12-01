@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Connexion Base de Données (PDO et mysqli)|← PDO & mysqli]] [[PHP - Architecture MVC et Routage|MVC & Routage →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Connexion Base de Données (PDO et mysqli)|← PDO & mysqli]] [[PHP - Architecture MVC et Routage|MVC & Routage →]]
 
 # PHP - POO, Namespaces et Autoloading PSR-4
 
@@ -236,7 +236,7 @@ use PDO;                    // les classes natives PHP sont dans le namespace gl
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
 - [[PHP - Architecture MVC et Routage]]
@@ -244,4 +244,4 @@ use PDO;                    // les classes natives PHP sont dans le namespace gl
 - [[PHP - Introduction à Symfony]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Connexion Base de Données (PDO et mysqli)|← PDO & mysqli]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Architecture MVC et Routage|MVC & Routage →]]
+> [[PHP - Connexion Base de Données (PDO et mysqli)|← PDO & mysqli]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Architecture MVC et Routage|MVC & Routage →]]

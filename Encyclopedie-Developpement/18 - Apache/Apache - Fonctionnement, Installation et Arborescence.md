@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Index Apache|← Index Apache]] [[Apache - VirtualHosts et Déploiement Multi-Sites|VirtualHosts →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Apache|← Index Apache]] [[Apache - VirtualHosts et Déploiement Multi-Sites|VirtualHosts →]]
 
 # Apache — Fonctionnement, Installation et Arborescence
 
@@ -189,10 +189,10 @@ sudo grep -E ' (404|500) ' /var/log/apache2/access.log
 
 ## Liens connexes
 
-- [[Index Apache]] · [[00 - Accueil]]
+- [[00 - Index Apache|Index Apache]] · [[00 - Accueil]]
 - [[Apache - VirtualHosts et Déploiement Multi-Sites]]
 - [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]]
 - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]]
 
 > [!nav] Continuer la lecture
-> [[Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - VirtualHosts et Déploiement Multi-Sites|VirtualHosts →]]
+> [[00 - Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - VirtualHosts et Déploiement Multi-Sites|VirtualHosts →]]

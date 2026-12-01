@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]
 
 # C# — WinForms et Événements
 
@@ -150,7 +150,7 @@ dgvVendeurs.DataSource = Globales.uneConcession.GetVendeurs(); // Exploite les p
 ---
 
 ## 🔗 Liens connexes
-- [[Index C♯]]
+- [[00 - Index C♯|Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
@@ -158,4 +158,4 @@ dgvVendeurs.DataSource = Globales.uneConcession.GetVendeurs(); // Exploite les p
 - [[C♯ - Tableaux, Listes et LINQ]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]
+> [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|← DLL & Interop VB.NET]] [[00 - Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET →]]

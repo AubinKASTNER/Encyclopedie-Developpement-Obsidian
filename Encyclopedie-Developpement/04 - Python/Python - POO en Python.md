@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Algorithmique Mathématique, Matrices et Graphes|← Maths, Matrices & Graphes]] [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON & SQLite →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Algorithmique Mathématique, Matrices et Graphes|← Maths, Matrices & Graphes]] [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON & SQLite →]]
 
 # Python — Programmation Orientée Objet (POO)
 
@@ -192,7 +192,7 @@ print(q)  # Question(nombre=1, x=6, y=7, operator='*', answer=42, user_answer=42
 ---
 
 ## 🔗 Liens connexes
-- [[Index Python]]
+- [[00 - Index Python|Index Python]]
 - [[00 - Accueil]]
 - [[Python - Fonctions, Récursivité et Lambdas]]
 - [[Python - Web Scraping et Interfaces Graphiques (PySide6)]]
@@ -200,4 +200,4 @@ print(q)  # Question(nombre=1, x=6, y=7, operator='*', answer=42, user_answer=42
 - [[C♯ - POO - Classes, Encapsulation et Composition]]
 
 > [!nav] Continuer la lecture
-> [[Python - Algorithmique Mathématique, Matrices et Graphes|← Maths, Matrices & Graphes]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON & SQLite →]]
+> [[Python - Algorithmique Mathématique, Matrices et Graphes|← Maths, Matrices & Graphes]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON & SQLite →]]

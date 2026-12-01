@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Bases, Boucles, Fonctions et Formulaires|← Bases & Formulaires]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO & mysqli →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Bases, Boucles, Fonctions et Formulaires|← Bases & Formulaires]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO & mysqli →]]
 
 # PHP - Sessions, Cookies et Authentification
 
@@ -214,11 +214,11 @@ if (time() < $_SESSION['lockout_until']) {
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 - [[PHP - Bases, Boucles, Fonctions et Formulaires]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Bases, Boucles, Fonctions et Formulaires|← Bases & Formulaires]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO & mysqli →]]
+> [[PHP - Bases, Boucles, Fonctions et Formulaires|← Bases & Formulaires]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO & mysqli →]]

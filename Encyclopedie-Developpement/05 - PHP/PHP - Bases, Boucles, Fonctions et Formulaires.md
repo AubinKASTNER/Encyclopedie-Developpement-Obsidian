@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sessions, Cookies et Authentification|Sessions & Auth →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sessions, Cookies et Authentification|Sessions & Auth →]]
 
 # PHP - Bases, Boucles, Fonctions et Formulaires
 
@@ -273,11 +273,11 @@ echo $maintenant->format('d/m/Y H:i');
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[HTML - Formulaires et Contrôles IHM]]
 - [[PHP - Sessions, Cookies et Authentification]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Sessions, Cookies et Authentification|Sessions & Auth →]]
+> [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Sessions, Cookies et Authentification|Sessions & Auth →]]

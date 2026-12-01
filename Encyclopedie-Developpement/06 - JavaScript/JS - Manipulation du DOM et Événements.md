@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Bases, Variables, Conditions, Boucles et Fonctions|← Bases & Fonctions]] [[JS - Interactions UI, Modales et Timers|UI, Modales & Timers →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[JS - Bases, Variables, Conditions, Boucles et Fonctions|← Bases & Fonctions]] [[JS - Interactions UI, Modales et Timers|UI, Modales & Timers →]]
 
 # JS - Manipulation du DOM et Événements
 
@@ -141,7 +141,7 @@ document.addEventListener("keydown", (event) => {
 ---
 
 ## 🔗 Liens connexes
-- [[Index JavaScript]]
+- [[00 - Index JavaScript|Index JavaScript]]
 - [[00 - Accueil]]
 - [[JS - Bases, Variables, Conditions, Boucles et Fonctions]]
 - [[JS - Interactions UI, Modales et Timers]]
@@ -149,4 +149,4 @@ document.addEventListener("keydown", (event) => {
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[JS - Bases, Variables, Conditions, Boucles et Fonctions|← Bases & Fonctions]] [[Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - Interactions UI, Modales et Timers|UI, Modales & Timers →]]
+> [[JS - Bases, Variables, Conditions, Boucles et Fonctions|← Bases & Fonctions]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Accueil|Accueil]] [[JS - Interactions UI, Modales et Timers|UI, Modales & Timers →]]

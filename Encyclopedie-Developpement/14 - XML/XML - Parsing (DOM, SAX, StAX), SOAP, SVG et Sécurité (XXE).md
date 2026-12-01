@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|← Validation & XPath/XSLT]] [[00 - Accueil|Accueil →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|← Validation & XPath/XSLT]] [[00 - Accueil|Accueil →]]
 
 # 🛡️ XML — Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)
 
@@ -106,7 +106,7 @@ foreach ($xml->produit as $produit) {
 
 Tu utilises XML tous les jours, souvent sans même le savoir :
 
-- **SVG (*Scalable Vector Graphics*)** : images vectorielles redimensionnables à l'infini, intégrables directement dans du HTML et stylables en CSS (voir [[Index HTML & CSS]]).
+- **SVG (*Scalable Vector Graphics*)** : images vectorielles redimensionnables à l'infini, intégrables directement dans du HTML et stylables en CSS (voir [[00 - Index HTML & CSS|Index HTML & CSS]]).
 - **RSS / Atom** : flux de syndication pour suivre les actualités et podcasts.
 - **SOAP / WSDL** : protocole de services Web d'entreprise (banques, assurances, santé) où WSDL décrit le contrat des méthodes et XSD valide chaque enveloppe SOAP.
 - **Maven (`pom.xml`) & MSBuild (`.csproj`)** : descripteurs de build et dépendances en Java et .NET.
@@ -187,7 +187,7 @@ $dom->loadXML($xmlUtilisateur, LIBXML_NONET);
 - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)]] — Schémas XSD, XPath et transformations XSLT
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Autres failles OWASP incontournables
 - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — Comparer XXE avec la faille `yaml.load()`
-- [[C♯ - Dates, Exceptions et Fichiers]] · [[Index Python]]
+- [[C♯ - Dates, Exceptions et Fichiers]] · [[00 - Index Python|Index Python]]
 
 > [!nav] Continuer la lecture
-> [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|← Validation & XPath/XSLT]] [[Index XML|Index XML]] [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Catégories →]]
+> [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|← Validation & XPath/XSLT]] [[00 - Index XML|Index XML]] [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Catégories →]]

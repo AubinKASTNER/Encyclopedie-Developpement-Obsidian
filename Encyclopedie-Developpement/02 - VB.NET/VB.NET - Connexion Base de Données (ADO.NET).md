@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - WinForms, Événements et Dates|← WinForms & Dates]]
+> [[00 - Accueil|Accueil]] [[00 - Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - WinForms, Événements et Dates|← WinForms & Dates]]
 
 # VB.NET — Connexion Base de Données (ADO.NET)
 
@@ -121,7 +121,7 @@ projets_bts:
 ---
 
 ## 🔗 Liens connexes
-- [[Index VB.NET]]
+- [[00 - Index VB.NET|Index VB.NET]]
 - [[00 - Accueil]]
 - [[VB.NET - WinForms, Événements et Dates]]
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
@@ -130,4 +130,4 @@ projets_bts:
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[VB.NET - WinForms, Événements et Dates|← WinForms & Dates]] [[Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]]
+> [[VB.NET - WinForms, Événements et Dates|← WinForms & Dates]] [[00 - Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]]

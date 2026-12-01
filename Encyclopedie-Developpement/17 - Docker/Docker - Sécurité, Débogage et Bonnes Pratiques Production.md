@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Volumes, Réseaux et Docker Compose|← Volumes, Réseaux & Compose]] [[Index Docker|Index Docker →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Volumes, Réseaux et Docker Compose|← Volumes, Réseaux & Compose]] [[00 - Index Docker|Index Docker →]]
 
 # Docker — Sécurité, Débogage et Bonnes Pratiques Production
 
@@ -238,11 +238,11 @@ Si des vulnérabilités critiques apparaissent :
 
 ## Liens connexes
 
-- [[Index Docker]] — Retour à l'index du cours Docker
+- [[00 - Index Docker|Index Docker]] — Retour à l'index du cours Docker
 - [[Docker - Volumes, Réseaux et Docker Compose]] — Fiche précédente : persistance, réseaux et Docker Compose
 - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] — Sécuriser la machine hôte Linux en production
 - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — Aller plus loin vers Kubernetes et l'orchestration à grande échelle
 - [[00 - Accueil]] — Retour à l'accueil de l'encyclopédie
 
 > [!nav] Continuer la lecture
-> [[Docker - Volumes, Réseaux et Docker Compose|← Volumes, Réseaux & Compose]] [[Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Index Docker|Index Docker →]]
+> [[Docker - Volumes, Réseaux et Docker Compose|← Volumes, Réseaux & Compose]] [[00 - Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker →]]

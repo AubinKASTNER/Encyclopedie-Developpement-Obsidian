@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Index Docker|← Index Docker]] [[Docker - Dockerfile et Construction d'Images|Dockerfile →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Docker|← Index Docker]] [[Docker - Dockerfile et Construction d'Images|Dockerfile →]]
 
 # Docker — Concepts, Images, Conteneurs et Commandes
 
@@ -210,11 +210,11 @@ docker system prune -a
 
 ## Liens connexes
 
-- [[Index Docker]] — Retour à l'index du cours Docker
+- [[00 - Index Docker|Index Docker]] — Retour à l'index du cours Docker
 - [[Docker - Dockerfile et Construction d'Images]] — Fiche suivante : créer tes propres images sur mesure
 - [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS]] — Comprendre le noyau Linux sur lequel repose Docker
 - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] — Ports TCP, services et administration système
 - [[00 - Accueil]] — Retour à l'accueil de l'encyclopédie
 
 > [!nav] Continuer la lecture
-> [[Index Docker|← Index Docker]] [[Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Dockerfile et Construction d'Images|Dockerfile →]]
+> [[00 - Index Docker|← Index Docker]] [[00 - Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Dockerfile et Construction d'Images|Dockerfile →]]

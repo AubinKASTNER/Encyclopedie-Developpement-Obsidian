@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Architecture MVC et Routage|← MVC & Routage]] [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit & CI/CD →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Architecture MVC et Routage|← MVC & Routage]] [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit & CI/CD →]]
 
 # PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)
 
@@ -253,7 +253,7 @@ readfile($path);
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[PHP - Sessions, Cookies et Authentification]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
@@ -261,4 +261,4 @@ readfile($path);
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Architecture MVC et Routage|← MVC & Routage]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit & CI/CD →]]
+> [[PHP - Architecture MVC et Routage|← MVC & Routage]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit & CI/CD →]]

@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|← Sécurité Web]] [[PHP - Introduction à Symfony|Symfony 8 →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|← Sécurité Web]] [[PHP - Introduction à Symfony|Symfony 8 →]]
 
 # PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD
 
@@ -214,11 +214,11 @@ class User
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[PHP - POO, Namespaces et Autoloading PSR-4]]
 - [[Python - Tests Unitaires et Mocking (unittest)]]
 - [[PHP - Architecture MVC et Routage]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|← Sécurité Web]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Introduction à Symfony|Symfony 8 →]]
+> [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|← Sécurité Web]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Introduction à Symfony|Symfony 8 →]]

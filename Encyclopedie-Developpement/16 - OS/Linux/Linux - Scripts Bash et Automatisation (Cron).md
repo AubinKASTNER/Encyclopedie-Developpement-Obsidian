@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|← Réseau, SSH & LAMP]] [[Index Linux|Index Linux →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|← Réseau, SSH & LAMP]] [[00 - Index Linux|Index Linux →]]
 
 # 🤖 Linux — Scripts Bash et Automatisation (`Cron`)
 
@@ -269,4 +269,4 @@ tail -n 30 /var/log/backup_eduquiz.log
 - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — Scripts Bash exécutés automatiquement dans GitHub Actions
 
 > [!nav] Continuer la lecture
-> [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|← Réseau, SSH & LAMP]] [[Index Linux|Index Linux]] [[00 - Accueil|Accueil]]
+> [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|← Réseau, SSH & LAMP]] [[00 - Index Linux|Index Linux]] [[00 - Accueil|Accueil]]

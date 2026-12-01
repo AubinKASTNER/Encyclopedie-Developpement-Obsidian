@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
 # Docker — Index du cours complet
 
@@ -70,7 +70,7 @@ projets_bts:
 
 - [[00 - Accueil]] — Retour à la page d'accueil de l'encyclopédie
 - [[00 - Index par Catégorie]] — Explorer toutes les fiches par thématique
-- [[Index Linux]] — Docker s'appuie directement sur le noyau Linux (`namespaces`, `cgroups`)
-- [[Index YAML]] — Syntaxe utilisée par `compose.yaml` et `compose.override.yaml`
+- [[00 - Index Linux|Index Linux]] — Docker s'appuie directement sur le noyau Linux (`namespaces`, `cgroups`)
+- [[00 - Index YAML|Index YAML]] — Syntaxe utilisée par `compose.yaml` et `compose.override.yaml`
 - [[PHP - Introduction à Symfony]] — Contexte de ton projet `SymfonyProject/my_project`
-- [[Index Apache]] — Serveur web souvent combiné avec PHP dans un `Dockerfile`
+- [[00 - Index Apache|Index Apache]] — Serveur web souvent combiné avec PHP dans un `Dockerfile`

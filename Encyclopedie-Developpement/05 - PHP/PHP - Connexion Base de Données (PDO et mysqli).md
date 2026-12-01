@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sessions, Cookies et Authentification|← Sessions & Auth]] [[PHP - POO, Namespaces et Autoloading PSR-4|POO & PSR-4 →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Sessions, Cookies et Authentification|← Sessions & Auth]] [[PHP - POO, Namespaces et Autoloading PSR-4|POO & PSR-4 →]]
 
 # PHP - Connexion Base de Données (PDO et mysqli)
 
@@ -241,13 +241,13 @@ $result = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
-- [[Index SQL]]
+- [[00 - Index SQL|Index SQL]]
 - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Sessions, Cookies et Authentification|← Sessions & Auth]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - POO, Namespaces et Autoloading PSR-4|POO & PSR-4 →]]
+> [[PHP - Sessions, Cookies et Authentification|← Sessions & Auth]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - POO, Namespaces et Autoloading PSR-4|POO & PSR-4 →]]

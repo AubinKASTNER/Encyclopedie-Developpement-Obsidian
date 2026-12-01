@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Formulaires et Contrôles IHM|← Formulaires IHM]] [[CSS - Responsive, Typographie, Variables et Animations|Responsive & Animations →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Formulaires et Contrôles IHM|← Formulaires IHM]] [[CSS - Responsive, Typographie, Variables et Animations|Responsive & Animations →]]
 
 # CSS - Sélecteurs, Box Model, Flexbox et Grid
 
@@ -126,11 +126,11 @@ Quand deux règles ciblent le même élément, la plus spécifique gagne (évite
 ---
 
 ## 🔗 Liens connexes
-- [[Index HTML & CSS]]
+- [[00 - Index HTML & CSS|Index HTML & CSS]]
 - [[00 - Accueil]]
 - [[CSS - Responsive, Typographie, Variables et Animations]]
 - [[HTML - Structure Sémantique et Accessibilité]]
 - [[HTML - Formulaires et Contrôles IHM]]
 
 > [!nav] Continuer la lecture
-> [[HTML - Formulaires et Contrôles IHM|← Formulaires IHM]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[CSS - Responsive, Typographie, Variables et Animations|Responsive & Animations →]]
+> [[HTML - Formulaires et Contrôles IHM|← Formulaires IHM]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[CSS - Responsive, Typographie, Variables et Animations|Responsive & Animations →]]

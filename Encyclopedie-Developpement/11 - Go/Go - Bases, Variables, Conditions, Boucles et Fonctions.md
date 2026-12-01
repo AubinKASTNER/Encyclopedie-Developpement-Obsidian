@@ -14,12 +14,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Slices, Maps & Structs →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Slices, Maps & Structs →]]
 
 # 🐹 Go — Bases, Variables, Conditions, Boucles et Fonctions
 
 > [!info] Pourquoi du comment
-> Go a été conçu pour éliminer deux frustrations majeures des équipes de développement : les temps de compilation interminables du [[Index C++|C++]] et les débats sans fin sur le style ou les subtilités de syntaxe.
+> Go a été conçu pour éliminer deux frustrations majeures des équipes de développement : les temps de compilation interminables du [[00 - Index C++|C++]] et les débats sans fin sur le style ou les subtilités de syntaxe.
 >
 > Tout est standardisé dès l'installation : la gestion de modules (`go mod`), le formatage automatique (`gofmt`), les tests (`go test`) et une bibliothèque standard si riche qu'on peut construire une API de production sans aucune dépendance externe.
 
@@ -271,11 +271,11 @@ func main() {
 
 ## 🔗 Liens connexes
 
-- [[Index Go]]
+- [[00 - Index Go|Index Go]]
 - [[00 - Accueil]]
 - [[Go - Tableaux, Slices, Maps, Pointeurs et Structs]]
 - [[Go - Interfaces, Génériques et Architecture par Packages]]
 - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs]]
 
 > [!nav] Continuer la lecture
-> [[Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Slices, Maps & Structs →]]
+> [[00 - Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Slices, Maps & Structs →]]

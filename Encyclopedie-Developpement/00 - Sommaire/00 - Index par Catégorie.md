@@ -12,14 +12,14 @@ tags:
 ---
 
 > [!nav] Navigation
-> **Retour :** [[00 - Accueil|Accueil]] · **Chapitres :** [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
+> **Retour :** [[00 - Accueil|Accueil]] · **Chapitres :** [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 >
-> **Catégories :** [[#1. Connexion Base de Données & Persistance|BDD]] [[#2. Bases, Variables, Conditions & Boucles|Bases]] [[#3. Fonctions, Génériques & Typage Avancé|Fonctions & Types]] [[#4. Tableaux, Collections & Algorithmique|Collections]] [[#5. POO, Traits, Interfaces & Modularité|POO & Traits]] [[#6. Concurrence, Mémoire & Asynchrone|Concurrence & Async]] [[#7. Interfaces Utilisateur (Desktop & Web)|IHM]] [[#8. Architecture Web, API REST & Frameworks|API & Web]] [[#9. Formats de Données & Configuration (JSON, YAML, XML)|JSON/YAML/XML]] [[#10. Sécurité, Auth & Administration|Sécurité]] [[#11. Tests Unitaires, Documentation & CI/CD|Tests & CI]] [[#12. Diagrammes, Conception UML & Merise|Diagrammes]] [[#13. Système Linux, Docker, Apache & DevOps|Linux, Docker & Apache]]
+> **Catégories :** [[#1. Connexion Base de Données & Persistance|BDD]] [[#2. Bases, Variables, Conditions & Boucles|Bases]] [[#3. Fonctions, Génériques & Typage Avancé|Fonctions & Types]] [[#4. Tableaux, Collections & Algorithmique|Collections]] [[#5. POO, Traits, Interfaces & Modularité|POO & Traits]] [[#6. Concurrence, Mémoire & Asynchrone|Concurrence & Async]] [[#7. Interfaces Utilisateur (Desktop & Web)|IHM]] [[#8. Architecture Web, API REST & Frameworks|API & Web]] [[#9. Formats de Données & Configuration (JSON, YAML, XML)|JSON/YAML/XML]] [[#10. Sécurité, Auth & Administration|Sécurité]] [[#11. Tests Unitaires, Documentation & CI/CD|Tests & CI]] [[#12. Diagrammes, Conception UML & Merise|Diagrammes]] [[#13. Système Linux, Docker, Apache, Git & DevOps|Linux, Docker, Apache & Git]]
 
 # Index Transversal par Catégorie
 
 > [!info] Pourquoi cet index ?
-> En développement, les **concepts fondamentaux restent les mêmes** d'un langage à l'autre : seule la syntaxe et l'écosystème changent. Cet index regroupe les **112 fiches** par **thème technique** pour comparer facilement C♯, VB.NET, C++, Python, PHP, JS, HTML/CSS, SQL, Rust, TypeScript, Go, JSON, YAML, XML, Diagrammes/Modélisation, **Linux**, **Docker** et **Apache**.
+> En développement, les **concepts fondamentaux restent les mêmes** d'un langage à l'autre : seule la syntaxe et l'écosystème changent. Cet index regroupe les **117 fiches** par **thème technique** pour comparer facilement C♯, VB.NET, C++, Python, PHP, JS, HTML/CSS, SQL, Rust, TypeScript, Go, JSON, YAML, XML, Diagrammes/Modélisation, **Linux**, **Docker**, **Apache** et **Git**.
 
 ---
 
@@ -35,7 +35,7 @@ tags:
 | **TypeScript** | ORM `Prisma` (100 % typé) & driver `pg` (PostgreSQL) | [[TS - Connexion Base de Données (Prisma et PostgreSQL)]] |
 | **Go** | Package standard `database/sql`, pools, `pgx`, `BeginTx` | [[Go - Connexion Base de Données (database-sql et pgx)]] |
 | **JSON / SQL** | Colonnes `JSON` / `JSONB` + index GIN (PostgreSQL) | [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] |
-| **SQL** | Modélisation Merise, DDL, DQL, DML, Transactions ACID | [[Index SQL]] |
+| **SQL** | Modélisation Merise, DDL, DQL, DML, Transactions ACID | [[00 - Index SQL|Index SQL]] |
 
 > [!tip] Règle d'or transversale (tous langages confondus)
 > **Ne concatène JAMAIS une saisie utilisateur dans une requête SQL.** Utilise toujours des **requêtes préparées / paramétrées** (`PDO::prepare`, `SqlParameter`, `sqlx::query`, `pg` `$1`, `database/sql`, Prisma).
@@ -151,9 +151,9 @@ for i := 0; i < 5; i++ {
 
 | Format | Points forts & Usages types | Index |
 | :--- | :--- | :--- |
-| **JSON** | Léger, universel : API REST, `package.json`, `composer.json`, JWT, JSONB | [[Index JSON]] |
-| **YAML** | Lisible par l'humain : Docker Compose, GitHub Actions, Symfony, Kubernetes | [[Index YAML]] |
-| **XML** | Strict, typé (XSD), extensible : `.csproj`, `phpunit.xml`, SOAP, SVG, DOCX | [[Index XML]] |
+| **JSON** | Léger, universel : API REST, `package.json`, `composer.json`, JWT, JSONB | [[00 - Index JSON|Index JSON]] |
+| **YAML** | Lisible par l'humain : Docker Compose, GitHub Actions, Symfony, Kubernetes | [[00 - Index YAML|Index YAML]] |
+| **XML** | Strict, typé (XSD), extensible : `.csproj`, `phpunit.xml`, SOAP, SVG, DOCX | [[00 - Index XML|Index XML]] |
 
 - **JSON** : [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils]] · [[JSON - Sérialisation Multi-Langages et API REST]] · [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]]
 - **YAML** : [[YAML - Syntaxe, Types, Listes, Blocs et Pièges]] · [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] · [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]]
@@ -185,7 +185,7 @@ for i := 0; i < 5; i++ {
 
 ## 12. Diagrammes, Conception UML & Merise
 
-- **Vue globale** : [[Index Diagrammes]]
+- **Vue globale** : [[00 - Index Diagrammes|Index Diagrammes]]
 - **Analyse du besoin & périmètre** : [[Diagrammes - Contexte Statique et Dynamique]] · [[Diagrammes - Cas d'Utilisation (Use Case UML)]]
 - **Conception objet & comportements UML** : [[Diagrammes - Diagramme de Classes UML]] · [[Diagrammes - Séquence, Activité et États-Transitions]]
 - **Conception BDD Merise** : [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] · [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]]
@@ -193,11 +193,12 @@ for i := 0; i < 5; i++ {
 
 ---
 
-## 13. Système Linux, Docker, Apache & DevOps
+## 13. Système Linux, Docker, Apache, Git & DevOps
 
-- **Linux (OS)** : [[Index Linux]] · [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS]] · [[Linux - Commandes Utiles et Manipulation de Fichiers]] · [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]] · [[Linux - Redirections, Pipes, Processus et Services (systemd)]] · [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] · [[Linux - Scripts Bash et Automatisation (Cron)]]
-- **Docker (Conteneurisation)** : [[Index Docker]] · [[Docker - Concepts, Images, Conteneurs et Commandes]] · [[Docker - Dockerfile et Construction d'Images]] · [[Docker - Volumes, Réseaux et Docker Compose]] · [[Docker - Sécurité, Débogage et Bonnes Pratiques Production]]
-- **Apache (Serveur HTTP & Reverse Proxy)** : [[Index Apache]] · [[Apache - Fonctionnement, Installation et Arborescence]] · [[Apache - VirtualHosts et Déploiement Multi-Sites]] · [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)]] · [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité]]
+- **Linux (OS)** : [[00 - Index Linux|Index Linux]] · [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS]] · [[Linux - Commandes Utiles et Manipulation de Fichiers]] · [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]] · [[Linux - Redirections, Pipes, Processus et Services (systemd)]] · [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] · [[Linux - Scripts Bash et Automatisation (Cron)]]
+- **Docker (Conteneurisation)** : [[00 - Index Docker|Index Docker]] · [[Docker - Concepts, Images, Conteneurs et Commandes]] · [[Docker - Dockerfile et Construction d'Images]] · [[Docker - Volumes, Réseaux et Docker Compose]] · [[Docker - Sécurité, Débogage et Bonnes Pratiques Production]]
+- **Apache (Serveur HTTP & Reverse Proxy)** : [[00 - Index Apache|Index Apache]] · [[Apache - Fonctionnement, Installation et Arborescence]] · [[Apache - VirtualHosts et Déploiement Multi-Sites]] · [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)]] · [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité]]
+- **Git (Versioning & Collaboration)** : [[00 - Index Git|Index Git]] · [[Git - Concepts, Zones, Installation et Commandes de Base]] · [[Git - Branches, Fusion (Merge), Rebase et Résolution de Conflits]] · [[Git - Travail Collaboratif, Dépôts Distants et Workflows (GitHub)]] · [[Git - Annuler, Corriger, Déboguer et Outils Avancés]]
 
 ---
 

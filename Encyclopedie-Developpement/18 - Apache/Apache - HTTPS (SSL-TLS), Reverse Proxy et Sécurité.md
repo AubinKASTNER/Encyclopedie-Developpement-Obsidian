@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|← .htaccess & mod_rewrite]] [[Index Apache|Retour à l'Index →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|← .htaccess & mod_rewrite]] [[00 - Index Apache|Retour à l'Index →]]
 
 # Apache — HTTPS (SSL/TLS), Reverse Proxy et Sécurité
 
@@ -175,7 +175,7 @@ sudo systemctl restart apache2
 ```
 
 > [!tip] Bonne pratique
-> Tu peux adapter exactement le même VirtualHost pour une API **Go** (`http://127.0.0.1:8080/`, voir [[Go - Serveurs HTTP, API REST et JSON]]), une API **Node/Express** (`http://127.0.0.1:3000/`, voir [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]), ou un conteneur **Docker** exposé uniquement sur `127.0.0.1:3000:3000` (voir [[Index Docker]]).
+> Tu peux adapter exactement le même VirtualHost pour une API **Go** (`http://127.0.0.1:8080/`, voir [[Go - Serveurs HTTP, API REST et JSON]]), une API **Node/Express** (`http://127.0.0.1:3000/`, voir [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]), ou un conteneur **Docker** exposé uniquement sur `127.0.0.1:3000:3000` (voir [[00 - Index Docker|Index Docker]]).
 
 ---
 
@@ -210,11 +210,11 @@ sudo systemctl restart apache2
 
 ## Liens connexes
 
-- [[Index Apache]] · [[00 - Accueil]]
+- [[00 - Index Apache|Index Apache]] · [[00 - Accueil]]
 - [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)]]
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] · [[Index Docker]]
+- [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] · [[00 - Index Docker|Index Docker]]
 - [[Go - Serveurs HTTP, API REST et JSON]] · [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
 
 > [!nav] Continuer la lecture
-> [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|← .htaccess & mod_rewrite]] [[Index Apache|Index Apache]] [[00 - Accueil|Accueil]]
+> [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|← .htaccess & mod_rewrite]] [[00 - Index Apache|Index Apache]] [[00 - Accueil|Accueil]]

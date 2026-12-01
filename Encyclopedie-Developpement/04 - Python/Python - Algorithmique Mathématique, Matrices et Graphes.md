@@ -22,7 +22,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|← Structures & Slicing]] [[Python - POO en Python|POO →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|← Structures & Slicing]] [[Python - POO en Python|POO →]]
 
 # Python — Algorithmique Mathématique, Matrices et Graphes
 
@@ -204,11 +204,11 @@ def dijkstra(graphe, depart):
 ---
 
 ## 🔗 Liens connexes
-- [[Index Python]]
+- [[00 - Index Python|Index Python]]
 - [[00 - Accueil]]
 - [[Python - Fonctions, Récursivité et Lambdas]]
 - [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]]
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|← Structures & Slicing]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - POO en Python|POO →]]
+> [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|← Structures & Slicing]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - POO en Python|POO →]]

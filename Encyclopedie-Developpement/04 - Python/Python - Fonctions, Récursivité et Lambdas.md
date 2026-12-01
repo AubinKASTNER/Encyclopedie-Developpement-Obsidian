@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Bases, Conditions, Boucles et Exceptions|← Bases & Exceptions]] [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|Structures & Slicing →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Bases, Conditions, Boucles et Exceptions|← Bases & Exceptions]] [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|Structures & Slicing →]]
 
 # Python — Fonctions, Récursivité et Lambdas
 
@@ -213,7 +213,7 @@ Python permet d'indiquer les types attendus des paramètres et du retour (PEP 48
 ---
 
 ## 🔗 Liens connexes
-- [[Index Python]]
+- [[00 - Index Python|Index Python]]
 - [[00 - Accueil]]
 - [[Python - Bases, Conditions, Boucles et Exceptions]]
 - [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]]
@@ -221,4 +221,4 @@ Python permet d'indiquer les types attendus des paramètres et du retour (PEP 48
 - [[Python - POO en Python]]
 
 > [!nav] Continuer la lecture
-> [[Python - Bases, Conditions, Boucles et Exceptions|← Bases & Exceptions]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|Structures & Slicing →]]
+> [[Python - Bases, Conditions, Boucles et Exceptions|← Bases & Exceptions]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|Structures & Slicing →]]

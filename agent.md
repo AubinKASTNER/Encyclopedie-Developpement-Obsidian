@@ -31,6 +31,7 @@ Encyclopedie-Developpement/            # Racine du dépôt Git (hors coffre Obsi
 ```
 
 ### Règles de classement impératives
+- **Index toujours en tête de dossier** : chaque fiche d'index de chapitre doit être nommée **`00 - Index <Chapitre>.md`** (préfixe `00 - `) afin d'apparaître systématiquement tout en haut de son dossier dans l'explorateur alphabétique d'Obsidian.
 - **Séparation OS vs Conception** : le dossier `16 - OS/` (Linux, etc.) est **strictement séparé** de `15 - Diagrammes et Modélisation/` (aucun lien direct de contenu entre les fiches OS et Conception).
 - **Liens bidirectionnels BDD ↔ Diagrammes** : toute fiche de modélisation de données (Merise MCD/MLD/MPD, Classes UML persistantes) doit être reliée **dans les deux sens** aux fiches de `08 - SQL & Bases de Données/`.
 - **Caractères interdits dans les noms de notes Obsidian** : ne **jamais** utiliser `#`, `^`, `[`, `]`, `|`, `:`, `*`, `?`, `"`, `<`, `>` dans un nom de fichier `.md` (`#` casse les ancres `[[Note#Titre]]` dans Obsidian). Pour C#, utiliser le symbole **`♯` (U+266F)** dans les noms de fichiers + ajouter un `aliases: ["C# - ..."]` dans le YAML.
@@ -55,16 +56,16 @@ projets_bts:
 ```
 
 ### Barres de navigation (`> [!nav]`)
-1. **En haut de chaque `Index <Chapitre>.md`** (juste après le frontmatter) : barre globale avec `[[00 - Accueil|Accueil]]`, `[[00 - Index par Catégorie|Par Catégorie]]` et tous les `Index` existants.
+1. **En haut de chaque `00 - Index <Chapitre>.md`** (juste après le frontmatter) : barre globale avec `[[00 - Accueil|Accueil]]`, `[[00 - Index par Catégorie|Par Catégorie]]` et tous les `00 - Index` existants.
 2. **En haut de chaque fiche de contenu** :
    ```markdown
    > [!nav] Navigation
-   > [[00 - Accueil|Accueil]] [[Index <Chapitre>|Index <Chapitre>]] [[00 - Index par Catégorie|Catégories]] · [[<FichePrec>|← <Label>]] [[<FicheSuiv>|<Label> →]]
+   > [[00 - Accueil|Accueil]] [[00 - Index <Chapitre>|Index <Chapitre>]] [[00 - Index par Catégorie|Catégories]] · [[<FichePrec>|← <Label>]] [[<FicheSuiv>|<Label> →]]
    ```
 3. **En bas de chaque fiche de contenu** :
    ```markdown
    > [!nav] Continuer la lecture
-   > [[<FichePrec>|← <Label>]] [[Index <Chapitre>|Index <Chapitre>]] [[00 - Accueil|Accueil]] [[<FicheSuiv>|<Label> →]]
+   > [[<FichePrec>|← <Label>]] [[00 - Index <Chapitre>|Index <Chapitre>]] [[00 - Accueil|Accueil]] [[<FicheSuiv>|<Label> →]]
    ```
 
 ---
@@ -93,7 +94,7 @@ projets_bts:
 Quand tu ajoutes un nouveau dossier `Encyclopedie-Developpement/XX - <Nom>/`, tu **dois** mettre à jour :
 1. **`Encyclopedie-Developpement/00 - Sommaire/00 - Accueil.md`** : compteur de fiches/chapitres, barre `[!nav]`, carte repliable du chapitre et cartes de catégories.
 2. **`Encyclopedie-Developpement/00 - Sommaire/00 - Index par Catégorie.md`** : barre `[!nav]` et sections thématiques concernées.
-3. **Tous les `Index *.md` existants** : ajouter `[[Index <Nom>|<Nom>]]` dans leur barre `> [!nav] Navigation`.
+3. **Tous les `00 - Index *.md` existants** : ajouter `[[00 - Index <Nom>|<Nom>]]` dans leur barre `> [!nav] Navigation`.
 4. **`Encyclopedie-Developpement/.obsidian/graph.json`** : ajouter un `colorGroups` dédié avec `path:"XX - <Nom>"` (relatif à `Encyclopedie-Developpement/`, racine du coffre Obsidian).
 5. **`README.md`** : mettre à jour le compteur global et le tableau des chapitres (en liens Markdown relatifs compatibles GitHub).
 6. **Audit automatisé obligatoire** avant de conclure :

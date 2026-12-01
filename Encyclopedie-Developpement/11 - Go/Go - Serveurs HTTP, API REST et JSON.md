@@ -13,12 +13,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Connexion Base de Données (database-sql et pgx)|← Base de Données]] [[Go - Concurrence (Goroutines, Channels) et Tests|Concurrence & Tests →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Connexion Base de Données (database-sql et pgx)|← Base de Données]] [[Go - Concurrence (Goroutines, Channels) et Tests|Concurrence & Tests →]]
 
 # 🐹 Go — Serveurs HTTP, API REST et JSON
 
 > [!info] Pourquoi du comment
-> Contrairement à [[Index PHP|PHP]] (qui s'appuie sur Apache/Nginx + Symfony) ou [[Index Python|Python]] (FastAPI/Django + Uvicorn), Go intègre dans sa **bibliothèque standard (`net/http`)** un serveur HTTP de niveau production, capable de gérer nativement HTTP/2 et des dizaines de milliers de connexions simultanées.
+> Contrairement à [[00 - Index PHP|PHP]] (qui s'appuie sur Apache/Nginx + Symfony) ou [[00 - Index Python|Python]] (FastAPI/Django + Uvicorn), Go intègre dans sa **bibliothèque standard (`net/http`)** un serveur HTTP de niveau production, capable de gérer nativement HTTP/2 et des dizaines de milliers de connexions simultanées.
 >
 > Depuis **Go 1.22**, le routeur intégré `http.ServeMux` supporte directement les **méthodes HTTP** (`GET`, `POST`, `DELETE`) et les **paramètres d'URL** (`{id}`), rendant les frameworks tiers souvent superflus !
 
@@ -216,7 +216,7 @@ func main() {
 
 ## 🔗 Liens connexes
 
-- [[Index Go]]
+- [[00 - Index Go|Index Go]]
 - [[00 - Accueil]]
 - [[Go - Connexion Base de Données (database-sql et pgx)]]
 - [[Go - Concurrence (Goroutines, Channels) et Tests]]
@@ -224,4 +224,4 @@ func main() {
 - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]]
 
 > [!nav] Continuer la lecture
-> [[Go - Connexion Base de Données (database-sql et pgx)|← Base de Données]] [[Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Concurrence (Goroutines, Channels) et Tests|Concurrence & Tests →]]
+> [[Go - Connexion Base de Données (database-sql et pgx)|← Base de Données]] [[00 - Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Concurrence (Goroutines, Channels) et Tests|Concurrence & Tests →]]

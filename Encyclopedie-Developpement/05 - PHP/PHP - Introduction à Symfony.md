@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|← PHPUnit & CI/CD]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|← PHPUnit & CI/CD]]
 
 # PHP - Introduction à Symfony
 
@@ -201,7 +201,7 @@ class Product
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[PHP - POO, Namespaces et Autoloading PSR-4]]
 - [[PHP - Architecture MVC et Routage]]
@@ -209,4 +209,4 @@ class Product
 - [[SQL - DDL - Création de Tables, Types et Contraintes]]
 
 > [!nav] Continuer la lecture
-> [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|← PHPUnit & CI/CD]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]]
+> [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|← PHPUnit & CI/CD]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]]
