@@ -1,19 +1,19 @@
 # AGENTS / Guide pour les agents IA — Encyclopédie du Développement (Obsidian)
 
-Ce fichier définit les **règles strictes d'architecture, de rédaction, de navigation et de vérification** que tout agent IA doit respecter lorsqu'il ajoute, modifie ou maintient des fiches dans ce coffre Obsidian (`Developpement/`).
+Ce fichier définit les **règles strictes d'architecture, de rédaction, de navigation et de vérification** que tout agent IA doit respecter lorsqu'il ajoute, modifie ou maintient des fiches dans ce coffre Obsidian (`Encyclopedie-Developpement/`).
 
 ---
 
 ## 1. Architecture du coffre
 
-Tout le contenu de l'encyclopédie vit **exclusivement dans `Accueil/`** :
+Tout le contenu de l'encyclopédie vit **exclusivement dans `Encyclopedie-Developpement/`** :
 
 ```text
-Developpement/                         # Racine du dépôt Git (hors coffre Obsidian)
+Encyclopedie-Developpement/            # Racine du dépôt Git (hors coffre Obsidian)
 ├── agent.md                           # Ce fichier (invisible dans Obsidian)
 ├── README.md                          # Documentation GitHub (invisible dans Obsidian)
-├── .gitignore                         # Ignore Accueil/.obsidian/workspace.json & cache
-└── Accueil/                           # LE COFFRE OBSIDIAN (uniquement l'encyclopédie)
+├── .gitignore                         # Ignore Encyclopedie-Developpement/.obsidian/workspace.json & cache
+└── Encyclopedie-Developpement/        # LE COFFRE OBSIDIAN (uniquement l'encyclopédie)
     ├── .obsidian/
     │   ├── appearance.json            # Thème (Primary Simplified), ruban, snippet dashboard
     │   ├── graph.json                 # Groupes de couleurs (path:"XX - ...") & forces
@@ -40,7 +40,7 @@ Developpement/                         # Racine du dépôt Git (hors coffre Obsi
 ## 2. Format obligatoire d'une fiche
 
 ### Frontmatter YAML
-Chaque note de `Accueil/` commence obligatoirement par un bloc YAML valide :
+Chaque note de `Encyclopedie-Developpement/` commence obligatoirement par un bloc YAML valide :
 
 ```yaml
 ---
@@ -90,11 +90,11 @@ projets_bts:
 
 ## 4. Checklist obligatoire lors de l'ajout d'un nouveau chapitre
 
-Quand tu ajoutes un nouveau dossier `Accueil/XX - <Nom>/`, tu **dois** mettre à jour :
-1. **`Accueil/00 - Sommaire/00 - Accueil.md`** : compteur de fiches/chapitres, barre `[!nav]`, carte repliable du chapitre et cartes de catégories.
-2. **`Accueil/00 - Sommaire/00 - Index par Catégorie.md`** : barre `[!nav]` et sections thématiques concernées.
+Quand tu ajoutes un nouveau dossier `Encyclopedie-Developpement/XX - <Nom>/`, tu **dois** mettre à jour :
+1. **`Encyclopedie-Developpement/00 - Sommaire/00 - Accueil.md`** : compteur de fiches/chapitres, barre `[!nav]`, carte repliable du chapitre et cartes de catégories.
+2. **`Encyclopedie-Developpement/00 - Sommaire/00 - Index par Catégorie.md`** : barre `[!nav]` et sections thématiques concernées.
 3. **Tous les `Index *.md` existants** : ajouter `[[Index <Nom>|<Nom>]]` dans leur barre `> [!nav] Navigation`.
-4. **`Accueil/.obsidian/graph.json`** : ajouter un `colorGroups` dédié avec `path:"XX - <Nom>"` (relatif à `Accueil/`, racine du coffre Obsidian).
+4. **`Encyclopedie-Developpement/.obsidian/graph.json`** : ajouter un `colorGroups` dédié avec `path:"XX - <Nom>"` (relatif à `Encyclopedie-Developpement/`, racine du coffre Obsidian).
 5. **`README.md`** : mettre à jour le compteur global et le tableau des chapitres (en liens Markdown relatifs compatibles GitHub).
 6. **Audit automatisé obligatoire** avant de conclure :
    - **0 doublon** de nom de note
