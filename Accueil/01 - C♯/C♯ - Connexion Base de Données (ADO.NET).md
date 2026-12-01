@@ -53,8 +53,41 @@ string strCnnWindows = "Data Source=10.129.253.209; Initial Catalog=CreditCelest
 string strCnnSql = "Data Source=10.129.190.140; Initial Catalog=CreditCeleste; User Id=connEleveSio; Password=mdpEleveSio;";
 ```
 
-> [!tip] Bonne pratique — Externaliser dans `App.config`
-> En production, on ne met **jamais** les identifiants en dur dans le code C#. On place la chaîne dans le fichier `App.config` (section `<connectionStrings>`) et on la lit via `ConfigurationManager.ConnectionStrings["CreditCeleste"].ConnectionString` (avec la référence `System.Configuration`).
+> [!tip] Bonne pratique — Externaliser dans `.env` (NuGet `DotNetEnv`) ou `App.config`
+> En production, on ne met **jamais** les identifiants en dur dans le code C♯. Tu peux soit utiliser `App.config` (`ConfigurationManager.ConnectionStrings`), soit charger un fichier `.env` (non versionné dans `.gitignore`) avec le package NuGet **`DotNetEnv`**, exactement comme tu l'as fait dans ton projet **`CreditCeleste/signatureElectronique`** !
+
+### Exemple réel : connexion via `.env` + encapsulation `internal` (`CreditCeleste/signatureElectronique`)
+
+Dans `GitHub/CreditCeleste/signatureElectronique/signatureElectronique/db.cs`, tu as isolé la classe `db` en `internal` (invisible hors de la DLL) et exposé uniquement `public class signElec` :
+
+```csharp
+using System;
+using System.Data.SqlClient;
+
+namespace signatureElectronique
+{
+    internal class db
+    {
+        private readonly string strConnexion;
+
+        public db()
+        {
+            DotNetEnv.Env.Load(); // Charge les variables depuis le fichier .env
+            string dbHost = Environment.GetEnvironmentVariable("dbHost");
+            string dbUser = Environment.GetEnvironmentVariable("dbUser");
+            string dbPass = Environment.GetEnvironmentVariable("dbPass");
+            string dbName = Environment.GetEnvironmentVariable("dbName");
+
+            strConnexion = $"Data Source={dbHost}; User Id={dbUser}; Password={dbPass}; Initial Catalog={dbName};";
+        }
+
+        public SqlConnection getConn()
+        {
+            return new SqlConnection(strConnexion);
+        }
+    }
+}
+```
 
 ---
 

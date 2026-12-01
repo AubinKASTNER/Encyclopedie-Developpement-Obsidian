@@ -161,6 +161,42 @@ FROM passer
 WHERE noteObtenue > (SELECT AVG(noteObtenue) FROM passer);
 ```
 
+### Exemples réels de tes exercices BDD (`GitHub/Cassin-SIO25-BDD-KastnerAubin`)
+
+Dans tes dossiers **`camping`** et **`parcellesCulturales`**, tu as pratiqué les **fonctions chaînes/dates** (`LEFT`, `MONTH`), les **colonnes calculées avec alias** et les **sous-requêtes imbriquées** :
+
+```sql
+-- Fonctions chaînes & dates (camping/reqetesSQL.md)
+SELECT nomClient, prenomClient
+FROM Clients
+WHERE LEFT(codePostal, 2) IN ('75', '77', '78', '91', '92', '93', '94', '95');
+
+SELECT DISTINCT C.nomClient, C.prenomClient
+FROM Clients C
+JOIN Reservations R ON C.idClient = R.idClient
+JOIN Concerne Cc ON R.idReservation = Cc.idReservation
+WHERE MONTH(Cc.dateDebutSejour) = 7;
+
+-- Sous-requêtes imbriquées (camping/reqetesSQL.md)
+SELECT E.numEmplacement
+FROM Emplacements E
+JOIN TypesEmplacements TE ON E.idType = TE.idType
+WHERE TE.typeEmplacement LIKE '%ombre%'
+  AND E.numEmplacement IN (
+      SELECT numEmplacement
+      FROM ACommeServices
+      WHERE idTypeService = (
+          SELECT idTypeService FROM TypesServices WHERE nomTypeService = 'Électricité'
+      )
+  );
+
+-- Colonne calculée avec alias (parcellesCulturales/Requêtes SQL.md)
+SELECT Parcelle.nom, Production.nom, (produire.quantite / Parcelle.surface) AS rendement
+FROM Parcelle
+JOIN produire   ON Parcelle.Id   = produire.IdParcelle
+JOIN Production ON Production.Id = produire.IdProduction;
+```
+
 ---
 
 ## 6. Points de vigilance & erreurs rencontrées dans tes TD BTS

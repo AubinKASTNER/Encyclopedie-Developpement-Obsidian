@@ -204,7 +204,32 @@ try {
 }
 ```
 
-### 4. Comparatif rapide PDO vs `mysqli`
+### 4. Requêtes préparées avec filtres optionnels (`bindParam` — Épreuve E7)
+
+> [!example] Dans tes exercices BTS (`GitHub/Cassin-SIO25-BDD-KastnerAubin/EpreuveE7/E7.md`)
+> Tu as pratiqué un pattern très courant en examen E7 : une requête SQL unique avec des **filtres optionnels** (`(:param IS NULL OR colonne = :param)`) et liaison typée via `bindParam(..., PDO::PARAM_STR)`.
+
+```php
+$date   = (!empty($_POST['date_logs']))    ? $_POST['date_logs']    : null;
+$nature = (!empty($_POST['type_de_logs'])) ? $_POST['type_de_logs'] : null;
+
+$query = "SELECT * FROM t_logs
+          WHERE (:date IS NULL OR DATE(log_date) = :date)
+            AND (:nature IS NULL OR log_nature = :nature)
+          ORDER BY log_date ASC";
+
+$stmt = $pdo->prepare($query);
+$stmt->bindValue(':date',   $date,   $date   === null ? PDO::PARAM_NULL : PDO::PARAM_STR);
+$stmt->bindValue(':nature', $nature, $nature === null ? PDO::PARAM_NULL : PDO::PARAM_STR);
+$stmt->execute();
+$result = $stmt->fetchAll(PDO::FETCH_ASSOC);
+```
+
+> [!warning] Points de vigilance repérés dans `E7.md` et `JPO/stats.php`
+> 1. Dans `E7.md`, tu avais écrit `DATE(log_nature) = :nature` (copier-coller de `DATE()` sur une colonne texte → corrige en `log_nature = :nature`). De plus, quand une variable vaut `null`, passe `PDO::PARAM_NULL` au lieu de `PDO::PARAM_STR` pour que `IS NULL` fonctionne réellement côté SQL !
+> 2. Dans `GitHub/JPO/JPO/stats.php`, tu as fait un `SELECT COUNT(*) AS total FROM VISITEUR WHERE InteretVisiteur = '1' GROUP BY NumFormation` suivi d'un **seul** `$result->fetch_assoc()` sans boucle `while` : cela n'affiche que le compteur de la **première formation** au lieu d'une ligne par formation (ou enlève `GROUP BY` si tu veux le total global).
+
+### 5. Comparatif rapide PDO vs `mysqli`
 
 | Critère | PDO (Recommandé) | `mysqli` |
 | :--- | :--- | :--- |

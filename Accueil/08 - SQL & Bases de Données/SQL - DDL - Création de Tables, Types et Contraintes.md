@@ -142,6 +142,36 @@ INNER JOIN qcm q         ON q.idQcm = p.idQcm;
 SELECT * FROM v_resultats_etudiants WHERE noteObtenue >= 10;
 ```
 
+### Syntaxe SQL Server (T-SQL) vs MySQL : `IDENTITY(1,1)` vs `AUTO_INCREMENT`
+
+> [!example] Dans tes projets BTS (`GitHub/CreditCeleste/BDD.sql`)
+> Pour le module de **signature électronique** de Crédit Céleste sous **SQL Server**, tu as conçu un schéma complet à 5 tables (`Signataire`, `Contrat` avec `empreintePDF` SHA-256, `Signature`, `Evenement` d'audit et `CodeTemporaire` OTP). Remarque la syntaxe T-SQL `INT IDENTITY(1,1)` (commence à 1, incrément de 1) qui remplace `AUTO_INCREMENT` de MySQL/MariaDB :
+
+```sql
+-- SQL Server (T-SQL) — Extrait réel de CreditCeleste/BDD.sql
+CREATE TABLE Contrat (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    empreintePDF VARCHAR(255) NOT NULL,
+    nom VARCHAR(50),
+    dateCreation DATETIME,
+    dateExpiration DATETIME,
+    status VARCHAR(50)
+);
+
+CREATE TABLE Signature (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    status VARCHAR(50),
+    motif VARCHAR(50),
+    dateDemande DATETIME,
+    dateSignature DATETIME,
+    ordre INT,
+    IdSignataire INT NOT NULL,
+    IdContrat INT NOT NULL,
+    FOREIGN KEY (IdSignataire) REFERENCES Signataire(Id),
+    FOREIGN KEY (IdContrat) REFERENCES Contrat(Id)
+);
+```
+
 ---
 
 ## 5. Points de vigilance & erreurs rencontrées dans tes scripts BTS

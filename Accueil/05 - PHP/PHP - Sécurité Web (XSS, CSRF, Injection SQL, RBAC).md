@@ -188,6 +188,57 @@ class AuthorizationMiddleware
 
 ---
 
+## 🖼️ Servir des fichiers privés en sécurité & Protection Path Traversal
+
+> [!info] Pourquoi du comment
+> Si une image, un PDF ou un justificatif doit être **réservé aux utilisateurs connectés**, tu ne dois **jamais** le placer dans `public/` (sinon n'importe qui devinant son URL peut le télécharger sans être authentifié). On le stocke dans un dossier **`private/` hors racine web**, et on crée un script proxy PHP qui vérifie la session avant d'envoyer le fichier.
+
+> [!example] Dans tes projets BTS (`GitHub/PortFolio/site_portfolio/public/img.php`)
+> Tu as mis en place exactement ce pattern professionnel dans la version GitHub de ton portfolio :
+> - Vérification de session (`403 Forbidden` si non connecté) ;
+> - **Protection contre le Path Traversal** (`../../.env` ou `../../etc/passwd`) grâce à **`basename()`**, qui supprime tout chemin de dossier du paramètre `$_GET['img']` ;
+> - Détection automatique du type MIME (`mime_content_type`) et support du téléchargement forcé (`?dl=1` → `Content-Disposition: attachment`).
+
+```php
+<?php
+session_start();
+if (!isset($_SESSION['authenticated']) || $_SESSION['authenticated'] !== true) {
+    http_response_code(403);
+    exit;
+}
+
+// basename() neutralise toute attaque Path Traversal (ex: ?img=../../config.php)
+$img = basename($_GET['img'] ?? '');
+$candidates = [
+    __DIR__ . '/../private/images/' . $img,
+    __DIR__ . '/images/' . $img,
+];
+
+$path = null;
+if ($img !== '') {
+    foreach ($candidates as $p) {
+        if (is_file($p)) { // Préférer is_file() à file_exists() pour exclure les dossiers
+            $path = $p;
+            break;
+        }
+    }
+}
+
+if ($path === null) {
+    http_response_code(404);
+    exit;
+}
+
+header('Content-Type: ' . mime_content_type($path));
+if (isset($_GET['dl']) && $_GET['dl'] !== '0') {
+    header('Content-Disposition: attachment; filename="' . basename($img) . '"');
+}
+header('Content-Length: ' . filesize($path));
+readfile($path);
+```
+
+---
+
 ## 🔒 En-têtes HTTP de sécurité (bonus pro)
 
 > [!tip] Bonne pratique — Durcir les réponses HTTP dans `public/index.php` ou `.htaccess`
