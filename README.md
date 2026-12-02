@@ -49,7 +49,7 @@ git clone https://github.com/AubinKASTNER/Encyclopedie-Developpement-Obsidian En
 ```
 
 ### 2. Ouvrir le coffre dans Obsidian
-1. Lance **Obsidian**. (vous pouvez le trouvez [ici](https://obsidian.md/download))
+1. Lance **Obsidian**. (vous pouvez le trouver [ici](https://obsidian.md/download))
 2. Clique sur **Ouvrir un dossier en tant que coffre** (*Open folder as vault*).
 3. Sélectionne le sous-dossier **`Encyclopedie-Developpement/Encyclopedie-Developpement`** *(et non la racine `Encyclopedie-Developpement` : ainsi Obsidian n'affiche **que l'encyclopédie**, sans `README.md` ni `agent.md`)*.
 4. Si Obsidian demande d'activer les **Modules complémentaires** (*Community plugins*), accepte : le thème, le CSS et les plugins déjà configurés dans `Encyclopedie-Developpement/.obsidian/` se chargent automatiquement.
