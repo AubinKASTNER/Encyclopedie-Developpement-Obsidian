@@ -22,7 +22,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bases, Variables et Console|← Bases & Console]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Bases, Variables et Console|← Bases & Console]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
 
 # C# — Conditions et Boucles
 
@@ -231,7 +231,7 @@ foreach (int note in notes)
 ---
 
 ## 🔗 Liens connexes
-- [[Index C♯]]
+- [[00 - Index C♯|Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Bases, Variables et Console]]
 - [[C♯ - Tableaux, Listes et LINQ]]
@@ -239,4 +239,4 @@ foreach (int note in notes)
 - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Bases, Variables et Console|← Bases & Console]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]
+> [[C♯ - Bases, Variables et Console|← Bases & Console]] [[00 - Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ →]]

@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Bases, Variables, Conditions, Boucles et Fonctions|← Bases]] [[Go - Interfaces, Génériques et Architecture par Packages|Interfaces & Packages →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[Go - Bases, Variables, Conditions, Boucles et Fonctions|← Bases]] [[Go - Interfaces, Génériques et Architecture par Packages|Interfaces & Packages →]]
 
 # 🐹 Go — Tableaux, Slices, Maps, Pointeurs et Structs
 
@@ -71,7 +71,7 @@ copie[0] = 0 // original n'est pas affecté
 
 ## 2. Les Maps (`map[K]V`)
 
-Une `map` est une table de hachage clé-valeur (équivalent de `dict` en [[Index Python|Python]] ou `Dictionary<K,V>` en [[Index C♯|C#]]).
+Une `map` est une table de hachage clé-valeur (équivalent de `dict` en [[00 - Index Python|Python]] ou `Dictionary<K,V>` en [[00 - Index C♯|C#]]).
 
 ```go
 package main
@@ -213,11 +213,11 @@ func main() {
 
 ## 🔗 Liens connexes
 
-- [[Index Go]]
+- [[00 - Index Go|Index Go]]
 - [[00 - Accueil]]
 - [[Go - Bases, Variables, Conditions, Boucles et Fonctions]]
 - [[Go - Interfaces, Génériques et Architecture par Packages]]
 - [[C++ - Fonctions, Références et Pointeurs]]
 
 > [!nav] Continuer la lecture
-> [[Go - Bases, Variables, Conditions, Boucles et Fonctions|← Bases]] [[Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Interfaces, Génériques et Architecture par Packages|Interfaces & Packages →]]
+> [[Go - Bases, Variables, Conditions, Boucles et Fonctions|← Bases]] [[00 - Index Go|Index Go]] [[00 - Accueil|Accueil]] [[Go - Interfaces, Génériques et Architecture par Packages|Interfaces & Packages →]]

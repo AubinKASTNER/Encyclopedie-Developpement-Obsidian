@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]]
 
 # C# — Dates, Exceptions et Fichiers
 
@@ -205,11 +205,11 @@ List<Vendeur> charges = JsonSerializer.Deserialize<List<Vendeur>>(contenu);
 ---
 
 ## 🔗 Liens connexes
-- [[Index C♯]]
+- [[00 - Index C♯|Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - Bases, Variables et Console]]
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
 - [[VB.NET - WinForms, Événements et Dates]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]]
+> [[C♯ - Connexion Base de Données (ADO.NET)|← ADO.NET]] [[00 - Index C♯|Index C#]] [[00 - Accueil|Accueil]]

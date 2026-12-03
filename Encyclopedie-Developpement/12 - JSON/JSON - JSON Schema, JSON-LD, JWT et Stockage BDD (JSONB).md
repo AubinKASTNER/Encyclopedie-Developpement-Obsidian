@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[JSON - Sérialisation Multi-Langages et API REST|← Sérialisation & API REST]] [[Index YAML|YAML →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[JSON - Sérialisation Multi-Langages et API REST|← Sérialisation & API REST]] [[00 - Index YAML|YAML →]]
 
 # 🚀 JSON — JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)
 
@@ -206,8 +206,8 @@ WHERE metadata @> '{"tags": ["cardio"]}'::jsonb; -- utilise l'index GIN !
 
 - [[JSON - Sérialisation Multi-Langages et API REST]] — Sérialisation multi-langages et API REST
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Bonnes pratiques de sécurité applicative
-- [[Index SQL]] — Modélisation relationnelle, index et requêtes SQL
-- [[Index YAML]] — Découvrir YAML, sur-ensemble de JSON
+- [[00 - Index SQL|Index SQL]] — Modélisation relationnelle, index et requêtes SQL
+- [[00 - Index YAML|Index YAML]] — Découvrir YAML, sur-ensemble de JSON
 
 > [!nav] Continuer la lecture
-> [[JSON - Sérialisation Multi-Langages et API REST|← Sérialisation & API REST]] [[Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[Index YAML|YAML →]]
+> [[JSON - Sérialisation Multi-Langages et API REST|← Sérialisation & API REST]] [[00 - Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[00 - Index YAML|YAML →]]

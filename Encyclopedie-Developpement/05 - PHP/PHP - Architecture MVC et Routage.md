@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - POO, Namespaces et Autoloading PSR-4|← POO & PSR-4]] [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[PHP - POO, Namespaces et Autoloading PSR-4|← POO & PSR-4]] [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web →]]
 
 # PHP - Architecture MVC et Routage
 
@@ -224,7 +224,7 @@ $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 ---
 
 ## 🔗 Liens connexes
-- [[Index PHP]]
+- [[00 - Index PHP|Index PHP]]
 - [[00 - Accueil]]
 - [[PHP - POO, Namespaces et Autoloading PSR-4]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
@@ -232,4 +232,4 @@ $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 - [[PHP - Introduction à Symfony]]
 
 > [!nav] Continuer la lecture
-> [[PHP - POO, Namespaces et Autoloading PSR-4|← POO & PSR-4]] [[Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web →]]
+> [[PHP - POO, Namespaces et Autoloading PSR-4|← POO & PSR-4]] [[00 - Index PHP|Index PHP]] [[00 - Accueil|Accueil]] [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web →]]

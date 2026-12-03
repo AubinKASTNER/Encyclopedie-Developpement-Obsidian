@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Commandes Utiles et Manipulation de Fichiers|← Commandes & Fichiers]] [[Linux - Redirections, Pipes, Processus et Services (systemd)|Pipes & Services →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Linux - Commandes Utiles et Manipulation de Fichiers|← Commandes & Fichiers]] [[Linux - Redirections, Pipes, Processus et Services (systemd)|Pipes & Services →]]
 
 # 🔐 Linux — Utilisateurs, Groupes et Droits (`chmod`, `chown`, `sudo`)
 
@@ -238,4 +238,4 @@ sudo setfacl -x u:alice /srv/projet
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Compléter la sécurité système par la sécurité applicative
 
 > [!nav] Continuer la lecture
-> [[Linux - Commandes Utiles et Manipulation de Fichiers|← Commandes & Fichiers]] [[Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Redirections, Pipes, Processus et Services (systemd)|Pipes & Services →]]
+> [[Linux - Commandes Utiles et Manipulation de Fichiers|← Commandes & Fichiers]] [[00 - Index Linux|Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Redirections, Pipes, Processus et Services (systemd)|Pipes & Services →]]

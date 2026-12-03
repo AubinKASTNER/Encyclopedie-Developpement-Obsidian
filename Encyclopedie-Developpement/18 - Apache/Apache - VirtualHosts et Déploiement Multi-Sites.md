@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - Fonctionnement, Installation et Arborescence|← Fonctionnement & Arborescence]] [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess & mod_rewrite →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - Fonctionnement, Installation et Arborescence|← Fonctionnement & Arborescence]] [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess & mod_rewrite →]]
 
 # Apache — VirtualHosts et Déploiement Multi-Sites
 
@@ -194,10 +194,10 @@ Avec PHP-FPM, tu peux même faire tourner un ancien projet en PHP 8.1 et un nouv
 
 ## Liens connexes
 
-- [[Index Apache]] · [[00 - Accueil]]
+- [[00 - Index Apache|Index Apache]] · [[00 - Accueil]]
 - [[Apache - Fonctionnement, Installation et Arborescence]]
 - [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)]]
 - [[PHP - Architecture MVC et Routage]] · [[PHP - Introduction à Symfony]]
 
 > [!nav] Continuer la lecture
-> [[Apache - Fonctionnement, Installation et Arborescence|← Fonctionnement & Arborescence]] [[Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess & mod_rewrite →]]
+> [[Apache - Fonctionnement, Installation et Arborescence|← Fonctionnement & Arborescence]] [[00 - Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess & mod_rewrite →]]

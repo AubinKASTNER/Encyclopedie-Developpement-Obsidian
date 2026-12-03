@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|← DQL : SELECT & JOIN]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|← DQL : SELECT & JOIN]]
 
 # SQL — DML, Transactions, Administration et Sécurité
 
@@ -162,7 +162,7 @@ La sécurité ne s'arrête pas au serveur SQL : côté code (PHP, Python, C#, VB
 ---
 
 ## 🔗 Liens connexes
-- [[Index SQL]]
+- [[00 - Index SQL|Index SQL]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Contraintes d'intégrité définies dès la conception Merise
 - [[00 - Accueil]]
 - [[SQL - DDL - Création de Tables, Types et Contraintes]]
@@ -172,4 +172,4 @@ La sécurité ne s'arrête pas au serveur SQL : côté code (PHP, Python, C#, VB
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
-> [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|← DQL : SELECT & JOIN]] [[Index SQL|Index SQL]] [[00 - Accueil|Accueil]]
+> [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|← DQL : SELECT & JOIN]] [[00 - Index SQL|Index SQL]] [[00 - Accueil|Accueil]]

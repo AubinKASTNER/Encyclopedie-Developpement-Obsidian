@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Structure Sémantique et Accessibilité|← HTML5 Sémantique]] [[CSS - Sélecteurs, Box Model, Flexbox et Grid|Flexbox & Grid →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Structure Sémantique et Accessibilité|← HTML5 Sémantique]] [[CSS - Sélecteurs, Box Model, Flexbox et Grid|Flexbox & Grid →]]
 
 # HTML - Formulaires et Contrôles IHM
 
@@ -157,7 +157,7 @@ projets_bts:
 ---
 
 ## 🔗 Liens connexes
-- [[Index HTML & CSS]]
+- [[00 - Index HTML & CSS|Index HTML & CSS]]
 - [[00 - Accueil]]
 - [[HTML - Structure Sémantique et Accessibilité]]
 - [[PHP - Bases, Boucles, Fonctions et Formulaires]]
@@ -165,4 +165,4 @@ projets_bts:
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[HTML - Structure Sémantique et Accessibilité|← HTML5 Sémantique]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[CSS - Sélecteurs, Box Model, Flexbox et Grid|Flexbox & Grid →]]
+> [[HTML - Structure Sémantique et Accessibilité|← HTML5 Sémantique]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[CSS - Sélecteurs, Box Model, Flexbox et Grid|Flexbox & Grid →]]

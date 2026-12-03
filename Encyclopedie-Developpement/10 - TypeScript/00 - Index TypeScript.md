@@ -14,18 +14,18 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
 # 🔷 Index TypeScript
 
 > [!info] Pourquoi du comment
-> **TypeScript (TS)** est un sur-ensemble typé de [[Index JavaScript|JavaScript]], créé par Microsoft (par Anders Hejlsberg, le créateur de [[Index C♯|C#]] !). Il ajoute un **système de typage statique** par-dessus JavaScript, puis se compile (`tsc`) en JavaScript standard exécutable dans n'importe quel navigateur ou sur **Node.js**.
+> **TypeScript (TS)** est un sur-ensemble typé de [[00 - Index JavaScript|JavaScript]], créé par Microsoft (par Anders Hejlsberg, le créateur de [[00 - Index C♯|C#]] !). Il ajoute un **système de typage statique** par-dessus JavaScript, puis se compile (`tsc`) en JavaScript standard exécutable dans n'importe quel navigateur ou sur **Node.js**.
 
 > [!example] Passerelle avec tes acquis BTS
 > Même si tu n'as pas encore codé de projet complet en TypeScript pendant ton BTS, tu connais déjà **80 % de ses fondations** grâce à deux langages que tu maîtrises :
-> - De [[Index JavaScript]] (`site_portfolio`, `JAVASCRIPT_KASTNER_AUBIN_1SIO2`), tu retrouves toute la syntaxe moderne (`const`, fonctions fléchées, DOM, `async`/`await`, `fetch`).
-> - De [[Index C♯]], tu retrouves la rigueur du typage statique, les `interface`, `class`, `private`/`protected`, les génériques `<T>` et l'autocomplétion de haut niveau.
-> - De ton projet **eduQuiz** (`AP-PHP`) et de [[Index SQL]], tu réinvestis tes connaissances en API REST et en modélisation relationnelle avec **Express**, **PostgreSQL** et **Prisma**.
+> - De [[00 - Index JavaScript|Index JavaScript]] (`site_portfolio`, `JAVASCRIPT_KASTNER_AUBIN_1SIO2`), tu retrouves toute la syntaxe moderne (`const`, fonctions fléchées, DOM, `async`/`await`, `fetch`).
+> - De [[00 - Index C♯|Index C♯]], tu retrouves la rigueur du typage statique, les `interface`, `class`, `private`/`protected`, les génériques `<T>` et l'autocomplétion de haut niveau.
+> - De ton projet **eduQuiz** (`AP-PHP`) et de [[00 - Index SQL|Index SQL]], tu réinvestis tes connaissances en API REST et en modélisation relationnelle avec **Express**, **PostgreSQL** et **Prisma**.
 
 ---
 
@@ -66,7 +66,7 @@ projets_bts:
 
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[Index JavaScript]]
-- [[Index C♯]]
-- [[Index SQL]]
-- [[Index JSON]]
+- [[00 - Index JavaScript|Index JavaScript]]
+- [[00 - Index C♯|Index C♯]]
+- [[00 - Index SQL|Index SQL]]
+- [[00 - Index JSON|Index JSON]]

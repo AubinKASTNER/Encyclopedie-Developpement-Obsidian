@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[Index Linux|← Index Linux]] [[Linux - Commandes Utiles et Manipulation de Fichiers|Commandes & Fichiers →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Linux|← Index Linux]] [[Linux - Commandes Utiles et Manipulation de Fichiers|Commandes & Fichiers →]]
 
 # 🧠 Linux — Fonctionnement, Noyau, Shell et Arborescence FHS
 
@@ -222,4 +222,4 @@ ls -l ~/eduquiz_link
 - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] — Images Linux Alpine/Debian dans Docker Compose
 
 > [!nav] Continuer la lecture
-> [[Index Linux|← Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Commandes Utiles et Manipulation de Fichiers|Commandes & Fichiers →]]
+> [[00 - Index Linux|← Index Linux]] [[00 - Accueil|Accueil]] [[Linux - Commandes Utiles et Manipulation de Fichiers|Commandes & Fichiers →]]

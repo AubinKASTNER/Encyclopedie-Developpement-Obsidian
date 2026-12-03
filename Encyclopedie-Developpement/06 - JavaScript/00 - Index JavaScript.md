@@ -16,12 +16,12 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[Index C♯|C#]] [[Index VB.NET|VB.NET]] [[Index C++|C++]] [[Index Python|Python]] [[Index PHP|PHP]] [[Index JavaScript|JavaScript]] [[Index HTML & CSS|HTML & CSS]] [[Index SQL|SQL]] [[Index Rust|Rust]] [[Index TypeScript|TypeScript]] [[Index Go|Go]] [[Index JSON|JSON]] [[Index YAML|YAML]] [[Index XML|XML]] [[Index Diagrammes|Diagrammes]] [[Index Linux|Linux]] [[Index Docker|Docker]] [[Index Apache|Apache]]
+> [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
 # ⚡ Index JavaScript
 
 > [!info] Pourquoi du comment
-> **JavaScript (JS)** est le langage de programmation natif des navigateurs Web. Là où [[Index HTML & CSS]] définit la structure et la mise en forme, JavaScript apporte le **comportement interactif** : valider un formulaire sans recharger la page, ouvrir une modale, animer un menu, ou dialoguer avec ton serveur PHP en arrière-plan grâce à `fetch()`.
+> **JavaScript (JS)** est le langage de programmation natif des navigateurs Web. Là où [[00 - Index HTML & CSS|Index HTML & CSS]] définit la structure et la mise en forme, JavaScript apporte le **comportement interactif** : valider un formulaire sans recharger la page, ouvrir une modale, animer un menu, ou dialoguer avec ton serveur PHP en arrière-plan grâce à `fetch()`.
 
 ---
 
@@ -58,5 +58,5 @@ projets_bts:
 ## 🔗 Liens connexes
 - [[00 - Accueil]]
 - [[00 - Index par Catégorie]]
-- [[Index HTML & CSS]]
-- [[Index PHP]]
+- [[00 - Index HTML & CSS|Index HTML & CSS]]
+- [[00 - Index PHP|Index PHP]]

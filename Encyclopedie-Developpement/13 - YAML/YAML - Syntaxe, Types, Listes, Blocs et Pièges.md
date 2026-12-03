@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[Index YAML|← Index YAML]] [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|Ancres & Cas Réels →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index YAML|← Index YAML]] [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|Ancres & Cas Réels →]]
 
 # ⚙️ YAML — Syntaxe, Types, Listes, Blocs et Pièges
 
@@ -159,7 +159,7 @@ url: '%env(resolve:DATABASE_URL)%'
 - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] — Ancres DRY et décryptage de tes fichiers BTS
 - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — K8s, OpenAPI et faille `yaml.load()`
 - [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils]] — Comparatif complet JSON vs YAML vs XML
-- [[Index YAML]]
+- [[00 - Index YAML|Index YAML]]
 
 > [!nav] Continuer la lecture
-> [[Index YAML|← Index YAML]] [[Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|Ancres & Cas Réels →]]
+> [[00 - Index YAML|← Index YAML]] [[00 - Index YAML|Index YAML]] [[00 - Accueil|Accueil]] [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|Ancres & Cas Réels →]]

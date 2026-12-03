@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Diagramme de Classes UML|← Diagramme de Classes]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[Diagrammes - Diagramme de Classes UML|← Diagramme de Classes]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise →]]
 
 # Diagrammes — Séquence, Activité et États-Transitions
 
@@ -228,7 +228,7 @@ stateDiagram-v2
 
 ## 🔗 Liens connexes
 
-- [[Index Diagrammes]]
+- [[00 - Index Diagrammes|Index Diagrammes]]
 - [[Diagrammes - Diagramme de Classes UML]]
 - [[Diagrammes - Cas d'Utilisation (Use Case UML)]]
 - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]]
@@ -236,4 +236,4 @@ stateDiagram-v2
 - [[00 - Accueil]]
 
 > [!nav] Continuer la lecture
-> [[Diagrammes - Diagramme de Classes UML|← Diagramme de Classes]] [[Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise →]]
+> [[Diagrammes - Diagramme de Classes UML|← Diagramme de Classes]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Accueil|Accueil]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise →]]

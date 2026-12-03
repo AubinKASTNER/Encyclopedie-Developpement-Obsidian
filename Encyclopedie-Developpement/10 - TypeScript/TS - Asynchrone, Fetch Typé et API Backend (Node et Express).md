@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Génériques, Type Narrowing et Types Utilitaires|← Génériques & Narrowing]] [[TS - Connexion Base de Données (Prisma et PostgreSQL)|BDD (Prisma & PG) →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Génériques, Type Narrowing et Types Utilitaires|← Génériques & Narrowing]] [[TS - Connexion Base de Données (Prisma et PostgreSQL)|BDD (Prisma & PG) →]]
 
 # 🔷 TS - Asynchrone, Fetch Typé et API Backend (Node et Express)
 
@@ -23,13 +23,13 @@ projets_bts:
 > TypeScript s'efface complètement au moment où ton code s'exécute : le navigateur et Node.js n'exécutent que du JavaScript. Dès que des données traversent le réseau (appel `fetch()`, requête HTTP entrante), les types statiques ne suffisent plus : il faut combiner **`Promise<T>`** pour l'asynchrone et une **validation à l'exécution** (comme **Zod**) pour garantir des échanges 100 % fiables.
 
 > [!example] Passerelle avec tes acquis BTS
-> Cette fiche prolonge directement [[JS - JavaScript Moderne, Asynchrone et Fetch]] et [[Index JSON]]. Côté serveur, **Node.js + Express** joue le même rôle que ton backend PHP sur **eduQuiz**, mais en gardant un seul langage typé du front au back.
+> Cette fiche prolonge directement [[JS - JavaScript Moderne, Asynchrone et Fetch]] et [[00 - Index JSON|Index JSON]]. Côté serveur, **Node.js + Express** joue le même rôle que ton backend PHP sur **eduQuiz**, mais en gardant un seul langage typé du front au back.
 
 ---
 
 ## 1. `Promise<T>`, `async`/`await`, `Promise.all` et `Promise.allSettled`
 
-Une fonction marquée `async` retourne **toujours** une `Promise<T>`, exactement comme `async Task<T>` en [[Index C♯|C#]].
+Une fonction marquée `async` retourne **toujours** une `Promise<T>`, exactement comme `async Task<T>` en [[00 - Index C♯|C#]].
 
 ```typescript
 interface QuizResume {
@@ -251,10 +251,10 @@ app.listen(3000, () => {
 
 ## 🔗 Liens connexes
 
-- [[Index TypeScript]]
+- [[00 - Index TypeScript|Index TypeScript]]
 - [[JS - JavaScript Moderne, Asynchrone et Fetch]]
-- [[Index JSON]]
+- [[00 - Index JSON|Index JSON]]
 - [[TS - Connexion Base de Données (Prisma et PostgreSQL)]]
 
 > [!nav] Continuer la lecture
-> [[TS - Génériques, Type Narrowing et Types Utilitaires|← Génériques & Narrowing]] [[Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Connexion Base de Données (Prisma et PostgreSQL)|BDD (Prisma & PG) →]]
+> [[TS - Génériques, Type Narrowing et Types Utilitaires|← Génériques & Narrowing]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Connexion Base de Données (Prisma et PostgreSQL)|BDD (Prisma & PG) →]]

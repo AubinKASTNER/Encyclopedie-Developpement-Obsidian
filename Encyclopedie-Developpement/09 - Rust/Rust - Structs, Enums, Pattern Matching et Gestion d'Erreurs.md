@@ -14,12 +14,12 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Ownership, Borrowing et Lifetimes|← Ownership]] [[Rust - Traits, Génériques, Collections et Itérateurs|Traits & Collections →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Ownership, Borrowing et Lifetimes|← Ownership]] [[Rust - Traits, Génériques, Collections et Itérateurs|Traits & Collections →]]
 
 # 🦀 Rust — Structs, Enums, Pattern Matching et Gestion d'Erreurs
 
 > [!info] Pourquoi du comment
-> Rust ne propose **ni classes avec héritage**, **ni valeur `null`**, **ni exceptions `try/catch`**. Cela peut surprendre quand on vient de [[Index C♯|C#]], [[Index PHP|PHP]] ou [[Index Python|Python]] !
+> Rust ne propose **ni classes avec héritage**, **ni valeur `null`**, **ni exceptions `try/catch`**. Cela peut surprendre quand on vient de [[00 - Index C♯|C#]], [[00 - Index PHP|PHP]] ou [[00 - Index Python|Python]] !
 >
 > À la place, Rust s'appuie sur des outils issus de la programmation fonctionnelle qui rendent les états invalides impossibles à représenter : les **`struct`**, les **`enum` algébriques**, le **`match` exhaustif**, **`Option<T>`** et **`Result<T, E>`**.
 
@@ -237,11 +237,11 @@ fn charger_profil(id: u32) -> Result<String, ErreurMetier> {
 
 ## 🔗 Liens connexes
 
-- [[Index Rust]]
+- [[00 - Index Rust|Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Ownership, Borrowing et Lifetimes]]
 - [[Rust - Traits, Génériques, Collections et Itérateurs]]
 - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]]
 
 > [!nav] Continuer la lecture
-> [[Rust - Ownership, Borrowing et Lifetimes|← Ownership]] [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Traits, Génériques, Collections et Itérateurs|Traits & Collections →]]
+> [[Rust - Ownership, Borrowing et Lifetimes|← Ownership]] [[00 - Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Traits, Génériques, Collections et Itérateurs|Traits & Collections →]]

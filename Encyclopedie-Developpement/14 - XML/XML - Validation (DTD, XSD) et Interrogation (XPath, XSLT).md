@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces|← Syntaxe & Namespaces]] [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Parsing, Formats & XXE →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces|← Syntaxe & Namespaces]] [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Parsing, Formats & XXE →]]
 
 # 📐 XML — Validation (DTD, XSD) et Interrogation (XPath, XSLT)
 
@@ -195,7 +195,7 @@ xsltproc catalogue.xsl catalogue.xml > catalogue.html
 - [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces]] — Syntaxe de base, attributs et espaces de noms
 - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]] — Parsing applicatif et faille critique XXE
 - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] — Comparer XSD/XPath avec JSON Schema/JSONPath
-- [[Index HTML & CSS]] · [[Index XML]]
+- [[00 - Index HTML & CSS|Index HTML & CSS]] · [[00 - Index XML|Index XML]]
 
 > [!nav] Continuer la lecture
-> [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces|← Syntaxe & Namespaces]] [[Index XML|Index XML]] [[00 - Accueil|Accueil]] [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Parsing, Formats & XXE →]]
+> [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces|← Syntaxe & Namespaces]] [[00 - Index XML|Index XML]] [[00 - Accueil|Accueil]] [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Parsing, Formats & XXE →]]

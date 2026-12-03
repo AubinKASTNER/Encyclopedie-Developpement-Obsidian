@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - VirtualHosts et Déploiement Multi-Sites|← VirtualHosts]] [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|HTTPS & Sécurité →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[Apache - VirtualHosts et Déploiement Multi-Sites|← VirtualHosts]] [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|HTTPS & Sécurité →]]
 
 # Apache — Fichier `.htaccess` et Réécriture d'URL (`mod_rewrite`)
 
@@ -165,10 +165,10 @@ RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 
 ## Liens connexes
 
-- [[Index Apache]] · [[00 - Accueil]]
+- [[00 - Index Apache|Index Apache]] · [[00 - Accueil]]
 - [[Apache - VirtualHosts et Déploiement Multi-Sites]]
 - [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité]]
 - [[PHP - Architecture MVC et Routage]] · [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[Apache - VirtualHosts et Déploiement Multi-Sites|← VirtualHosts]] [[Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|HTTPS & Sécurité →]]
+> [[Apache - VirtualHosts et Déploiement Multi-Sites|← VirtualHosts]] [[00 - Index Apache|Index Apache]] [[00 - Accueil|Accueil]] [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|HTTPS & Sécurité →]]

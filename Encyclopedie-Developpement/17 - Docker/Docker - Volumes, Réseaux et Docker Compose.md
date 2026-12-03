@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Dockerfile et Construction d'Images|← Dockerfile]] [[Docker - Sécurité, Débogage et Bonnes Pratiques Production|Sécurité & Production →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Dockerfile et Construction d'Images|← Dockerfile]] [[Docker - Sécurité, Débogage et Bonnes Pratiques Production|Sécurité & Production →]]
 
 # Docker — Volumes, Réseaux et Docker Compose
 
@@ -100,7 +100,7 @@ docker run -d --name web --network mon-reseau -p 8080:80 mon-app-php:1.0
 
 ## 3. Docker Compose : orchestrer une stack complète en YAML
 
-Lancer 3 ou 4 conteneurs à la main avec des commandes `docker run` de 8 lignes est vite ingérable. **Docker Compose** te permet de décrire toute l'architecture de ton application dans un fichier **YAML** (`compose.yaml`, voir [[Index YAML]] et [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]]) et de tout piloter en une seule commande.
+Lancer 3 ou 4 conteneurs à la main avec des commandes `docker run` de 8 lignes est vite ingérable. **Docker Compose** te permet de décrire toute l'architecture de ton application dans un fichier **YAML** (`compose.yaml`, voir [[00 - Index YAML|Index YAML]] et [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]]) et de tout piloter en une seule commande.
 
 ### Décryptage de ton vrai projet BTS : `SymfonyProject/my_project`
 
@@ -283,14 +283,14 @@ docker compose config
 
 ## Liens connexes
 
-- [[Index Docker]] — Retour à l'index du cours Docker
+- [[00 - Index Docker|Index Docker]] — Retour à l'index du cours Docker
 - [[Docker - Dockerfile et Construction d'Images]] — Fiche précédente : construire ses propres images
 - [[Docker - Sécurité, Débogage et Bonnes Pratiques Production]] — Fiche suivante : sécuriser et déboguer en production
 - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] — Approfondir la syntaxe YAML utilisée dans Compose
 - [[PHP - Introduction à Symfony]] — Projet `SymfonyProject/my_project`
 - [[PHP - Connexion Base de Données (PDO et mysqli)]] — Connexion PHP vers un conteneur MariaDB/PostgreSQL
-- [[Index SQL]] — Requêtes et administration des bases de données
+- [[00 - Index SQL|Index SQL]] — Requêtes et administration des bases de données
 - [[00 - Accueil]] — Retour à l'accueil de l'encyclopédie
 
 > [!nav] Continuer la lecture
-> [[Docker - Dockerfile et Construction d'Images|← Dockerfile]] [[Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Sécurité, Débogage et Bonnes Pratiques Production|Sécurité & Production →]]
+> [[Docker - Dockerfile et Construction d'Images|← Dockerfile]] [[00 - Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Sécurité, Débogage et Bonnes Pratiques Production|Sécurité & Production →]]

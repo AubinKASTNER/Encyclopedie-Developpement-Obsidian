@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - WinForms et Événements|← WinForms & Événements]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[C♯ - WinForms et Événements|← WinForms & Événements]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
 
 # C# — Connexion Base de Données (ADO.NET)
 
@@ -217,7 +217,7 @@ public class VendeurDAO
 ---
 
 ## 🔗 Liens connexes
-- [[Index C♯]]
+- [[00 - Index C♯|Index C♯]]
 - [[00 - Accueil]]
 - [[C♯ - WinForms et Événements]]
 - [[C♯ - Dates, Exceptions et Fichiers]]
@@ -228,4 +228,4 @@ public class VendeurDAO
 - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
 
 > [!nav] Continuer la lecture
-> [[C♯ - WinForms et Événements|← WinForms & Événements]] [[Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]
+> [[C♯ - WinForms et Événements|← WinForms & Événements]] [[00 - Index C♯|Index C#]] [[00 - Accueil|Accueil]] [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers →]]

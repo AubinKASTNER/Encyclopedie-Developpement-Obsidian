@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[Index JSON|← Index JSON]] [[JSON - Sérialisation Multi-Langages et API REST|Sérialisation & API REST →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index JSON|← Index JSON]] [[JSON - Sérialisation Multi-Langages et API REST|Sérialisation & API REST →]]
 
 # 🧾 JSON — Syntaxe, Types, Bonnes Pratiques et Outils
 
@@ -184,7 +184,7 @@ Choisir le bon format évite beaucoup de friction dans un projet :
 - [[JSON - Sérialisation Multi-Langages et API REST]] — Lire/écrire du JSON dans 6 langages et bâtir une API REST
 - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] — Validation, sécurité JWT et PostgreSQL `JSONB`
 - [[Python - Fichiers, JSON, Dates, SMTP et SQLite]] — Ton implémentation Python de `rendez_vous.json`
-- [[Index YAML]] · [[Index XML]]
+- [[00 - Index YAML|Index YAML]] · [[00 - Index XML|Index XML]]
 
 > [!nav] Continuer la lecture
-> [[Index JSON|← Index JSON]] [[Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[JSON - Sérialisation Multi-Langages et API REST|Sérialisation & API REST →]]
+> [[00 - Index JSON|← Index JSON]] [[00 - Index JSON|Index JSON]] [[00 - Accueil|Accueil]] [[JSON - Sérialisation Multi-Langages et API REST|Sérialisation & API REST →]]

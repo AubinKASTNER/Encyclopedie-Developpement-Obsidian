@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Formulaires et Contrôles IHM|Formulaires IHM →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[HTML - Formulaires et Contrôles IHM|Formulaires IHM →]]
 
 # HTML - Structure Sémantique et Accessibilité
 
@@ -151,11 +151,11 @@ Pour afficher des données tabulaires (ex: résultats d'un quiz dans **eduQuiz**
 ---
 
 ## 🔗 Liens connexes
-- [[Index HTML & CSS]]
+- [[00 - Index HTML & CSS|Index HTML & CSS]]
 - [[00 - Accueil]]
 - [[HTML - Formulaires et Contrôles IHM]]
 - [[CSS - Sélecteurs, Box Model, Flexbox et Grid]]
 - [[JS - Interactions UI, Modales et Timers]]
 
 > [!nav] Continuer la lecture
-> [[Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[HTML - Formulaires et Contrôles IHM|Formulaires IHM →]]
+> [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Accueil|Accueil]] [[HTML - Formulaires et Contrôles IHM|Formulaires IHM →]]

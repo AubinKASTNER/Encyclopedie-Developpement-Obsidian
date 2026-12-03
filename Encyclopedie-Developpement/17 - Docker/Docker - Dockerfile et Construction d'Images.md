@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Concepts, Images, Conteneurs et Commandes|← Concepts & Commandes]] [[Docker - Volumes, Réseaux et Docker Compose|Volumes, Réseaux & Compose →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[Docker - Concepts, Images, Conteneurs et Commandes|← Concepts & Commandes]] [[Docker - Volumes, Réseaux et Docker Compose|Volumes, Réseaux & Compose →]]
 
 # Docker — Dockerfile et Construction d'Images
 
@@ -156,7 +156,7 @@ Un **Multi-Stage Build** utilise plusieurs instructions `FROM` dans un même `Do
 ### Exemple 1 : Application PHP / Symfony + Apache (Multi-Stage)
 
 > [!example] Dans tes projets BTS
-> Voici comment construire une image de production propre pour un projet comme **SymfonyProject (`my_project`)** ou **eduQuiz**, en récupérant Composer depuis son image officielle et en activant `mod_rewrite` (voir [[Index Apache]]) :
+> Voici comment construire une image de production propre pour un projet comme **SymfonyProject (`my_project`)** ou **eduQuiz**, en récupérant Composer depuis son image officielle et en activant `mod_rewrite` (voir [[00 - Index Apache|Index Apache]]) :
 
 ```dockerfile
 # ==========================================
@@ -268,12 +268,12 @@ docker build --target vendor -t mon-app:vendor-debug .
 
 ## Liens connexes
 
-- [[Index Docker]] — Retour à l'index du cours Docker
+- [[00 - Index Docker|Index Docker]] — Retour à l'index du cours Docker
 - [[Docker - Concepts, Images, Conteneurs et Commandes]] — Fiche précédente : images, conteneurs et CLI
 - [[Docker - Volumes, Réseaux et Docker Compose]] — Fiche suivante : persistance, réseaux et multi-conteneurs
-- [[Index Apache]] — Configuration `VirtualHost`, `DocumentRoot` et `mod_rewrite`
+- [[00 - Index Apache|Index Apache]] — Configuration `VirtualHost`, `DocumentRoot` et `mod_rewrite`
 - [[PHP - Introduction à Symfony]] — Structure d'un projet Symfony (`public/`, `vendor/`, `composer.json`)
 - [[00 - Accueil]] — Retour à l'accueil de l'encyclopédie
 
 > [!nav] Continuer la lecture
-> [[Docker - Concepts, Images, Conteneurs et Commandes|← Concepts & Commandes]] [[Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Volumes, Réseaux et Docker Compose|Volumes, Réseaux & Compose →]]
+> [[Docker - Concepts, Images, Conteneurs et Commandes|← Concepts & Commandes]] [[00 - Index Docker|Index Docker]] [[00 - Accueil|Accueil]] [[Docker - Volumes, Réseaux et Docker Compose|Volumes, Réseaux & Compose →]]

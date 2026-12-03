@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - Bases, Variables, Conditions et Boucles|← Bases & Boucles]] [[VB.NET - WinForms, Événements et Dates|WinForms & Dates →]]
+> [[00 - Accueil|Accueil]] [[00 - Index VB.NET|Index VB.NET]] [[00 - Index par Catégorie|Catégories]] · [[VB.NET - Bases, Variables, Conditions et Boucles|← Bases & Boucles]] [[VB.NET - WinForms, Événements et Dates|WinForms & Dates →]]
 
 # VB.NET — Procédures, Fonctions et POO (DLL)
 
@@ -201,7 +201,7 @@ End Class
 ---
 
 ## 🔗 Liens connexes
-- [[Index VB.NET]]
+- [[00 - Index VB.NET|Index VB.NET]]
 - [[00 - Accueil]]
 - [[VB.NET - Bases, Variables, Conditions et Boucles]]
 - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
@@ -209,4 +209,4 @@ End Class
 - [[C♯ - Héritage, Polymorphisme et Interfaces]]
 
 > [!nav] Continuer la lecture
-> [[VB.NET - Bases, Variables, Conditions et Boucles|← Bases & Boucles]] [[Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - WinForms, Événements et Dates|WinForms & Dates →]]
+> [[VB.NET - Bases, Variables, Conditions et Boucles|← Bases & Boucles]] [[00 - Index VB.NET|Index VB.NET]] [[00 - Accueil|Accueil]] [[VB.NET - WinForms, Événements et Dates|WinForms & Dates →]]

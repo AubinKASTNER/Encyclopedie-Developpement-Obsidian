@@ -15,7 +15,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Traits, Génériques, Collections et Itérateurs|← Traits & Collections]] [[Rust - Concurrence, Asynchrone et Concepts Avancés|Concurrence & Async →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[Rust - Traits, Génériques, Collections et Itérateurs|← Traits & Collections]] [[Rust - Concurrence, Asynchrone et Concepts Avancés|Concurrence & Async →]]
 
 # 🦀 Rust — Connexion Base de Données et API Web (SQLx et Axum)
 
@@ -268,7 +268,7 @@ async fn handle_supprimer(
 
 ## 🔗 Liens connexes
 
-- [[Index Rust]]
+- [[00 - Index Rust|Index Rust]]
 - [[00 - Accueil]]
 - [[Rust - Traits, Génériques, Collections et Itérateurs]]
 - [[Rust - Concurrence, Asynchrone et Concepts Avancés]]
@@ -277,4 +277,4 @@ async fn handle_supprimer(
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 
 > [!nav] Continuer la lecture
-> [[Rust - Traits, Génériques, Collections et Itérateurs|← Traits & Collections]] [[Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Concurrence, Asynchrone et Concepts Avancés|Concurrence & Async →]]
+> [[Rust - Traits, Génériques, Collections et Itérateurs|← Traits & Collections]] [[00 - Index Rust|Index Rust]] [[00 - Accueil|Accueil]] [[Rust - Concurrence, Asynchrone et Concepts Avancés|Concurrence & Async →]]

@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fonctions, Récursivité et Lambdas|Fonctions & Lambdas →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - Fonctions, Récursivité et Lambdas|Fonctions & Lambdas →]]
 
 # Python — Bases, Conditions, Boucles et Exceptions
 
@@ -251,11 +251,11 @@ logging.error("Échec de lecture du fichier JSON")
 ---
 
 ## 🔗 Liens connexes
-- [[Index Python]]
+- [[00 - Index Python|Index Python]]
 - [[00 - Accueil]]
 - [[Python - Fonctions, Récursivité et Lambdas]]
 - [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]]
 - [[Python - Fichiers, JSON, Dates, SMTP et SQLite]]
 
 > [!nav] Continuer la lecture
-> [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Fonctions, Récursivité et Lambdas|Fonctions & Lambdas →]]
+> [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Fonctions, Récursivité et Lambdas|Fonctions & Lambdas →]]

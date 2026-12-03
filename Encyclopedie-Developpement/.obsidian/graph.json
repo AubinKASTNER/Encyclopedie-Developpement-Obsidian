@@ -1,8 +1,8 @@
 {
   "collapse-filter": false,
   "search": "",
-  "showTags": false,
-  "showAttachments": false,
+  "showTags": true,
+  "showAttachments": true,
   "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
@@ -125,6 +125,13 @@
         "a": 1,
         "rgb": 13771048
       }
+    },
+    {
+      "query": "path:\"19 - Git\"",
+      "color": {
+        "a": 1,
+        "rgb": 15749170
+      }
     }
   ],
   "collapse-display": true,
@@ -137,6 +144,6 @@
   "repelStrength": 16,
   "linkStrength": 0.85,
   "linkDistance": 180,
-  "scale": 0.23587679004578682,
+  "scale": 0.04354834246933549,
   "close": true
 }

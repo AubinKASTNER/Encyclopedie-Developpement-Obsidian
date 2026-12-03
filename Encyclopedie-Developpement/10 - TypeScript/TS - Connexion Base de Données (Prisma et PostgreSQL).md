@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|← Async, Fetch & API]] [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Concepts Avancés & Tests →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|← Async, Fetch & API]] [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Concepts Avancés & Tests →]]
 
 # 🔷 TS - Connexion Base de Données (Prisma et PostgreSQL)
 
@@ -22,7 +22,7 @@ projets_bts:
 > Une API backend a besoin de persister ses données de façon fiable et sécurisée. En TypeScript avec **PostgreSQL**, tu disposes de deux approches complémentaires : le **SQL brut paramétré** avec le pilote `pg` (contrôle total et performances maximales) et l'**ORM moderne Prisma** (client 100 % typé généré directement depuis ton schéma de base de données).
 
 > [!example] Passerelle avec tes acquis BTS
-> Si tu as déjà pratiqué les requêtes préparées dans [[PHP - Connexion Base de Données (PDO et mysqli)]] et modélisé des relations 1-N / N-N dans [[Index SQL]] pour **eduQuiz**, tu vas immédiatement te sentir chez toi. Les placeholders `$1, $2` de `pg` remplacent les `?` / `:param` de PDO, et Prisma automatise tout le mapping objet-relationnel avec une autocomplétion bluffante.
+> Si tu as déjà pratiqué les requêtes préparées dans [[PHP - Connexion Base de Données (PDO et mysqli)]] et modélisé des relations 1-N / N-N dans [[00 - Index SQL|Index SQL]] pour **eduQuiz**, tu vas immédiatement te sentir chez toi. Les placeholders `$1, $2` de `pg` remplacent les `?` / `:param` de PDO, et Prisma automatise tout le mapping objet-relationnel avec une autocomplétion bluffante.
 
 ---
 
@@ -279,11 +279,11 @@ async function transfererEtArchiverQuiz(ancienAuteurId: number, nouvelAuteurId: 
 
 ## 🔗 Liens connexes
 
-- [[Index TypeScript]]
-- [[Index SQL]]
+- [[00 - Index TypeScript|Index TypeScript]]
+- [[00 - Index SQL|Index SQL]]
 - [[PHP - Connexion Base de Données (PDO et mysqli)]]
 - [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
 - [[TS - Concepts Avancés, Décorateurs, Architecture et Tests]]
 
 > [!nav] Continuer la lecture
-> [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|← Async, Fetch & API]] [[Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Concepts Avancés & Tests →]]
+> [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|← Async, Fetch & API]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Accueil|Accueil]] [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Concepts Avancés & Tests →]]

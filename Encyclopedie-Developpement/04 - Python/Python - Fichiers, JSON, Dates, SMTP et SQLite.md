@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - POO en Python|← POO]] [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Scraping & PySide6 →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[Python - POO en Python|← POO]] [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Scraping & PySide6 →]]
 
 # Python — Fichiers, JSON, Dates, SMTP et SQLite
 
@@ -209,7 +209,7 @@ with sqlite3.connect("agenda.db") as conn:
 ---
 
 ## 🔗 Liens connexes
-- [[Index Python]]
+- [[00 - Index Python|Index Python]]
 - [[00 - Accueil]]
 - [[Python - Tests Unitaires et Mocking (unittest)]]
 - [[SQL - DML, Transactions, Administration et Sécurité]]
@@ -217,4 +217,4 @@ with sqlite3.connect("agenda.db") as conn:
 - [[C♯ - Connexion Base de Données (ADO.NET)]]
 
 > [!nav] Continuer la lecture
-> [[Python - POO en Python|← POO]] [[Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Scraping & PySide6 →]]
+> [[Python - POO en Python|← POO]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Scraping & PySide6 →]]
