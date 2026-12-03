@@ -1,5 +1,5 @@
 {
-  "enableProxy": false,
+  "enableProxy": true,
   "httpProxy": "http://10.129.254.254:3128",
   "httpsProxy": "https://10.129.254.254:3128",
   "socksProxy": "",
