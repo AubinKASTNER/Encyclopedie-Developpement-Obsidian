@@ -5,34 +5,107 @@
   "showOrphans": true,
   "showUnresolved": false,
   "excludedPaths": "",
-  "nodeSize": 1,
-  "linkWidth": 1,
-  "linkOpacity": 0.35,
-  "glow": 0.6,
+  "nodeSize": 0.75,
+  "linkWidth": 0.5,
+  "linkOpacity": 1,
+  "glow": 1.5,
   "labelDensity": 1,
-  "repulsion": 90,
+  "repulsion": 155,
   "linkDistance": 46,
-  "gravity": 0.035,
+  "gravity": 0,
   "groupPull": 0.02,
-  "highlightActive": false,
+  "highlightActive": true,
   "layoutMode": "force",
   "pinOnDrag": true,
   "idleTour": true,
   "idleMinutes": 2,
   "colorBy": "folders",
-  "colorGroups": null,
+  "colorGroups": [
+    {
+      "query": "path:\"00 - Sommaire\"",
+      "color": "#e6a100"
+    },
+    {
+      "query": "path:\"01 - C♯\"",
+      "color": "#7c3aed"
+    },
+    {
+      "query": "path:\"02 - VB.NET\"",
+      "color": "#4f46e5"
+    },
+    {
+      "query": "path:\"03 - C++\"",
+      "color": "#2563eb"
+    },
+    {
+      "query": "path:\"04 - Python\"",
+      "color": "#0284c7"
+    },
+    {
+      "query": "path:\"05 - PHP\"",
+      "color": "#9333ea"
+    },
+    {
+      "query": "path:\"06 - JavaScript\"",
+      "color": "#d97706"
+    },
+    {
+      "query": "path:\"07 - HTML & CSS\"",
+      "color": "#ea580c"
+    },
+    {
+      "query": "path:\"08 - SQL & Bases de Données\"",
+      "color": "#0d9498"
+    },
+    {
+      "query": "path:\"09 - Rust\"",
+      "color": "#c2410c"
+    },
+    {
+      "query": "path:\"10 - TypeScript\"",
+      "color": "#3178c6"
+    },
+    {
+      "query": "path:\"11 - Go\"",
+      "color": "#00add8"
+    },
+    {
+      "query": "path:\"12 - JSON\" OR path:\"13 - YAML\" OR path:\"14 - XML\"",
+      "color": "#059669"
+    },
+    {
+      "query": "path:\"15 - Diagrammes et Modélisation\"",
+      "color": "#db2777"
+    },
+    {
+      "query": "path:\"16 - OS\"",
+      "color": "#475569"
+    },
+    {
+      "query": "path:\"17 - Docker\"",
+      "color": "#2496ed"
+    },
+    {
+      "query": "path:\"18 - Apache\"",
+      "color": "#d22128"
+    },
+    {
+      "query": "path:\"19 - Git\"",
+      "color": "#f05032"
+    }
+  ],
   "linkColorMode": "blend",
   "linkColor": "#8aa0ff",
   "nebulaTint": "#808080",
   "labelColor": "#e8ecff",
   "starfield": true,
-  "labelSize": 12,
-  "constellationDetail": 1,
-  "motion": "none",
+  "labelSize": 8,
+  "constellationDetail": 5,
+  "motion": "spin",
   "motionSpeed": 1,
   "orbitSun": "hub",
   "constellationNames": {},
-  "depth": false,
+  "depth": true,
   "heightFrom": "constellation",
   "tilt": 50,
   "heightScale": 1,
