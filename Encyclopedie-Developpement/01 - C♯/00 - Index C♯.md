@@ -33,22 +33,31 @@ projets_bts:
 
 ---
 
-## 🗺️ Sommaire des fiches C#
+## 🗺️ Parcours d'apprentissage (16 fiches atomiques)
 
-### 1. Les fondamentaux du langage
-- [[C♯ - Bases, Variables et Console]] — Types primitifs, conversions (`Parse`, `TryParse`, `Convert`), entrées/sorties Console, interpolation de chaînes, `Random`, `var` et `const`.
-- [[C♯ - Conditions et Boucles]] — Structures conditionnelles (`if/else if/else`, `switch`, ternaire), boucles (`for`, `while`, `do...while`, `foreach`), drapeaux booléens, `break` et `continue`.
-- [[C♯ - Tableaux, Listes et LINQ]] — Tableaux 1D/2D (`string[]`, `int[,]`), collections génériques (`List<T>`, `Dictionary<K,V>`, `HashSet<T>`) et requêtes **LINQ** (`OrderByDescending`, `OfType`, `Where`, `Select`).
+### 1. Fondamentaux & Structures de contrôle
+1. [[01 - C♯ - Bases|Bases]] — Structure Console (`Main`), types primitifs (`int`, `double`, `decimal`), `const`, `var` et `Random`.
+2. [[02 - C♯ - Console|Console]] — Entrées/sorties `Console`, interpolation `$"..."`, `IsNullOrWhiteSpace` et conversions (`Parse`, `Convert`, `TryParse`).
+3. [[03 - C♯ - Conditions|Conditions]] — `if / else if / else`, opérateurs logiques, ternaire `? :` et `switch / case / default`.
+4. [[04 - C♯ - Boucles|Boucles]] — `for`, `foreach`, `while` avec drapeau, `do...while`, `break` et `continue`.
 
-### 2. Programmation Orientée Objet & Architecture
-- [[C♯ - POO - Classes, Encapsulation et Composition]] — Classes, attributs, visibilité (`private`, `public`, `internal`), constructeurs et méthodes surchargés, propriétés, `static`, composition d'objets et Singleton.
-- [[C♯ - Héritage, Polymorphisme et Interfaces]] — Héritage (`:`), `base`, masquage (`new`) vs polymorphisme dynamique (`virtual` / `override`), `is` / downcast, classes `abstract` et `interface`.
-- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] — Solutions multi-projets, création et référencement de DLL (`Class Library`), espaces de noms (`namespace`) et appels croisés **C# ↔ VB.NET** via le CLR.
+### 2. Structures de données & LINQ
+5. [[05 - C♯ - Tableaux|Tableaux]] — Tableaux statiques 1D (`Type[]`) et matrices 2D rectangulaires (`Type[,]`).
+6. [[06 - C♯ - Listes|Listes]] — `List<T>`, `Dictionary<TKey, TValue>`, `HashSet<T>` et piège de `Contains()` sur objet.
+7. [[07 - C♯ - LINQ|LINQ]] — Requêtes déclaratives `Where`, `Select`, `OrderByDescending`, `Any`, `FirstOrDefault` et `OfType<T>()`.
 
-### 3. Applications graphiques, Données & Robustesse
-- [[C♯ - WinForms et Événements]] — Architecture `Form`, contrôles (`TextBox`, `ComboBox`, `RadioButton`, `DataGridView`), événements (`_Load`, `_Click`, `_SelectedIndexChanged`), validation et navigation entre fenêtres.
-- [[C♯ - Connexion Base de Données (ADO.NET)]] — Connexion à **SQL Server** (`SqlConnection`, `SqlCommand`, `SqlDataReader`), hydratation d'objets métier, bloc `using`, requêtes paramétrées anti-injection SQL et opérations CRUD.
-- [[C♯ - Dates, Exceptions et Fichiers]] — Manipulation de `DateTime` et `TimeSpan`, gestion des erreurs (`try / catch / finally`, `throw`) et lecture/écriture de fichiers (`System.IO`, CSV, JSON).
+### 3. Programmation Orientée Objet & Architecture
+8. [[08 - C♯ - Classes|Classes]] — Encapsulation, propriétés, surcharges, `static`, `enum`, `ToString()`/`Equals()`, composition et Singleton.
+9. [[09 - C♯ - Héritage|Héritage]] — Héritage simple `:`, `base`, `protected`, masquage (`new`) vs polymorphisme (`virtual`/`override`), `is` et downcast.
+10. [[10 - C♯ - Interfaces|Interfaces]] — Classes `abstract`, contrats `interface` (`IComparable`, `IFacturable`) et comparatif.
+11. [[11 - C♯ - DLL|DLL]] — Solutions multi-projets, bibliothèques de classes (`Class Library`) et interopérabilité **C# ↔ VB.NET** via le CLR.
+
+### 4. Applications graphiques, Données & Robustesse
+12. [[12 - C♯ - WinForms|WinForms]] — Architecture `Form`, contrôles (`TextBox`, `ComboBox`, `DataGridView`), événements, validation et navigation.
+13. [[13 - C♯ - ADO.NET|ADO.NET]] — SQL Server (`SqlConnection`, `SqlCommand`, `SqlDataReader`), `.env`, `using`, requêtes paramétrées et CRUD.
+14. [[14 - C♯ - Dates|Dates]] — Manipulation de `DateTime` (immuabilité, formatage, `TryParse`) et `TimeSpan`.
+15. [[15 - C♯ - Exceptions|Exceptions]] — Gestion des erreurs `try / catch / finally` et levée d'exceptions `throw`.
+16. [[16 - C♯ - Fichiers|Fichiers]] — Lecture/écriture `System.IO` (`File`, `StreamReader`/`StreamWriter`), CSV et sérialisation JSON.
 
 ---
 
@@ -59,22 +68,13 @@ projets_bts:
 >
 > | Projet | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |
-> | **CSharp_Voyage / Voyage** | Tableaux 1D/2D, `Random`, `for`, `while` avec drapeau | [[C♯ - Bases, Variables et Console]], [[C♯ - Tableaux, Listes et LINQ]] |
-> | **Objet / DevoirC#** | Classes, surcharges de constructeurs, encapsulation | [[C♯ - POO - Classes, Encapsulation et Composition]] |
-> | **ChoixDuParcours** | Composition `ELEVE` → `MATIERE`, `if/else if`, DLL | [[C♯ - Conditions et Boucles]], [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] |
-> | **Restaurant2** | Surcharge de méthodes, héritage `ClientFidele : Client`, `base` | [[C♯ - POO - Classes, Encapsulation et Composition]], [[C♯ - Héritage, Polymorphisme et Interfaces]] |
-> | **MereFille** | Héritage, `: base(...)`, `new`, `is`, downcast, `List<Mere>` | [[C♯ - Héritage, Polymorphisme et Interfaces]] |
-> | **BTS-BLANC** | Composition 4 classes (`Atelier`, `Vehicule`, `Entretien`, `EntretienType`), héritage `VehiculeSousGarantie`, `DateTime` | [[C♯ - POO - Classes, Encapsulation et Composition]], [[C♯ - Dates, Exceptions et Fichiers]] |
-> | **ParticipantFormation** | Association bidirectionnelle `Formation` ↔ `Session` ↔ `Participant`, LINQ `OrderByDescending`, `$"..."` | [[C♯ - Tableaux, Listes et LINQ]], [[C♯ - POO - Classes, Encapsulation et Composition]] |
-> | **MiniExcursion** | `List<Etape>`, `TimeSpan`, piège de `Contains` sans `Equals` | [[C♯ - Tableaux, Listes et LINQ]], [[C♯ - Dates, Exceptions et Fichiers]] |
-> | **DataBase (ConsLecture)** | ADO.NET Console, `Integrated Security=SSPI`, `SqlDataReader` | [[C♯ - Connexion Base de Données (ADO.NET)]] |
-> | **CreditCeleste / CreditCeleste2partie** | WinForms multi-fenêtres, `Globales`, ADO.NET SQL Auth, LINQ `OfType<RadioButton>`, **DLL VB.NET `CalculVb.dll`** | [[C♯ - WinForms et Événements]], [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]], [[C♯ - Connexion Base de Données (ADO.NET)]] |
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index VB.NET|Index VB.NET]] *(même plateforme .NET / CLR que C#)*
-- [[00 - Index C++|Index C++]] *(syntaxe parente issue de la famille C)*
-- [[00 - Index SQL|Index SQL]] *(requêtes exécutées via ADO.NET)*
+> | **CSharp_Voyage / Voyage** | Tableaux 1D/2D, `Random`, `for`, `while` avec drapeau | [[01 - C♯ - Bases\|Bases]], [[04 - C♯ - Boucles\|Boucles]], [[05 - C♯ - Tableaux\|Tableaux]] |
+> | **Objet / DevoirC#** | Classes, surcharges de constructeurs, encapsulation | [[02 - C♯ - Console\|Console]], [[08 - C♯ - Classes\|Classes]] |
+> | **ChoixDuParcours** | Composition `ELEVE` → `MATIERE`, `if/else if`, DLL | [[03 - C♯ - Conditions\|Conditions]], [[08 - C♯ - Classes\|Classes]], [[11 - C♯ - DLL\|DLL]] |
+> | **Restaurant2** | Surcharge de méthodes, héritage `ClientFidele : Client`, `base` | [[08 - C♯ - Classes\|Classes]], [[09 - C♯ - Héritage\|Héritage]] |
+> | **MereFille** | Héritage, `: base(...)`, `new`, `is`, downcast, `List<Mere>` | [[09 - C♯ - Héritage\|Héritage]] |
+> | **BTS-BLANC** | Composition 4 classes (`Atelier`, `Vehicule`, `Entretien`, `EntretienType`), héritage `VehiculeSousGarantie`, `DateTime` | [[04 - C♯ - Boucles\|Boucles]], [[08 - C♯ - Classes\|Classes]], [[09 - C♯ - Héritage\|Héritage]], [[14 - C♯ - Dates\|Dates]] |
+> | **ParticipantFormation** | Association bidirectionnelle `Formation` ↔ `Session` ↔ `Participant`, LINQ `OrderByDescending`, `$"..."` | [[02 - C♯ - Console\|Console]], [[07 - C♯ - LINQ\|LINQ]], [[08 - C♯ - Classes\|Classes]] |
+> | **MiniExcursion** | `List<Etape>`, `TimeSpan`, piège de `Contains` sans `Equals` | [[06 - C♯ - Listes\|Listes]], [[14 - C♯ - Dates\|Dates]] |
+> | **DataBase (ConsLecture)** | ADO.NET Console, `Integrated Security=SSPI`, `SqlDataReader` | [[13 - C♯ - ADO.NET\|ADO.NET]], [[15 - C♯ - Exceptions\|Exceptions]] |
+> | **CreditCeleste / CreditCeleste2partie** | WinForms multi-fenêtres, `Globales`, ADO.NET SQL Auth, LINQ `OfType<RadioButton>`, **DLL VB.NET `CalculVb.dll`** | [[07 - C♯ - LINQ\|LINQ]], [[11 - C♯ - DLL\|DLL]], [[12 - C♯ - WinForms\|WinForms]], [[13 - C♯ - ADO.NET\|ADO.NET]] |

@@ -16,21 +16,25 @@ projets_bts:
 > [!nav] Navigation
 > [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
-# Apache HTTP Server — Index du cours
+# 🌐 Apache HTTP Server — Index du cours
 
 > [!info] Pourquoi du comment
 > **Apache HTTP Server** (`apache2` sur Debian/Ubuntu, `httpd` sur Red Hat/CentOS) est le serveur web historique qui reçoit les requêtes HTTP(S) des navigateurs, sert les fichiers statiques (HTML, CSS, JS, images) et délègue le code dynamique (PHP, API Go/Node/Rust) aux moteurs adaptés. Comprendre Apache te permet de déployer proprement tes applications web en production au lieu de te contenter d'un serveur local de développement.
 
 ---
 
-## Plan progressif du cours
+## Plan progressif du cours (8 fiches)
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| 1 | [[Apache - Fonctionnement, Installation et Arborescence]] | Fondamental | Cycle HTTP, installation `apache2`, arborescence `/etc/apache2/`, `a2ensite`/`a2enmod`, `apache2ctl configtest`, `www-data` et lecture des logs |
-| 2 | [[Apache - VirtualHosts et Déploiement Multi-Sites]] | Intermédiaire | Multi-sites (`ServerName`), isolation du `DocumentRoot` sur `public/`, `<Directory>`, `/etc/hosts`, `mod_php` vs **PHP-FPM** |
-| 3 | [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)]] | Intermédiaire | Fonctionnement du `.htaccess`, `AllowOverride`, **Front Controller** avec `mod_rewrite` décortiqué sur ton vrai projet eduQuiz et Symfony, protection des fichiers sensibles |
-| 4 | [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité]] | Avancé | HTTPS & **Let's Encrypt** (`certbot`), durcissement (*hardening*), en-têtes de sécurité, **Reverse Proxy** devant Go / Rust / Node, compression et cache |
+| **01** | [[01 - Apache - Installation]] | Fondamental | Cycle HTTP, installation `apache2`, pare-feu UFW, `apache2ctl configtest` et `reload` vs `restart`. |
+| **02** | [[02 - Apache - Arborescence]] | Fondamental | Arborescence `/etc/apache2/`, `a2ensite`/`a2enmod`, `/var/www/html` & `www-data`, permissions et lecture des logs. |
+| **03** | [[03 - Apache - VirtualHosts]] | Intermédiaire | Multi-sites (`ServerName`), isolation du `DocumentRoot` sur `public/`, `<Directory>` (eduQuiz & Symfony) et `/etc/hosts`. |
+| **04** | [[04 - Apache - PHP-FPM]] | Intermédiaire | `mod_php` (Prefork) vs **PHP-FPM** (`mod_proxy_fcgi` + MPM Event) et multi-versions PHP par VirtualHost. |
+| **05** | [[05 - Apache - Htaccess]] | Intermédiaire | Fonctionnement du `.htaccess`, `AllowOverride`, directives essentielles, blocage des fichiers sensibles et redirections propres. |
+| **06** | [[06 - Apache - Rewrite]] | Intermédiaire | **Front Controller** avec `mod_rewrite` décortiqué sur eduQuiz et Symfony (`symfony/apache-pack`), drapeaux et erreurs fréquentes. |
+| **07** | [[07 - Apache - HTTPS]] | Avancé | HTTPS & **Let's Encrypt** (`certbot`), redirection 80 → 443, durcissement (`ServerTokens`) et en-têtes de sécurité (`mod_headers`). |
+| **08** | [[08 - Apache - Reverse Proxy]] | Avancé | **Reverse Proxy** (`mod_proxy`, `mod_proxy_http`) devant Go / Rust / Node / Docker, compression (`mod_deflate`) et cache (`mod_expires`). |
 
 ---
 
@@ -73,14 +77,5 @@ sudo tail -f /var/log/apache2/error.log
 
 > [!example] Dans tes projets BTS
 > Tu as déjà utilisé Apache concrètement sur ta machine Linux dans `/var/www/html` pour deux projets majeurs :
-> - **AP-PHP eduQuiz** (`/var/www/html/Cassin-SIO25-AP-PHP-KastnerAubin-NisanciAlihan/`) : architecture MVC complète avec un dossier `public/` dédié et un fichier `public/.htaccess` qui redirige toutes les URL propres vers `index.php` via `mod_rewrite`.
-> - **SymfonyProject** (`/var/www/html/SymfonyProject/my_project/`) : projet Symfony utilisant le paquet `symfony/apache-pack`, qui génère automatiquement un `public/.htaccess` optimisé (gestion du `RewriteBase`, transmission de l'en-tête `Authorization`, suppression de `/index.php` dans l'URL).
-
----
-
-## Liens transversaux
-
-- **PHP & Routage** : [[PHP - Architecture MVC et Routage]], [[PHP - Introduction à Symfony]], [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- **Administration Linux** : [[00 - Index Linux|Index Linux]], [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]], [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]]
-- **Conteneurisation & Backends derrière Reverse Proxy** : [[00 - Index Docker|Index Docker]], [[Go - Serveurs HTTP, API REST et JSON]], [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]]
-- **Navigation générale** : [[00 - Accueil]] · [[00 - Index par Catégorie]]
+> - **AP-PHP eduQuiz** (`/var/www/html/Cassin-SIO25-AP-PHP-KastnerAubin-NisanciAlihan/`) : architecture MVC complète avec un dossier `public/` dédié et un fichier `public/.htaccess` qui redirige toutes les URL propres vers `index.php` via `mod_rewrite` (voir [[03 - Apache - VirtualHosts]] et [[06 - Apache - Rewrite]]).
+> - **SymfonyProject** (`/var/www/html/SymfonyProject/my_project/`) : projet Symfony utilisant le paquet `symfony/apache-pack`, qui génère automatiquement un `public/.htaccess` optimisé (gestion du `RewriteBase`, transmission de l'en-tête `Authorization`, suppression de `/index.php` dans l'URL, voir [[06 - Apache - Rewrite]]).

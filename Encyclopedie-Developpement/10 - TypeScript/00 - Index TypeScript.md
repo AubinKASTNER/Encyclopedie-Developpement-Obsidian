@@ -33,23 +33,28 @@ projets_bts:
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| 1 | [[TS - Bases, Typage Statique, Conditions et Boucles]] | Fondamental | Rôle de `tsc`, `tsconfig.json` strict, types primitifs, `any` vs `unknown` vs `never`, tableaux, tuples, unions, littéraux, boucles et fonctions typées |
-| 2 | [[TS - Interfaces, Types, Classes et POO]] | Fondamental | `interface` vs `type`, `?` et `readonly`, signatures d'index, classes POO (`public`/`private`/`#secret`), promotion de propriétés, `abstract`, `enum` vs `as const` |
-| 3 | [[TS - Génériques, Type Narrowing et Types Utilitaires]] | Intermédiaire | Génériques `<T>`, contraintes `extends` et `keyof`, Type Narrowing (`typeof`, `instanceof`, `in`, prédicats `is`), `satisfies`, `Partial`, `Pick`, `Omit`, `Record`, `Awaited` |
-| 4 | [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]] | Intermédiaire | `Promise<T>`, `async`/`await`, `Promise.all` / `allSettled`, `fetch()` sécurisé avec **Zod**, API REST typée sous **Node.js + Express**, DTOs et gestion d'erreurs |
-| 5 | [[TS - Connexion Base de Données (Prisma et PostgreSQL)]] | Intermédiaire | SQL paramétré avec `pg` (`Pool`, `$1`), ORM **Prisma** (`schema.prisma`, relations 1-N / N-N façon eduQuiz), migrations, CRUD 100 % typé, transactions |
-| 6 | [[TS - Concepts Avancés, Décorateurs, Architecture et Tests]] | Avancé | Unions discriminées + exhaustivité `never`, types conditionnels & `infer`, Mapped Types, Template Literal Types, `import type`, `.d.ts`, décorateurs TS 5, tests **Vitest** |
+| 1 | [[01 - TS - Bases]] | Fondamental | Rôle de `tsc`, `tsconfig.json` strict, conditions (`??`, `?.`, `switch`), boucles et fonctions typées (surcharges) |
+| 2 | [[02 - TS - Typage]] | Fondamental | Inférence et primitifs, `any` vs `unknown` vs `void` vs `never`, tableaux, tuples, unions `\|` et types littéraux |
+| 3 | [[03 - TS - Interfaces et Types]] | Fondamental | Typage structurel, `interface` vs `type`, `?` et `readonly`, signatures d'index, intersections `&`, `enum` vs `as const` |
+| 4 | [[04 - TS - Classes]] | Fondamental | Classes POO (`public`/`private`/`protected`/`#champ`), promotion de propriétés, getters/setters, `abstract`, `extends` et `implements` |
+| 5 | [[05 - TS - Génériques]] | Intermédiaire | Génériques `<T>`, contraintes `extends`, `keyof T`, `T[K]` et Types Utilitaires (`Partial`, `Pick`, `Omit`, `Record`, `Awaited`) |
+| 6 | [[06 - TS - Narrowing]] | Intermédiaire | Type Narrowing (`typeof`, `instanceof`, `in`, nullité), prédicats `x is Type`, assertions `as` vs `satisfies` |
+| 7 | [[07 - TS - Async et Fetch]] | Intermédiaire | `Promise<T>`, `async`/`await`, `Promise.all` / `allSettled`, piège de `fetch()` et validation runtime avec **Zod** |
+| 8 | [[08 - TS - Express et Zod]] | Intermédiaire | API REST typée sous **Node.js + Express**, DTOs **Zod**, `HttpError` et middleware centralisé d'erreurs |
+| 9 | [[09 - TS - Prisma]] | Intermédiaire | SQL paramétré avec `pg` (`Pool`, `$1`), ORM **Prisma** (`schema.prisma` façon eduQuiz), migrations, CRUD typé et transactions |
+| 10 | [[10 - TS - Types Avancés]] | Avancé | Unions discriminées + exhaustivité `never`, types conditionnels & `infer`, Mapped Types et Template Literal Types |
+| 11 | [[11 - TS - Tests]] | Avancé | Modules ES (`import type`), déclarations `.d.ts`, décorateurs TS 5 et tests unitaires typés avec **Vitest** |
 
 ---
 
 ## 🎯 Feuille de route recommandée
 
-1. Pose des bases béton et configure un projet en mode strict avec [[TS - Bases, Typage Statique, Conditions et Boucles]].
-2. Fais le pont direct avec ta POO C# et structure tes modèles métier dans [[TS - Interfaces, Types, Classes et POO]].
-3. Débloque la vraie puissance du système de types (génériques, narrowing et types utilitaires) avec [[TS - Génériques, Type Narrowing et Types Utilitaires]].
-4. Construis des échanges client/serveur fiables sans crash `undefined` grâce à [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)]].
-5. Connecte ton backend à PostgreSQL en SQL brut ou avec un ORM typé dans [[TS - Connexion Base de Données (Prisma et PostgreSQL)]].
-6. Passe au niveau professionnel (patterns d'architecture, typage avancé et tests automatisés) avec [[TS - Concepts Avancés, Décorateurs, Architecture et Tests]].
+1. Pose des bases béton et configure un projet en mode strict avec [[01 - TS - Bases]] et [[02 - TS - Typage]].
+2. Fais le pont direct avec ta POO C# et structure tes modèles métier dans [[03 - TS - Interfaces et Types]] et [[04 - TS - Classes]].
+3. Débloque la vraie puissance du système de types avec [[05 - TS - Génériques]] et [[06 - TS - Narrowing]].
+4. Construis des échanges client/serveur fiables sans crash `undefined` grâce à [[07 - TS - Async et Fetch]] et [[08 - TS - Express et Zod]].
+5. Connecte ton backend à PostgreSQL en SQL brut ou avec un ORM typé dans [[09 - TS - Prisma]].
+6. Passe au niveau professionnel (typage avancé, architecture et tests automatisés) avec [[10 - TS - Types Avancés]] et [[11 - TS - Tests]].
 
 ---
 
@@ -59,14 +64,3 @@ projets_bts:
 - **Documentation vivante** : les signatures de fonctions et interfaces indiquent immédiatement la forme exacte des données attendues.
 - **Refactoring serein** : renommer un champ dans un modèle met automatiquement à jour ou signale tous les fichiers impactés.
 - **Un seul langage Fullstack** : tu peux partager les mêmes types entre ton frontend (React, Vue, Angular, Vanilla) et ton backend (Node.js / Express / NestJS).
-
----
-
-## 🔗 Liens connexes
-
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index JavaScript|Index JavaScript]]
-- [[00 - Index C♯|Index C♯]]
-- [[00 - Index SQL|Index SQL]]
-- [[00 - Index JSON|Index JSON]]

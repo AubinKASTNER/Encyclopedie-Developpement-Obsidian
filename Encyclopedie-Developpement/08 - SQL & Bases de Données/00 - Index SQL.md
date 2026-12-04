@@ -28,12 +28,20 @@ projets_bts:
 
 ---
 
-## 🗺️ Parcours de lecture recommandé
+## 🗺️ Carte des fiches SQL
 
-1. [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Méthode Merise (entités, associations, cardinalités, clés étrangères, tables d'association N:N), formes normales (1FN, 2FN, 3FN), intégrité référentielle et diagramme ER d'**EDUQUIZ**.
-2. [[SQL - DDL - Création de Tables, Types et Contraintes]] — `CREATE DATABASE` (`utf8mb4`), `CREATE TABLE`, choix des types (`INT`, `DECIMAL`, `VARCHAR`, `BOOLEAN`, `DATETIME`, `ENUM`), `PRIMARY KEY`, `FOREIGN KEY`, `ON DELETE`, `CHECK`, `ALTER TABLE`, index et vues.
-3. [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations]] — `SELECT`, `DISTINCT`, `WHERE`, `LIKE` (`%` / `_`), `BETWEEN`, `IN`, `ORDER BY`, `LIMIT`, jointures explicites (`INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`), `GROUP BY`, `HAVING`, agrégations (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) et sous-requêtes.
-4. [[SQL - DML, Transactions, Administration et Sécurité]] — `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE`, transactions ACID (`START TRANSACTION`, `COMMIT`, `ROLLBACK`), triggers, droits utilisateurs (`CREATE USER`, `GRANT`, moindre privilège), sauvegardes `mysqldump` et défense contre les injections SQL.
+| # | Fiche | Niveau | Ce que tu vas maîtriser |
+| :-: | :--- | :---: | :--- |
+| 01 | [[01 - SQL - Modélisation]] | Fondamental | Méthode Merise (MCD → MLD → MPD), cardinalités, tables d'association N:N, diagramme ER d'**EDUQUIZ** |
+| 02 | [[02 - SQL - Normalisation]] | Fondamental | Formes normales (1FN, 2FN, 3FN), les 3 types d'intégrité, clé naturelle vs clé artificielle |
+| 03 | [[03 - SQL - DDL]] | Fondamental | `CREATE DATABASE` (`utf8mb4`), types SQL (`DECIMAL`, `ENUM`, `DATETIME`), `ALTER TABLE`, index, vues, T-SQL `IDENTITY` |
+| 04 | [[04 - SQL - Contraintes]] | Fondamental | `CREATE TABLE`, `PRIMARY KEY` (simple & composite), `FOREIGN KEY`, `UNIQUE`, `CHECK`, `ON DELETE` / `ON UPDATE` |
+| 05 | [[05 - SQL - SELECT]] | Intermédiaire | Ordre logique d'exécution, `DISTINCT`, `WHERE`, `LIKE` (`%` / `_`), `BETWEEN`, `IN`, `ORDER BY`, `LIMIT` |
+| 06 | [[06 - SQL - Jointures]] | Intermédiaire | `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, fonctions chaînes/dates, colonnes calculées, éviter le produit cartésien |
+| 07 | [[07 - SQL - Agrégations]] | Intermédiaire | `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING` vs `WHERE`, sous-requêtes (`IN`, `EXISTS`, scalaires) |
+| 08 | [[08 - SQL - DML]] | Intermédiaire | `INSERT` multi-lignes, `UPDATE`, `DELETE` (danger sans `WHERE`), `DELETE` vs `TRUNCATE` |
+| 09 | [[09 - SQL - Transactions]] | Intermédiaire | Transactions (`START TRANSACTION`, `COMMIT`, `ROLLBACK`), propriétés **ACID**, déclencheurs (*Triggers*) |
+| 10 | [[10 - SQL - Sécurité]] | Intermédiaire | DCL (`CREATE USER`, `GRANT`, `REVOKE`, moindre privilège), sauvegardes `mysqldump`, requêtes préparées anti-injection SQL |
 
 ---
 
@@ -51,17 +59,3 @@ projets_bts:
 > | **LOCAFLOT** (`SQL_Decouverte_GROUP_BY`) | Location d'embarcations | Agrégations `COUNT`, `GROUP BY`, jointures, relation N:N `louer` |
 > | **TD2_SQL** | Agences de voyages | `UPPER()`, `ORDER BY`, `IN`, `LIKE`, filtres multi-critères |
 > | **Access** (`Chiens.accdb`, `MANPOWER`) | SGBDR bureautique | Schéma physique, relations visuelles et différences SQL Access vs MySQL |
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index Diagrammes|Index Diagrammes]] — Cours complet sur les diagrammes UML & Merise
-- [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] — Méthode Merise complète (Dictionnaire, MCD, MLD, 1FN/2FN/3FN, eduQuiz)
-- [[Diagrammes - Diagramme de Classes UML]] — Correspondance entre classes UML et tables SQL
-- [[00 - Index Python|Index Python]]
-- [[PHP - Connexion Base de Données (PDO et mysqli)]]
-- [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]]
-- [[C♯ - Connexion Base de Données (ADO.NET)]]
-- [[VB.NET - Connexion Base de Données (ADO.NET)]]

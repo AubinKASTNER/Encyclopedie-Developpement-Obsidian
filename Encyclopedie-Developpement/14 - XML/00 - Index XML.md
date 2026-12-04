@@ -29,13 +29,16 @@ projets_bts:
 ## 🗺️ Parcours de lecture recommandé
 
 ### 1. Syntaxe stricte, arbre et namespaces
-- [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces]] — Prolog XML, règles d'un document bien formé, attributs vs éléments enfants, entités prédéfinies, blocs `CDATA`, espaces de noms (`xmlns`) et analyse de tes vrais fichiers BTS (`.csproj`, `phpunit.dist.xml`, `App.config`).
+- [[01 - XML - Syntaxe]] — Prolog XML, règles d'un document bien formé, attributs vs éléments enfants, entités prédéfinies et blocs `CDATA`.
+- [[02 - XML - Namespaces]] — Espaces de noms (`xmlns`), analyse de tes vrais fichiers BTS (`.csproj`, `phpunit.dist.xml`, `App.config`) et encodage BOM UTF-8.
 
 ### 2. Validation de schéma et interrogation
-- [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)]] — Différence entre XML *bien formé* et *valide*, DTD vs **XSD** typé (`xs:restriction`, `pattern`, cardinalités), requêtes **XPath** et transformations **XSLT** vers HTML ou un autre XML.
+- [[03 - XML - DTD et XSD]] — Différence entre XML *bien formé* et *valide*, DTD historique vs **XSD** typé (`xs:restriction`, `pattern`, cardinalités) et `xmllint`.
+- [[04 - XML - XPath et XSLT]] — Requêtes **XPath** (indexation à `1`, filtres, fonctions) et transformations **XSLT** vers HTML ou un autre XML.
 
 ### 3. Parsing performant, écosystème et sécurité XXE
-- [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)]] — Comparatif DOM vs SAX/StAX, parsing concret en Python (`ElementTree`/`defusedxml`), C# (`XDocument` / LINQ to XML) et PHP (`SimpleXML`/`DOMDocument`), formats basés sur XML (SVG, RSS, SOAP, Maven, DOCX) et protection contre la faille critique **XXE (OWASP)**.
+- [[05 - XML - Parsing]] — Comparatif DOM vs SAX/StAX, parsing concret en Python (`defusedxml`), C# (`XDocument` / LINQ to XML) et PHP (`SimpleXML`/`DOMDocument`), et formats XML (SVG, RSS, SOAP, Maven, DOCX).
+- [[06 - XML - Sécurité XXE]] — Mécanisme de la faille critique **XXE (OWASP / CWE-611)**, bombe *Billion Laughs* et défense par langage.
 
 ---
 
@@ -44,18 +47,8 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > XML pilote discrètement la compilation, l'exécution et les tests de tes projets C# et PHP :
 >
-> | Projet | Fichier | Rôle concret |
-> | :--- | :--- | :--- |
-> | **CreditCeleste2partie** | `CreditCeleste.csproj`, `Client.csproj`, `Credit.csproj` | Descripteur MSBuild (namespace MSBuild 2003, dépendances vers `Client.dll` et `CalculVb.dll`) |
-> | **SymfonyProject** | `SymfonyProject/my_project/phpunit.dist.xml` | Configuration PHPUnit validée par schéma XSD (`xsi:noNamespaceSchemaLocation="...phpunit.xsd"`) |
-> | **CreditCeleste / Projets .NET** | `App.config` | Configuration d'exécution du runtime `.NET Framework 4.7.2` |
-
----
-
-## 🔗 Passerelles avec les autres fiches
-
-- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] — Références `<Reference Include="CalculVb...">` dans les `.csproj`
-- [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — Utilisation de PHPUnit en contexte PHP
-- [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Panorama sécurité OWASP (complémentaire à XXE)
-- [[00 - Index HTML & CSS|Index HTML & CSS]] — HTML5 et SVG (XML embarqué dans le Web)
-- [[00 - Index JSON|Index JSON]] · [[00 - Index YAML|Index YAML]] · [[00 - Accueil]]
+> | Projet | Fichier | Rôle concret | Fiche associée |
+> | :--- | :--- | :--- | :--- |
+> | **CreditCeleste2partie** | `CreditCeleste.csproj`, `Client.csproj`, `Credit.csproj` | Descripteur MSBuild (namespace MSBuild 2003, dépendances vers `Client.dll` et `CalculVb.dll`) | [[02 - XML - Namespaces]] · [[05 - XML - Parsing]] |
+> | **SymfonyProject** | `SymfonyProject/my_project/phpunit.dist.xml` | Configuration PHPUnit validée par schéma XSD (`xsi:noNamespaceSchemaLocation="...phpunit.xsd"`) | [[02 - XML - Namespaces]] · [[03 - XML - DTD et XSD]] |
+> | **CreditCeleste / Projets .NET** | `App.config` | Configuration d'exécution du runtime `.NET Framework 4.7.2` | [[02 - XML - Namespaces]] |

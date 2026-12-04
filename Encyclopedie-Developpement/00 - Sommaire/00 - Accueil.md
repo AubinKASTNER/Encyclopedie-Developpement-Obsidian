@@ -14,187 +14,285 @@ tags:
 
 # Encyclopédie du Développement — BTS SIO SLAM & Au-delà
 
-> [!nav] Accès rapide — 117 fiches · 19 chapitres
+> [!nav] Accès rapide — 215 notes (194 fiches atomiques) · 19 chapitres
 > **Langages BTS :** [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]]
 >
 > **Langages, Formats & Infra :** [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] · [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] · [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 >
-> **Accès directs :** [[00 - Index par Catégorie|Comparatif par Catégorie]] [[PHP - Connexion Base de Données (PDO et mysqli)|PDO (PHP)]] [[C♯ - Connexion Base de Données (ADO.NET)|ADO.NET (C#)]] [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|MCD / MLD]] [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Droits Linux]] [[Docker - Volumes, Réseaux et Docker Compose|Docker Compose]] [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess]] [[Git - Concepts, Zones, Installation et Commandes de Base|Git Bases]]
+> **Accès directs :** [[00 - Index par Catégorie|Comparatif par Catégorie]] [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
 
 ---
 
 ## Menu par Langage (Parcours BTS)
 
-*Clique sur un langage pour dérouler directement toutes ses fiches en 2 colonnes, ou ouvre son index dédié.*
+*Clique sur un langage pour dérouler directement toutes ses fiches dans l'ordre d'apprentissage, ou ouvre son index dédié.*
 
-> [!note]- C# (.NET) — 9 fiches · POO, DLL, WinForms, LINQ, ADO.NET
+> [!note]- C# (.NET) — 16 fiches · Bases, POO, DLL, WinForms, LINQ, ADO.NET
 > **Index complet :** [[00 - Index C♯|Ouvrir l'index C#]]
-> - [[C♯ - Bases, Variables et Console|Bases, Variables & Console]]
-> - [[C♯ - Conditions et Boucles|Conditions & Boucles]]
-> - [[C♯ - Tableaux, Listes et LINQ|Tableaux, Listes & LINQ]]
-> - [[C♯ - POO - Classes, Encapsulation et Composition|POO : Classes & Composition]]
-> - [[C♯ - Héritage, Polymorphisme et Interfaces|Héritage, Polymorphisme & Interfaces]]
-> - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|DLL & Interopérabilité VB.NET]]
-> - [[C♯ - WinForms et Événements|WinForms & Événements]]
-> - [[C♯ - Connexion Base de Données (ADO.NET)|Connexion BDD (ADO.NET)]]
-> - [[C♯ - Dates, Exceptions et Fichiers|Dates, Exceptions & Fichiers]]
+> - [[01 - C♯ - Bases|01 · Bases]]
+> - [[02 - C♯ - Console|02 · Console]]
+> - [[03 - C♯ - Conditions|03 · Conditions]]
+> - [[04 - C♯ - Boucles|04 · Boucles]]
+> - [[05 - C♯ - Tableaux|05 · Tableaux]]
+> - [[06 - C♯ - Listes|06 · Listes]]
+> - [[07 - C♯ - LINQ|07 · LINQ]]
+> - [[08 - C♯ - Classes|08 · Classes]]
+> - [[09 - C♯ - Héritage|09 · Héritage]]
+> - [[10 - C♯ - Interfaces|10 · Interfaces]]
+> - [[11 - C♯ - DLL|11 · DLL]]
+> - [[12 - C♯ - WinForms|12 · WinForms]]
+> - [[13 - C♯ - ADO.NET|13 · ADO.NET]]
+> - [[14 - C♯ - Dates|14 · Dates]]
+> - [[15 - C♯ - Exceptions|15 · Exceptions]]
+> - [[16 - C♯ - Fichiers|16 · Fichiers]]
 
-> [!note]- VB.NET — 4 fiches · WinForms, DLL Financière, ADO.NET Déconnecté
+> [!note]- VB.NET — 8 fiches · Bases, Fonctions, POO/DLL, WinForms, ADO.NET
 > **Index complet :** [[00 - Index VB.NET|Ouvrir l'index VB.NET]]
-> - [[VB.NET - Bases, Variables, Conditions et Boucles|Bases, Conditions & Boucles]]
-> - [[VB.NET - Procédures, Fonctions et POO (DLL)|Procédures, Fonctions & POO (DLL)]]
-> - [[VB.NET - WinForms, Événements et Dates|WinForms, Événements & Dates]]
-> - [[VB.NET - Connexion Base de Données (ADO.NET)|Connexion BDD (ADO.NET)]]
+> - [[01 - VB.NET - Bases|01 · Bases]]
+> - [[02 - VB.NET - Conditions|02 · Conditions]]
+> - [[03 - VB.NET - Boucles|03 · Boucles]]
+> - [[04 - VB.NET - Fonctions|04 · Fonctions]]
+> - [[05 - VB.NET - POO et DLL|05 · POO et DLL]]
+> - [[06 - VB.NET - WinForms|06 · WinForms]]
+> - [[07 - VB.NET - Dates|07 · Dates]]
+> - [[08 - VB.NET - ADO.NET|08 · ADO.NET]]
 
-> [!note]- C++ — 4 fiches · Algorithmique, Références, Tableaux 2D, POO
+> [!note]- C++ — 11 fiches · Algo, Pointeurs, Tableaux 2D, STL, POO
 > **Index complet :** [[00 - Index C++|Ouvrir l'index C++]]
-> - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles|Bases, E/S, Conditions & Boucles]]
-> - [[C++ - Fonctions, Références et Pointeurs|Fonctions, Références & Pointeurs]]
-> - [[C++ - Tableaux 1D-2D et Conteneurs STL|Tableaux 1D/2D & Conteneurs STL]]
-> - [[C++ - POO (Classes, Surcharge et Héritage)|POO : Classes, Surcharge & Héritage]]
+> - [[01 - C++ - Bases|01 · Bases]]
+> - [[02 - C++ - Entrées-Sorties|02 · Entrées-Sorties]]
+> - [[03 - C++ - Conditions|03 · Conditions]]
+> - [[04 - C++ - Boucles|04 · Boucles]]
+> - [[05 - C++ - Fonctions|05 · Fonctions]]
+> - [[06 - C++ - Pointeurs|06 · Pointeurs]]
+> - [[07 - C++ - Tableaux|07 · Tableaux]]
+> - [[08 - C++ - STL|08 · STL]]
+> - [[09 - C++ - Fichiers|09 · Fichiers]]
+> - [[10 - C++ - Classes|10 · Classes]]
+> - [[11 - C++ - Héritage|11 · Héritage]]
 
-> [!tip]- Python — 8 fiches · Maths, Matrices, Graphes, JSON/SMTP, Scraping, Tests
+> [!tip]- Python — 17 fiches · Algo, Matrices, Graphes, POO, JSON/SQLite, Scraping, Tests
 > **Index complet :** [[00 - Index Python|Ouvrir l'index Python]]
-> - [[Python - Bases, Conditions, Boucles et Exceptions|Bases, Boucles & Exceptions]]
-> - [[Python - Fonctions, Récursivité et Lambdas|Fonctions, Récursivité & Lambdas]]
-> - [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)|Listes, Dicts, Sets & Slicing]]
-> - [[Python - Algorithmique Mathématique, Matrices et Graphes|Maths, Matrices & Graphes]]
-> - [[Python - POO en Python|POO en Python]]
-> - [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Fichiers, JSON, Dates, SMTP & SQLite]]
-> - [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Web Scraping & PySide6]]
-> - [[Python - Tests Unitaires et Mocking (unittest)|Tests Unitaires & Mocking]]
+> - [[01 - Python - Bases|01 · Bases]]
+> - [[02 - Python - Conditions|02 · Conditions]]
+> - [[03 - Python - Boucles|03 · Boucles]]
+> - [[04 - Python - Exceptions|04 · Exceptions]]
+> - [[05 - Python - Fonctions|05 · Fonctions]]
+> - [[06 - Python - Lambdas|06 · Lambdas]]
+> - [[07 - Python - Listes et Slicing|07 · Listes et Slicing]]
+> - [[08 - Python - Dicts et Sets|08 · Dicts et Sets]]
+> - [[09 - Python - Maths et Matrices|09 · Maths et Matrices]]
+> - [[10 - Python - Graphes|10 · Graphes]]
+> - [[11 - Python - POO|11 · POO]]
+> - [[12 - Python - Fichiers et JSON|12 · Fichiers et JSON]]
+> - [[13 - Python - Dates et SMTP|13 · Dates et SMTP]]
+> - [[14 - Python - SQLite|14 · SQLite]]
+> - [[15 - Python - Web Scraping|15 · Web Scraping]]
+> - [[16 - Python - PySide6|16 · PySide6]]
+> - [[17 - Python - Tests|17 · Tests]]
 
-> [!example]- PHP & Symfony — 8 fiches · Formulaires, Auth, PDO, MVC, Sécurité, Symfony 8
+> [!example]- PHP & Symfony — 14 fiches · Formulaires, Auth, PDO, MVC, Sécurité, Symfony 8
 > **Index complet :** [[00 - Index PHP|Ouvrir l'index PHP]]
-> - [[PHP - Bases, Boucles, Fonctions et Formulaires|Bases, Boucles & Formulaires]]
-> - [[PHP - Sessions, Cookies et Authentification|Sessions, Cookies & Auth]]
-> - [[PHP - Connexion Base de Données (PDO et mysqli)|Connexion BDD (PDO & mysqli)]]
-> - [[PHP - POO, Namespaces et Autoloading PSR-4|POO, Namespaces & PSR-4]]
-> - [[PHP - Architecture MVC et Routage|Architecture MVC & Routage]]
-> - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web (XSS, CSRF, SQLi, RBAC)]]
-> - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit, Doxygen & CI/CD]]
-> - [[PHP - Introduction à Symfony|Introduction à Symfony 8]]
+> - [[01 - PHP - Bases|01 · Bases]]
+> - [[02 - PHP - Fonctions|02 · Fonctions]]
+> - [[03 - PHP - Formulaires|03 · Formulaires]]
+> - [[04 - PHP - Sessions|04 · Sessions]]
+> - [[05 - PHP - Authentification|05 · Authentification]]
+> - [[06 - PHP - PDO|06 · PDO]]
+> - [[07 - PHP - POO|07 · POO]]
+> - [[08 - PHP - Namespaces|08 · Namespaces]]
+> - [[09 - PHP - MVC|09 · MVC]]
+> - [[10 - PHP - Routage|10 · Routage]]
+> - [[11 - PHP - Sécurité|11 · Sécurité]]
+> - [[12 - PHP - PHPUnit|12 · PHPUnit]]
+> - [[13 - PHP - Doxygen et CI|13 · Doxygen et CI]]
+> - [[14 - PHP - Symfony|14 · Symfony]]
 
-> [!example]- JavaScript — 4 fiches · Bases ES6+, DOM, UI Portfolio, Fetch (AJAX)
+> [!example]- JavaScript — 10 fiches · ES6+, DOM, Événements, UI, Async & Fetch
 > **Index complet :** [[00 - Index JavaScript|Ouvrir l'index JavaScript]]
-> - [[JS - Bases, Variables, Conditions, Boucles et Fonctions|Bases, Boucles & Fonctions]]
-> - [[JS - Manipulation du DOM et Événements|DOM & Événements]]
-> - [[JS - Interactions UI, Modales et Timers|UI, Modales & Timers]]
-> - [[JS - JavaScript Moderne, Asynchrone et Fetch|ES6+, Async & Fetch (AJAX)]]
+> - [[01 - JS - Bases|01 · Bases]]
+> - [[02 - JS - Conditions|02 · Conditions]]
+> - [[03 - JS - Boucles|03 · Boucles]]
+> - [[04 - JS - Fonctions|04 · Fonctions]]
+> - [[05 - JS - DOM|05 · DOM]]
+> - [[06 - JS - Événements|06 · Événements]]
+> - [[07 - JS - UI et Modales|07 · UI et Modales]]
+> - [[08 - JS - Timers et Storage|08 · Timers et Storage]]
+> - [[09 - JS - ES6+|09 · ES6+]]
+> - [[10 - JS - Async et Fetch|10 · Async et Fetch]]
 
-> [!example]- HTML & CSS — 4 fiches · HTML5 Sémantique, Formulaires, Flexbox/Grid, Animations
+> [!example]- HTML & CSS — 8 fiches · Sémantique, RGAA, Formulaires, Flexbox/Grid, Animations
 > **Index complet :** [[00 - Index HTML & CSS|Ouvrir l'index HTML & CSS]]
-> - [[HTML - Structure Sémantique et Accessibilité|HTML5 Sémantique & Accessibilité]]
-> - [[HTML - Formulaires et Contrôles IHM|Formulaires & Contrôles IHM]]
-> - [[CSS - Sélecteurs, Box Model, Flexbox et Grid|Sélecteurs, Box Model, Flexbox & Grid]]
-> - [[CSS - Responsive, Typographie, Variables et Animations|Responsive, Fonts, Variables & Animations]]
+> - [[01 - HTML - Sémantique|01 · HTML Sémantique]]
+> - [[02 - HTML - Accessibilité|02 · Accessibilité]]
+> - [[03 - HTML - Formulaires|03 · Formulaires]]
+> - [[04 - CSS - Sélecteurs|04 · Sélecteurs]]
+> - [[05 - CSS - Box Model|05 · Box Model]]
+> - [[06 - CSS - Flexbox et Grid|06 · Flexbox et Grid]]
+> - [[07 - CSS - Responsive|07 · Responsive]]
+> - [[08 - CSS - Variables et Animations|08 · Variables & Animations]]
 
-> [!info]- SQL & Bases de Données — 4 fiches · Merise MCD/MLD, DDL, DQL, Transactions
+> [!info]- SQL & Bases de Données — 10 fiches · Merise, DDL, SELECT, Jointures, Transactions
 > **Index complet :** [[00 - Index SQL|Ouvrir l'index SQL]]
-> - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|Modélisation (MCD, MLD, 3FN)]]
-> - [[SQL - DDL - Création de Tables, Types et Contraintes|DDL : Tables, Types & Contraintes]]
-> - [[SQL - DQL - Requêtes SELECT, Jointures et Agrégations|DQL : SELECT, JOIN & GROUP BY]]
-> - [[SQL - DML, Transactions, Administration et Sécurité|DML, Transactions & Droits]]
+> - [[01 - SQL - Modélisation|01 · Modélisation]]
+> - [[02 - SQL - Normalisation|02 · Normalisation]]
+> - [[03 - SQL - DDL|03 · DDL]]
+> - [[04 - SQL - Contraintes|04 · Contraintes]]
+> - [[05 - SQL - SELECT|05 · SELECT]]
+> - [[06 - SQL - Jointures|06 · Jointures]]
+> - [[07 - SQL - Agrégations|07 · Agrégations]]
+> - [[08 - SQL - DML|08 · DML]]
+> - [[09 - SQL - Transactions|09 · Transactions]]
+> - [[10 - SQL - Sécurité|10 · Sécurité]]
 
 ---
 
 ## Langages Modernes & Systèmes
 
-> [!tip]- Rust — 6 fiches · Ownership, Lifetimes, Traits, SQLx/Axum, Concurrence & Async
+> [!tip]- Rust — 12 fiches · Ownership, Lifetimes, Traits, SQLx/Axum, Concurrence & Async
 > **Index complet :** [[00 - Index Rust|Ouvrir l'index Rust]]
-> - [[Rust - Bases, Variables, Conditions et Boucles|Bases, Variables & Boucles]]
-> - [[Rust - Ownership, Borrowing et Lifetimes|Ownership, Borrowing & Lifetimes]]
-> - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Structs, Enums, Match & Result]]
-> - [[Rust - Traits, Génériques, Collections et Itérateurs|Traits, Génériques & Itérateurs]]
-> - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|BDD & API Web (SQLx & Axum)]]
-> - [[Rust - Concurrence, Asynchrone et Concepts Avancés|Concurrence, Async & Avancé]]
+> - [[01 - Rust - Bases|01 · Bases]]
+> - [[02 - Rust - Conditions et Boucles|02 · Conditions & Boucles]]
+> - [[03 - Rust - Ownership|03 · Ownership]]
+> - [[04 - Rust - Lifetimes|04 · Lifetimes]]
+> - [[05 - Rust - Structs et Enums|05 · Structs & Enums]]
+> - [[06 - Rust - Erreurs|06 · Erreurs]]
+> - [[07 - Rust - Traits et Génériques|07 · Traits & Génériques]]
+> - [[08 - Rust - Collections|08 · Collections]]
+> - [[09 - Rust - SQLx|09 · SQLx]]
+> - [[10 - Rust - Axum|10 · Axum]]
+> - [[11 - Rust - Concurrence|11 · Concurrence]]
+> - [[12 - Rust - Async|12 · Async]]
 
-> [!tip]- TypeScript — 6 fiches · Typage Statique, Génériques, Zod, Prisma, Types Avancés
+> [!tip]- TypeScript — 11 fiches · Typage, Génériques, Narrowing, Express/Zod, Prisma, Tests
 > **Index complet :** [[00 - Index TypeScript|Ouvrir l'index TypeScript]]
-> - [[TS - Bases, Typage Statique, Conditions et Boucles|Bases & Typage Statique]]
-> - [[TS - Interfaces, Types, Classes et POO|Interfaces, Types & POO]]
-> - [[TS - Génériques, Type Narrowing et Types Utilitaires|Génériques, Narrowing & Utilitaires]]
-> - [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|Async, Fetch Typé & Express]]
-> - [[TS - Connexion Base de Données (Prisma et PostgreSQL)|Connexion BDD (Prisma & pg)]]
-> - [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Types Avancés, Décorateurs & Vitest]]
+> - [[01 - TS - Bases|01 · Bases]]
+> - [[02 - TS - Typage|02 · Typage]]
+> - [[03 - TS - Interfaces et Types|03 · Interfaces & Types]]
+> - [[04 - TS - Classes|04 · Classes]]
+> - [[05 - TS - Génériques|05 · Génériques]]
+> - [[06 - TS - Narrowing|06 · Narrowing]]
+> - [[07 - TS - Async et Fetch|07 · Async & Fetch]]
+> - [[08 - TS - Express et Zod|08 · Express & Zod]]
+> - [[09 - TS - Prisma|09 · Prisma]]
+> - [[10 - TS - Types Avancés|10 · Types Avancés]]
+> - [[11 - TS - Tests|11 · Tests]]
 
-> [!tip]- Go (Golang) — 6 fiches · Slices, Interfaces Implicites, database/sql, HTTP, Goroutines
+> [!tip]- Go (Golang) — 11 fiches · Slices, Interfaces, BDD, HTTP/REST, Goroutines & Tests
 > **Index complet :** [[00 - Index Go|Ouvrir l'index Go]]
-> - [[Go - Bases, Variables, Conditions, Boucles et Fonctions|Bases, Boucles & Erreurs]]
-> - [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Slices, Maps, Pointeurs & Structs]]
-> - [[Go - Interfaces, Génériques et Architecture par Packages|Interfaces, Génériques & Packages]]
-> - [[Go - Connexion Base de Données (database-sql et pgx)|Connexion BDD (database/sql & pgx)]]
-> - [[Go - Serveurs HTTP, API REST et JSON|Serveurs HTTP, API REST & JSON]]
-> - [[Go - Concurrence (Goroutines, Channels) et Tests|Goroutines, Channels & Tests]]
+> - [[01 - Go - Bases|01 · Bases]]
+> - [[02 - Go - Conditions et Boucles|02 · Conditions & Boucles]]
+> - [[03 - Go - Fonctions|03 · Fonctions]]
+> - [[04 - Go - Slices et Maps|04 · Slices & Maps]]
+> - [[05 - Go - Pointeurs et Structs|05 · Pointeurs & Structs]]
+> - [[06 - Go - Interfaces|06 · Interfaces]]
+> - [[07 - Go - Génériques|07 · Génériques]]
+> - [[08 - Go - Base de Données|08 · Base de Données]]
+> - [[09 - Go - HTTP et REST|09 · HTTP & REST]]
+> - [[10 - Go - Goroutines|10 · Goroutines]]
+> - [[11 - Go - Tests|11 · Tests]]
 
 ---
 
 ## Formats de Données & Configuration
 
-> [!info]- JSON — 3 fiches · RFC 8259, API REST, Sérialisation, JSON Schema, JWT & JSONB
+> [!info]- JSON — 6 fiches · RFC 8259, jq, Sérialisation, API REST, JSON Schema, JWT & JSONB
 > **Index complet :** [[00 - Index JSON|Ouvrir l'index JSON]]
-> - [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils|Syntaxe, Types & Outils (jq)]]
-> - [[JSON - Sérialisation Multi-Langages et API REST|Sérialisation Multi-Langages & REST]]
-> - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JSON Schema, JWT & JSONB]]
+> - [[01 - JSON - Syntaxe|01 · Syntaxe]]
+> - [[02 - JSON - Outils|02 · Outils]]
+> - [[03 - JSON - Sérialisation|03 · Sérialisation]]
+> - [[04 - JSON - API REST|04 · API REST]]
+> - [[05 - JSON - JSON Schema|05 · JSON Schema]]
+> - [[06 - JSON - JWT et JSONB|06 · JWT & JSONB]]
 
-> [!info]- YAML — 3 fiches · Indentation, Ancres/Alias, Docker, CI/CD, Kubernetes & Sécurité
+> [!info]- YAML — 6 fiches · Syntaxe, Pièges, Ancres/Alias, Cas Réels, DevOps & Sécurité
 > **Index complet :** [[00 - Index YAML|Ouvrir l'index YAML]]
-> - [[YAML - Syntaxe, Types, Listes, Blocs et Pièges|Syntaxe, Blocs & Pièges]]
-> - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|Ancres, Docker, CI/CD & Symfony]]
-> - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Kubernetes, OpenAPI & Sécurité]]
+> - [[01 - YAML - Syntaxe|01 · Syntaxe]]
+> - [[02 - YAML - Pièges|02 · Pièges]]
+> - [[03 - YAML - Ancres et Alias|03 · Ancres & Alias]]
+> - [[04 - YAML - Cas Réels|04 · Cas Réels]]
+> - [[05 - YAML - DevOps|05 · DevOps]]
+> - [[06 - YAML - Parsing et Sécurité|06 · Parsing & Sécurité]]
 
-> [!info]- XML — 3 fiches · DOM, Namespaces, XSD, XPath, XSLT, Parsing & Faille XXE
+> [!info]- XML — 6 fiches · Syntaxe, Namespaces, DTD/XSD, XPath/XSLT, Parsing & XXE
 > **Index complet :** [[00 - Index XML|Ouvrir l'index XML]]
-> - [[XML - Syntaxe, Arbre DOM, Attributs et Namespaces|Syntaxe, Attributs & Namespaces]]
-> - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|Validation XSD, XPath & XSLT]]
-> - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Parsing DOM/SAX, SOAP & XXE]]
+> - [[01 - XML - Syntaxe|01 · Syntaxe]]
+> - [[02 - XML - Namespaces|02 · Namespaces]]
+> - [[03 - XML - DTD et XSD|03 · DTD & XSD]]
+> - [[04 - XML - XPath et XSLT|04 · XPath & XSLT]]
+> - [[05 - XML - Parsing|05 · Parsing]]
+> - [[06 - XML - Sécurité XXE|06 · Sécurité XXE]]
 
 ---
 
 ## Conception & Diagrammes
 
-> [!note]- Diagrammes & Modélisation — 6 fiches · Contexte, Use Case, Classes, Séquence, MCD/MLD, Gantt/PERT
+> [!note]- Diagrammes & Modélisation — 10 fiches · UML, Merise, Gantt/PERT & Architecture
 > **Index complet :** [[00 - Index Diagrammes|Ouvrir l'index Diagrammes]] · **Lien BDD :** [[00 - Index SQL|Index SQL & Bases de Données]]
-> - [[Diagrammes - Contexte Statique et Dynamique|Contexte Statique & Dynamique]]
-> - [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation (Use Case UML)]]
-> - [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes UML]]
-> - [[Diagrammes - Séquence, Activité et États-Transitions|Séquence, Activité & États]]
-> - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise (MCD, MLD, MPD & 3FN)]]
-> - [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture]]
+> - [[01 - Diagrammes - Contexte|01 · Contexte]]
+> - [[02 - Diagrammes - Use Case|02 · Use Case]]
+> - [[03 - Diagrammes - Classes|03 · Classes]]
+> - [[04 - Diagrammes - Séquence|04 · Séquence]]
+> - [[05 - Diagrammes - Activité|05 · Activité]]
+> - [[06 - Diagrammes - États|06 · États]]
+> - [[07 - Diagrammes - MCD|07 · MCD]]
+> - [[08 - Diagrammes - MLD et MPD|08 · MLD & MPD]]
+> - [[09 - Diagrammes - Gantt et PERT|09 · Gantt & PERT]]
+> - [[10 - Diagrammes - Architecture|10 · Architecture]]
 
 ---
 
 ## Systèmes d'Exploitation (OS), Serveurs & DevOps
 
-> [!note]- Linux (Cours Complet) — 6 fiches · Noyau/FHS, Commandes, Droits, Processus, Réseau/SSH, Bash/Cron
+> [!note]- Linux (Cours Complet) — 12 fiches · FHS, Commandes, Droits, Systemd, SSH, Bash & Cron
 > **Index complet :** [[00 - Index Linux|Ouvrir l'index Linux]]
-> - [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|Fonctionnement, Noyau & FHS]]
-> - [[Linux - Commandes Utiles et Manipulation de Fichiers|Commandes Utiles & Fichiers]]
-> - [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Utilisateurs, Groupes & Droits]]
-> - [[Linux - Redirections, Pipes, Processus et Services (systemd)|Redirections, Pipes & systemd]]
-> - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Réseau, SSH, UFW & LAMP]]
-> - [[Linux - Scripts Bash et Automatisation (Cron)|Scripts Bash & Cron]]
+> - [[01 - Linux - Noyau et FHS|01 · Noyau & FHS]]
+> - [[02 - Linux - Commandes|02 · Commandes]]
+> - [[03 - Linux - Recherche et Archives|03 · Recherche & Archives]]
+> - [[04 - Linux - Utilisateurs|04 · Utilisateurs]]
+> - [[05 - Linux - Droits|05 · Droits]]
+> - [[06 - Linux - Flux et Pipes|06 · Flux & Pipes]]
+> - [[07 - Linux - Processus|07 · Processus]]
+> - [[08 - Linux - Systemd|08 · Systemd]]
+> - [[09 - Linux - Réseau et SSH|09 · Réseau & SSH]]
+> - [[10 - Linux - Pare-feu et LAMP|10 · Pare-feu & LAMP]]
+> - [[11 - Linux - Bash|11 · Bash]]
+> - [[12 - Linux - Cron|12 · Cron]]
 
-> [!note]- Docker — 4 fiches · Images, Conteneurs, Dockerfile Multi-Stage, Volumes, Compose & Sécurité
+> [!note]- Docker — 9 fiches · Concepts, Dockerfile, Multi-Stage, Volumes, Réseaux, Compose & Sécurité
 > **Index complet :** [[00 - Index Docker|Ouvrir l'index Docker]]
-> - [[Docker - Concepts, Images, Conteneurs et Commandes|Concepts, Images & Commandes]]
-> - [[Docker - Dockerfile et Construction d'Images|Dockerfile & Builds Multi-Étapes]]
-> - [[Docker - Volumes, Réseaux et Docker Compose|Volumes, Réseaux & Docker Compose]]
-> - [[Docker - Sécurité, Débogage et Bonnes Pratiques Production|Sécurité, Débogage & Production]]
+> - [[01 - Docker - Concepts|01 · Concepts]]
+> - [[02 - Docker - Commandes|02 · Commandes]]
+> - [[03 - Docker - Dockerfile|03 · Dockerfile]]
+> - [[04 - Docker - Multi-Stage|04 · Multi-Stage]]
+> - [[05 - Docker - Volumes|05 · Volumes]]
+> - [[06 - Docker - Réseaux|06 · Réseaux]]
+> - [[07 - Docker - Compose|07 · Compose]]
+> - [[08 - Docker - Sécurité|08 · Sécurité]]
+> - [[09 - Docker - Débogage|09 · Débogage]]
 
-> [!note]- Apache HTTP Server — 4 fiches · VirtualHosts, PHP-FPM, .htaccess, mod_rewrite, HTTPS & Reverse Proxy
+> [!note]- Apache HTTP Server — 8 fiches · Installation, VirtualHosts, PHP-FPM, .htaccess, HTTPS & Proxy
 > **Index complet :** [[00 - Index Apache|Ouvrir l'index Apache]]
-> - [[Apache - Fonctionnement, Installation et Arborescence|Fonctionnement & /etc/apache2]]
-> - [[Apache - VirtualHosts et Déploiement Multi-Sites|VirtualHosts & PHP-FPM]]
-> - [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|.htaccess & mod_rewrite]]
-> - [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|HTTPS, Reverse Proxy & Sécurité]]
+> - [[01 - Apache - Installation|01 · Installation]]
+> - [[02 - Apache - Arborescence|02 · Arborescence]]
+> - [[03 - Apache - VirtualHosts|03 · VirtualHosts]]
+> - [[04 - Apache - PHP-FPM|04 · PHP-FPM]]
+> - [[05 - Apache - Htaccess|05 · Htaccess]]
+> - [[06 - Apache - Rewrite|06 · Rewrite]]
+> - [[07 - Apache - HTTPS|07 · HTTPS]]
+> - [[08 - Apache - Reverse Proxy|08 · Reverse Proxy]]
 
-> [!note]- Git & Versioning — 4 fiches · Zones, Commandes, Branches/Merge/Rebase, Conflits, GitHub & Reflog
+> [!note]- Git & Versioning — 9 fiches · Concepts, Branches, Merge/Rebase, Conflits, GitHub & Reflog
 > **Index complet :** [[00 - Index Git|Ouvrir l'index Git]]
-> - [[Git - Concepts, Zones, Installation et Commandes de Base|Concepts, Zones & Commandes de Base]]
-> - [[Git - Branches, Fusion (Merge), Rebase et Résolution de Conflits|Branches, Merge, Rebase & Conflits]]
-> - [[Git - Travail Collaboratif, Dépôts Distants et Workflows (GitHub)|Travail Collaboratif, GitHub & Workflows]]
-> - [[Git - Annuler, Corriger, Déboguer et Outils Avancés|Annuler, Reflog, Bisect & Outils Avancés]]
+> - [[01 - Git - Concepts|01 · Concepts]]
+> - [[02 - Git - Commandes|02 · Commandes]]
+> - [[03 - Git - Branches|03 · Branches]]
+> - [[04 - Git - Merge et Rebase|04 · Merge & Rebase]]
+> - [[05 - Git - Conflits et Stash|05 · Conflits & Stash]]
+> - [[06 - Git - GitHub|06 · GitHub]]
+> - [[07 - Git - Workflows|07 · Workflows]]
+> - [[08 - Git - Annuler|08 · Annuler]]
+> - [[09 - Git - Outils Avancés|09 · Outils Avancés]]
 
 ---
 
@@ -203,112 +301,67 @@ tags:
 *Tu cherches un concept précis quel que soit le langage ? Déroule un thème ou ouvre le [[00 - Index par Catégorie|comparatif complet inter-langages]].*
 
 > [!abstract]- Connexion Base de Données & Persistance
-> - [[PHP - Connexion Base de Données (PDO et mysqli)|PHP — PDO & mysqli]]
-> - [[C♯ - Connexion Base de Données (ADO.NET)|C# — ADO.NET (SqlDataReader)]]
-> - [[VB.NET - Connexion Base de Données (ADO.NET)|VB.NET — ADO.NET (DataSet)]]
-> - [[Python - Fichiers, JSON, Dates, SMTP et SQLite|Python — JSON & SQLite]]
-> - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|Rust — SQLx (PostgreSQL / SQLite)]]
-> - [[TS - Connexion Base de Données (Prisma et PostgreSQL)|TypeScript — Prisma & pg]]
-> - [[Go - Connexion Base de Données (database-sql et pgx)|Go — database/sql & pgx]]
-> - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|SQL — Stockage JSON / JSONB]]
-> - [[00 - Index SQL|SQL — Modélisation, DDL, DQL, DML]]
+> - [[06 - PHP - PDO|PHP — PDO & mysqli]]
+> - [[13 - C♯ - ADO.NET|C# — ADO.NET]]
+> - [[08 - VB.NET - ADO.NET|VB.NET — ADO.NET]]
+> - [[14 - Python - SQLite|Python — SQLite]] · [[12 - Python - Fichiers et JSON|Fichiers & JSON]]
+> - [[09 - Rust - SQLx|Rust — SQLx]]
+> - [[09 - TS - Prisma|TypeScript — Prisma & pg]]
+> - [[08 - Go - Base de Données|Go — database/sql & pgx]]
+> - [[06 - JSON - JWT et JSONB|SQL — Stockage JSONB]]
+> - [[00 - Index SQL|SQL — Index complet]]
 
 > [!abstract]- Bases, Variables, Conditions & Boucles
-> - [[C♯ - Bases, Variables et Console|C# — Bases & Console]]
-> - [[C♯ - Conditions et Boucles|C# — Conditions & Boucles]]
-> - [[VB.NET - Bases, Variables, Conditions et Boucles|VB.NET — Bases & Boucles]]
-> - [[C++ - Bases, Entrées-Sorties, Conditions et Boucles|C++ — Bases & Boucles]]
-> - [[Python - Bases, Conditions, Boucles et Exceptions|Python — Bases & Boucles]]
-> - [[PHP - Bases, Boucles, Fonctions et Formulaires|PHP — Bases & Formulaires]]
-> - [[JS - Bases, Variables, Conditions, Boucles et Fonctions|JS — Bases & Boucles]]
-> - [[Rust - Bases, Variables, Conditions et Boucles|Rust — Bases & Boucles]]
-> - [[TS - Bases, Typage Statique, Conditions et Boucles|TypeScript — Bases & Typage]]
-> - [[Go - Bases, Variables, Conditions, Boucles et Fonctions|Go — Bases & Boucles]]
+> - [[01 - C♯ - Bases|C# — Bases]] · [[03 - C♯ - Conditions|Conditions]] · [[04 - C♯ - Boucles|Boucles]]
+> - [[01 - VB.NET - Bases|VB.NET — Bases]] · [[02 - VB.NET - Conditions|Conditions]] · [[03 - VB.NET - Boucles|Boucles]]
+> - [[01 - C++ - Bases|C++ — Bases]] · [[03 - C++ - Conditions|Conditions]] · [[04 - C++ - Boucles|Boucles]]
+> - [[01 - Python - Bases|Python — Bases]] · [[02 - Python - Conditions|Conditions]] · [[03 - Python - Boucles|Boucles]]
+> - [[01 - PHP - Bases|PHP — Bases]]
+> - [[01 - JS - Bases|JS — Bases]] · [[02 - JS - Conditions|Conditions]] · [[03 - JS - Boucles|Boucles]]
+> - [[01 - Rust - Bases|Rust — Bases]] · [[02 - Rust - Conditions et Boucles|Conditions & Boucles]]
+> - [[01 - TS - Bases|TS — Bases]] · [[02 - TS - Typage|Typage]]
+> - [[01 - Go - Bases|Go — Bases]] · [[02 - Go - Conditions et Boucles|Conditions & Boucles]]
 
-> [!abstract]- POO, Traits, Interfaces & Architecture
-> - [[C♯ - POO - Classes, Encapsulation et Composition|C# — Classes & Composition]]
-> - [[C♯ - Héritage, Polymorphisme et Interfaces|C# — Héritage & Interfaces]]
-> - [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET|C# / VB.NET — DLL & Interop]]
-> - [[VB.NET - Procédures, Fonctions et POO (DLL)|VB.NET — POO & DLL]]
-> - [[C++ - POO (Classes, Surcharge et Héritage)|C++ — POO]]
-> - [[Python - POO en Python|Python — POO]]
-> - [[PHP - POO, Namespaces et Autoloading PSR-4|PHP — POO & PSR-4]]
-> - [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs|Rust — Structs & Enums]]
-> - [[Rust - Traits, Génériques, Collections et Itérateurs|Rust — Traits & Génériques]]
-> - [[TS - Interfaces, Types, Classes et POO|TS — Interfaces & POO]]
-> - [[TS - Génériques, Type Narrowing et Types Utilitaires|TS — Génériques & Narrowing]]
-> - [[Go - Tableaux, Slices, Maps, Pointeurs et Structs|Go — Structs & Composition]]
-> - [[Go - Interfaces, Génériques et Architecture par Packages|Go — Interfaces & Packages]]
+> [!abstract]- POO, Traits, Interfaces & Modularité
+> - [[08 - C♯ - Classes|C# — Classes]] · [[09 - C♯ - Héritage|Héritage]] · [[10 - C♯ - Interfaces|Interfaces]] · [[11 - C♯ - DLL|DLL]]
+> - [[05 - VB.NET - POO et DLL|VB.NET — POO & DLL]]
+> - [[10 - C++ - Classes|C++ — Classes]] · [[11 - C++ - Héritage|Héritage]]
+> - [[11 - Python - POO|Python — POO]]
+> - [[07 - PHP - POO|PHP — POO]] · [[08 - PHP - Namespaces|Namespaces]]
+> - [[03 - TS - Interfaces et Types|TS — Interfaces]] · [[04 - TS - Classes|Classes]]
+> - [[05 - Rust - Structs et Enums|Rust — Structs & Enums]] · [[07 - Rust - Traits et Génériques|Traits]]
+> - [[05 - Go - Pointeurs et Structs|Go — Structs]] · [[06 - Go - Interfaces|Interfaces]]
 
 > [!abstract]- Concurrence, Asynchrone, Mémoire & Concepts Avancés
-> - [[Rust - Ownership, Borrowing et Lifetimes|Rust — Ownership & Lifetimes]]
-> - [[Rust - Concurrence, Asynchrone et Concepts Avancés|Rust — Threads, Tokio & Smart Pointers]]
-> - [[Go - Concurrence (Goroutines, Channels) et Tests|Go — Goroutines, Channels & Context]]
-> - [[JS - JavaScript Moderne, Asynchrone et Fetch|JS — Promises, Async/Await & Fetch]]
-> - [[TS - Asynchrone, Fetch Typé et API Backend (Node et Express)|TS — Async, Fetch & Zod]]
-> - [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|TS — Types Avancés & Décorateurs]]
-> - [[C++ - Fonctions, Références et Pointeurs|C++ — Références & Pointeurs]]
-> - [[Python - Algorithmique Mathématique, Matrices et Graphes|Python — Matrices & Graphes]]
+> - [[03 - Rust - Ownership|Rust — Ownership]] · [[04 - Rust - Lifetimes|Lifetimes]] · [[11 - Rust - Concurrence|Concurrence]] · [[12 - Rust - Async|Async]]
+> - [[10 - Go - Goroutines|Go — Goroutines & Channels]]
+> - [[10 - JS - Async et Fetch|JS — Async & Fetch]]
+> - [[07 - TS - Async et Fetch|TS — Async & Fetch]] · [[10 - TS - Types Avancés|Types Avancés]]
+> - [[06 - C++ - Pointeurs|C++ — Pointeurs & Mémoire]]
+> - [[09 - Python - Maths et Matrices|Python — Matrices]] · [[10 - Python - Graphes|Graphes]]
 
 > [!abstract]- Web, API REST, IHM & Formats de Données
-> - [[PHP - Architecture MVC et Routage|PHP — MVC & Routage]]
-> - [[PHP - Introduction à Symfony|PHP — Symfony 8]]
-> - [[Go - Serveurs HTTP, API REST et JSON|Go — API REST (net/http)]]
-> - [[Rust - Connexion Base de Données et API Web (SQLx et Axum)|Rust — API REST (Axum)]]
-> - [[JSON - Sérialisation Multi-Langages et API REST|JSON & API REST]]
-> - [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)|YAML (Docker, CI/CD, Symfony)]]
-> - [[XML - Validation (DTD, XSD) et Interrogation (XPath, XSLT)|XML (XSD, XPath & XSLT)]]
-> - [[C♯ - WinForms et Événements|C# — WinForms]]
-> - [[VB.NET - WinForms, Événements et Dates|VB.NET — WinForms]]
-> - [[Python - Web Scraping et Interfaces Graphiques (PySide6)|Python — PySide6 & Scraping]]
-> - [[HTML - Structure Sémantique et Accessibilité|HTML5 Sémantique]]
-> - [[HTML - Formulaires et Contrôles IHM|HTML — Formulaires IHM]]
-> - [[CSS - Sélecteurs, Box Model, Flexbox et Grid|CSS — Flexbox & Grid]]
-> - [[JS - Manipulation du DOM et Événements|JS — DOM & Événements]]
+> - [[09 - PHP - MVC|PHP — MVC]] · [[10 - PHP - Routage|Routage]] · [[14 - PHP - Symfony|Symfony 8]]
+> - [[09 - Go - HTTP et REST|Go — HTTP & REST]]
+> - [[10 - Rust - Axum|Rust — Axum]]
+> - [[08 - TS - Express et Zod|TS — Express & Zod]]
+> - [[04 - JSON - API REST|JSON — API REST]] · [[04 - YAML - Cas Réels|YAML]] · [[04 - XML - XPath et XSLT|XML]]
+> - [[12 - C♯ - WinForms|C# — WinForms]] · [[06 - VB.NET - WinForms|VB.NET — WinForms]] · [[16 - Python - PySide6|Python — PySide6]]
+> - [[01 - HTML - Sémantique|HTML5]] · [[03 - HTML - Formulaires|Formulaires]] · [[06 - CSS - Flexbox et Grid|Flexbox/Grid]] · [[05 - JS - DOM|JS DOM]]
 
 > [!abstract]- Sécurité, Tests Unitaires & DevOps
-> - [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)|Sécurité Web (XSS, CSRF, SQLi, RBAC)]]
-> - [[PHP - Sessions, Cookies et Authentification|PHP — Sessions & Auth]]
-> - [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)|JWT & JSON Schema]]
-> - [[XML - Parsing (DOM, SAX, StAX), SOAP, SVG et Sécurité (XXE)|Sécurité XML (Faille XXE)]]
-> - [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)|Sécurité YAML (safe_load) & K8s]]
-> - [[SQL - DML, Transactions, Administration et Sécurité|Sécurité & Transactions SQL]]
-> - [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Droits Linux (chmod / chown)]]
-> - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|SSH & Pare-feu UFW]]
-> - [[Python - Tests Unitaires et Mocking (unittest)|Tests Python (unittest)]]
-> - [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD|PHPUnit, Doxygen & CI/CD]]
-> - [[TS - Concepts Avancés, Décorateurs, Architecture et Tests|Tests TypeScript (Vitest)]]
-> - [[Go - Concurrence (Goroutines, Channels) et Tests|Tests Go (go test -race)]]
+> - [[11 - PHP - Sécurité|Sécurité Web]] · [[05 - PHP - Authentification|Auth PHP]] · [[06 - JSON - JWT et JSONB|JWT]]
+> - [[06 - XML - Sécurité XXE|Sécurité XXE]] · [[06 - YAML - Parsing et Sécurité|Sécurité YAML]] · [[10 - SQL - Sécurité|Sécurité SQL]]
+> - [[05 - Linux - Droits|Droits Linux]] · [[10 - Linux - Pare-feu et LAMP|UFW]] · [[08 - Docker - Sécurité|Sécurité Docker]] · [[07 - Apache - HTTPS|HTTPS]]
+> - [[17 - Python - Tests|Tests Python]] · [[12 - PHP - PHPUnit|PHPUnit]] · [[11 - TS - Tests|Vitest]] · [[11 - Go - Tests|Tests Go]]
 
 > [!abstract]- Conception & Diagrammes (UML, Merise, Projet)
-> - [[Diagrammes - Contexte Statique et Dynamique|Contexte Statique & Dynamique]]
-> - [[Diagrammes - Cas d'Utilisation (Use Case UML)|Cas d'Utilisation (Use Case UML)]]
-> - [[Diagrammes - Diagramme de Classes UML|Diagramme de Classes UML]]
-> - [[Diagrammes - Séquence, Activité et États-Transitions|Séquence, Activité & États]]
-> - [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)|Merise (MCD, MLD & MPD)]]
-> - [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)|SQL : Modélisation & 3FN]]
-> - [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)|Gantt, PERT & Architecture]]
+> - [[01 - Diagrammes - Contexte|Contexte]] · [[02 - Diagrammes - Use Case|Use Case]] · [[03 - Diagrammes - Classes|Classes UML]]
+> - [[04 - Diagrammes - Séquence|Séquence]] · [[05 - Diagrammes - Activité|Activité]] · [[06 - Diagrammes - États|États]]
+> - [[07 - Diagrammes - MCD|MCD]] · [[08 - Diagrammes - MLD et MPD|MLD & MPD]] · [[09 - Diagrammes - Gantt et PERT|Gantt & PERT]] · [[10 - Diagrammes - Architecture|Architecture]]
 
 > [!abstract]- Systèmes (OS Linux), Docker, Apache & Git
-> - [[00 - Index Linux|Index Linux]]
-> - [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS|Linux : Noyau, Shell & FHS]]
-> - [[Linux - Commandes Utiles et Manipulation de Fichiers|Linux : Commandes & Fichiers]]
-> - [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)|Linux : Utilisateurs & Droits]]
-> - [[Linux - Redirections, Pipes, Processus et Services (systemd)|Linux : Pipes & systemd]]
-> - [[Linux - Réseau, SSH, Pare-feu et Administration Serveur|Linux : Réseau, SSH & UFW]]
-> - [[Linux - Scripts Bash et Automatisation (Cron)|Linux : Scripts Bash & Cron]]
-> - [[00 - Index Docker|Index Docker]]
-> - [[Docker - Dockerfile et Construction d'Images|Docker : Dockerfile & Multi-Stage]]
-> - [[Docker - Volumes, Réseaux et Docker Compose|Docker : Volumes & Compose]]
-> - [[00 - Index Apache|Index Apache]]
-> - [[Apache - VirtualHosts et Déploiement Multi-Sites|Apache : VirtualHosts & PHP-FPM]]
-> - [[Apache - Fichier .htaccess et Réécriture d'URL (mod_rewrite)|Apache : .htaccess & mod_rewrite]]
-> - [[Apache - HTTPS (SSL-TLS), Reverse Proxy et Sécurité|Apache : HTTPS & Reverse Proxy]]
-> - [[00 - Index Git|Index Git]]
-> - [[Git - Concepts, Zones, Installation et Commandes de Base|Git : Concepts, Zones & Bases]]
-> - [[Git - Branches, Fusion (Merge), Rebase et Résolution de Conflits|Git : Branches, Merge, Rebase & Conflits]]
-> - [[Git - Travail Collaboratif, Dépôts Distants et Workflows (GitHub)|Git : GitHub, PR & Workflows]]
-> - [[Git - Annuler, Corriger, Déboguer et Outils Avancés|Git : Reset, Revert, Reflog & Bisect]]
+> - [[00 - Index Linux|Linux]] · [[00 - Index Docker|Docker]] · [[00 - Index Apache|Apache]] · [[00 - Index Git|Git]]
 
 ---
 
@@ -341,7 +394,7 @@ tags:
 > ```
 
 > [!tip]- Raccourcis utiles dans Obsidian (cliquer pour déplier)
-> - **`Ctrl + O`** : sauter instantanément sur une fiche (`PDO`, `SQLx`, `Prisma`, `goroutines`, `XXE`, `ownership`...).
+> - **`Ctrl + O`** : sauter instantanément sur une fiche (`PDO`, `SQLx`, `Prisma`, `Goroutines`, `XXE`, `Ownership`...).
 > - **`Ctrl + E`** : basculer entre **Mode Lecture** et **Édition**.
 > - **`Ctrl + G`** : visualiser le graphe des connexions entre tes fiches.
 > - **`Ctrl + Shift + F`** : rechercher un extrait de code ou un mot-clé dans tout le coffre.

@@ -33,40 +33,39 @@ projets_bts:
 
 | Question à laquelle tu veux répondre | Famille | Vue | Diagramme recommandé | Fiche du cours |
 | :--- | :--- | :--- | :--- | :--- |
-| Qui interagit avec mon système (boîte noire) ? | Analyse / UML | Statique | **Contexte statique** | [[Diagrammes - Contexte Statique et Dynamique]] |
-| Quels flux de données entrent et sortent ? | Analyse / Merise | Dynamique | **Contexte dynamique (Flux)** | [[Diagrammes - Contexte Statique et Dynamique]] |
-| Que permet de faire l'application aux utilisateurs ? | **UML** | Fonctionnelle | **Cas d'utilisation (Use Case)** | [[Diagrammes - Cas d'Utilisation (Use Case UML)]] |
-| Quelles classes, attributs et relations coder en POO ? | **UML** | Statique / Structurelle | **Diagramme de classes** | [[Diagrammes - Diagramme de Classes UML]] |
-| Dans quel ordre les objets/acteurs échangent-ils ? | **UML** | Dynamique | **Diagramme de séquence** | [[Diagrammes - Séquence, Activité et États-Transitions]] |
-| Comment s'enchaînent les étapes d'un processus métier ? | **UML** | Dynamique | **Diagramme d'activité** | [[Diagrammes - Séquence, Activité et États-Transitions]] |
-| Par quels états passe un objet au cours de sa vie ? | **UML** | Dynamique | **Diagramme d'états-transitions** | [[Diagrammes - Séquence, Activité et États-Transitions]] |
-| Comment structurer ma base de données relationnelle ? | **Merise** | Données | **Dictionnaire, MCD, MLD, MPD** | [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]] |
-| Quand livrer chaque tâche et où est le chemin critique ? | **Gestion de projet** | Planning | **Gantt & Réseau PERT / MPM** | [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)]] |
-| Comment mes serveurs et couches applicatives communiquent ? | **UML / Infra** | Architecture | **Composants & Déploiement** | [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)]] |
+| Qui interagit avec mon système (boîte noire) ? | Analyse / UML | Statique | **Contexte statique** | [[01 - Diagrammes - Contexte]] |
+| Quels flux de données entrent et sortent ? | Analyse / Merise | Dynamique | **Contexte dynamique (Flux)** | [[01 - Diagrammes - Contexte]] |
+| Que permet de faire l'application aux utilisateurs ? | **UML** | Fonctionnelle | **Cas d'utilisation (Use Case)** | [[02 - Diagrammes - Use Case]] |
+| Quelles classes, attributs et relations coder en POO ? | **UML** | Statique / Structurelle | **Diagramme de classes** | [[03 - Diagrammes - Classes]] |
+| Dans quel ordre les objets/acteurs échangent-ils ? | **UML** | Dynamique | **Diagramme de séquence** | [[04 - Diagrammes - Séquence]] |
+| Comment s'enchaînent les étapes d'un processus métier ? | **UML** | Dynamique | **Diagramme d'activité** | [[05 - Diagrammes - Activité]] |
+| Par quels états passe un objet au cours de sa vie ? | **UML** | Dynamique | **Diagramme d'états-transitions** | [[06 - Diagrammes - États]] |
+| Comment recenser les données et concevoir le MCD ? | **Merise** | Données | **Dictionnaire & MCD** | [[07 - Diagrammes - MCD]] |
+| Comment passer au MLD/MPD et normaliser en 3FN ? | **Merise** | Données | **MLD, MPD & Normalisation** | [[08 - Diagrammes - MLD et MPD]] |
+| Quand livrer chaque tâche et où est le chemin critique ? | **Gestion de projet** | Planning | **Gantt & Réseau PERT / MPM** | [[09 - Diagrammes - Gantt et PERT]] |
+| Comment mes serveurs et couches applicatives communiquent ? | **UML / Infra** | Architecture | **Composants & Déploiement** | [[10 - Diagrammes - Architecture]] |
 
 ---
 
-## 🗺️ Parcours de cours progressif (6 fiches)
+## 🗺️ Parcours de cours progressif (10 fiches)
 
 ### Phase 1 — Cadrer le besoin et le périmètre
-1. [[Diagrammes - Contexte Statique et Dynamique]]
-   Délimiter le système comme une boîte noire, recenser les acteurs humains et systèmes externes, puis cartographier les flux entrants et sortants.
-2. [[Diagrammes - Cas d'Utilisation (Use Case UML)]]
-   Décrire le *quoi* (fonctionnalités attendues par les acteurs), maîtriser `<<include>>`, `<<extend>>` et rédiger une fiche descriptive textuelle complète.
+1. [[01 - Diagrammes - Contexte]] — Délimiter le système en boîte noire, recenser acteurs/multiplicités et cartographier les flux entrants/sortants.
+2. [[02 - Diagrammes - Use Case]] — Décrire le *quoi*, maîtriser `<<include>>` / `<<extend>>` et rédiger une fiche descriptive textuelle complète.
 
 ### Phase 2 — Concevoir la structure et le comportement (UML)
-3. [[Diagrammes - Diagramme de Classes UML]]
-   Passer du modèle objet au code réel (C#, PHP) : visibilités, associations, agrégation, composition, héritage et implémentation d'interfaces.
-4. [[Diagrammes - Séquence, Activité et États-Transitions]]
-   Modéliser le temps et la dynamique : échanges chronologiques (`alt`, `opt`, `loop`), workflows métier (*swimlanes*) et cycle de vie d'un objet métier.
+3. [[03 - Diagrammes - Classes]] — Passer du modèle objet au code réel (C#, PHP) : visibilités, agrégation, composition, héritage et interfaces.
+4. [[04 - Diagrammes - Séquence]] — Échanges chronologiques (DSS vs détaillé), fragments `alt`/`opt`/`loop`/`ref` et flux complet eduQuiz.
+5. [[05 - Diagrammes - Activité]] — Workflows métier, décisions, parallélisme (*fork/join*) et couloirs d'activité (*swimlanes*).
+6. [[06 - Diagrammes - États]] — Cycle de vie d'un objet métier (`événement [garde] / action`) et comparatif des diagrammes dynamiques.
 
 ### Phase 3 — Modéliser les données (Merise)
-5. [[Diagrammes - Merise (MCD, MLD, MPD et Dictionnaire de Données)]]
-   Des règles de gestion jusqu'au SQL : dictionnaire des données, MCD, cardinalités Merise vs UML, règles de passage au MLD, 1FN/2FN/3FN et étude de cas complète sur les 13 tables d'**eduQuiz**.
+7. [[07 - Diagrammes - MCD]] — Règles de gestion, dictionnaire des données, MCD et sens des cardinalités Merise vs UML.
+8. [[08 - Diagrammes - MLD et MPD]] — 4 règles de passage MCD→MLD, normalisation 1FN/2FN/3FN, MPD et étude de cas des 13 tables d'**eduQuiz**.
 
 ### Phase 4 — Piloter le projet et documenter l'architecture
-6. [[Diagrammes - Gestion de Projet (Gantt, PERT et Architecture)]]
-   Planifier avec Gantt, calculer le chemin critique et les marges en PERT/MPM, et schématiser une architecture 3-tiers / LAMP prête pour les soutenances E5/E6.
+9. [[09 - Diagrammes - Gantt et PERT]] — Planification Gantt, calculs PERT/MPM, marges totale/libre et chemin critique.
+10. [[10 - Diagrammes - Architecture]] — Architecture 3-tiers / LAMP, déploiement sécurisé et checklist soutenance E5/E6.
 
 ---
 
@@ -75,22 +74,11 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > Tu as déjà mobilisé la plupart de ces diagrammes dans tes TP et Ateliers Professionnels :
 >
-> | Projet BTS | Fichiers / Supports concernés | Modélisations pratiquées |
-> | :--- | :--- | :--- |
-> | **eduQuiz** (AP PHP) | `docs/technique/conception.md` | Contexte statique, Cas d'utilisation, Séquence système, MCD, MLD (13 tables), Architecture MVC |
-> | **BTS-BLANC Atelier** (C#) | `ClAtelier`, `ClVehicule`, `ClVehiculeSousGarantie`, `ClEntretien`, `ClEntretienType` | Diagramme de classes UML : héritage, composition, agrégation et associations |
-> | **Crédit Céleste** (C# / Réseau) | `CreditCeleste`, `CreditCeleste2partie`, Packet Tracer | POO multi-classes et schémas d'architecture réseau |
-> | **LOCAFLOT** (SQL) | Bases & requêtes de location | MCD / MLD avec table d'association porteuse (`louer`) |
-> | **Hôtel Neptune** (BDD) | `TP1_neptune`, `TP_decouverte_Neptune` | Dictionnaire de données, MCD, MLD et intégrité référentielle |
-> | **JPO** (AP Web/SQL) | `JPO/JPO.sql`, `JPO_resultat.php` | Flux formulaire → PHP → BDD, relation 1-N `FORMATION` ↔ `VISITEUR` |
-
----
-
-## 🔗 Liens transversaux indispensables
-
-- [[00 - Index SQL|Index SQL]] — Index complet SQL & Bases de Données
-- [[SQL - Modélisation (MCD, MLD, Normalisation et Intégrité)]] — Complément SQL centré sur l'intégrité et le SGBDR
-- [[C♯ - POO - Classes, Encapsulation et Composition]] — Traduction concrète des classes UML en C#
-- [[C♯ - Héritage, Polymorphisme et Interfaces]] — Traduction de l'héritage et des interfaces en C#
-- [[PHP - Architecture MVC et Routage]] — Architecture logicielle mise en œuvre dans eduQuiz
-- [[00 - Accueil]] · [[00 - Index par Catégorie]]
+> | Projet BTS | Fichiers / Supports concernés | Modélisations pratiquées | Fiches associées |
+> | :--- | :--- | :--- | :--- |
+> | **eduQuiz** (AP PHP) | `docs/technique/conception.md` | Contexte statique, Use Case, Séquence, MCD, MLD (13 tables), Architecture MVC | [[01 - Diagrammes - Contexte]] · [[02 - Diagrammes - Use Case]] · [[04 - Diagrammes - Séquence]] · [[08 - Diagrammes - MLD et MPD]] · [[10 - Diagrammes - Architecture]] |
+> | **BTS-BLANC Atelier** (C#) | `ClAtelier`, `ClVehicule`, `ClVehiculeSousGarantie`, `ClEntretien`, `ClEntretienType` | Diagramme de classes UML : héritage, composition, agrégation et associations | [[03 - Diagrammes - Classes]] |
+> | **Crédit Céleste** (C# / Réseau) | `CreditCeleste`, `CreditCeleste2partie`, Packet Tracer | POO multi-classes et schémas d'architecture réseau | [[03 - Diagrammes - Classes]] · [[10 - Diagrammes - Architecture]] |
+> | **LOCAFLOT** (SQL) | Bases & requêtes de location | MCD / MLD avec table d'association porteuse (`louer`) | [[07 - Diagrammes - MCD]] · [[08 - Diagrammes - MLD et MPD]] |
+> | **Hôtel Neptune** (BDD) | `TP1_neptune`, `TP_decouverte_Neptune` | Dictionnaire de données, MCD, MLD et intégrité référentielle | [[07 - Diagrammes - MCD]] · [[08 - Diagrammes - MLD et MPD]] |
+> | **JPO** (AP Web/SQL) | `JPO/JPO.sql`, `JPO_resultat.php` | Flux formulaire → PHP → BDD, relation 1-N `FORMATION` ↔ `VISITEUR` | [[01 - Diagrammes - Contexte]] · [[08 - Diagrammes - MLD et MPD]] |

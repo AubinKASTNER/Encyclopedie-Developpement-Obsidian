@@ -34,10 +34,14 @@ projets_bts:
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| 1 | [[HTML - Structure Sémantique et Accessibilité]] | Fondamental | Squelette HTML5, balises sémantiques, hiérarchie de titres, accessibilité ARIA, sécurité des liens, validation W3C |
-| 2 | [[HTML - Formulaires et Contrôles IHM]] | Fondamental | `<form>`, types `<input>` HTML5, `label`/`id`, radio vs checkbox, `name="checkbox[]"`, `<fieldset>`, validation native |
-| 3 | [[CSS - Sélecteurs, Box Model, Flexbox et Grid]] | Intermédiaire | Box model (`border-box`), sélecteurs et spécificité, Flexbox, **CSS Grid**, pseudo-classes et pseudo-éléments |
-| 4 | [[CSS - Responsive, Typographie, Variables et Animations]] | Intermédiaire | Variables CSS `:root`, `@font-face`, glassmorphism, transitions, `@keyframes`, **Mobile-First**, `@media` et `clamp()` |
+| 01 | [[01 - HTML - Sémantique]] | Fondamental | Squelette HTML5, balises sémantiques, hiérarchie de titres, erreurs W3C à corriger |
+| 02 | [[02 - HTML - Accessibilité]] | Fondamental | RGAA/WCAG, sécurité des liens (`rel="noopener"`), tableaux accessibles (`scope`), attributs ARIA |
+| 03 | [[03 - HTML - Formulaires]] | Fondamental | `<form>`, types `<input>` HTML5, `label`/`id`, radio vs checkbox (`name="checkbox[]"`), `<fieldset>` |
+| 04 | [[04 - CSS - Sélecteurs]] | Intermédiaire | Sélecteurs, spécificité `(id, classe, balise)`, `:focus-visible`, dégradés et erreurs CSS |
+| 05 | [[05 - CSS - Box Model]] | Intermédiaire | Reset moderne, `box-sizing: border-box` vs `content-box`, erreurs `max-width` et variables |
+| 06 | [[06 - CSS - Flexbox et Grid]] | Intermédiaire | Flexbox (1D), **CSS Grid (2D)**, grilles `auto-fit`/`minmax` et `grid-template-areas` |
+| 07 | [[07 - CSS - Responsive]] | Intermédiaire | **Mobile-First**, `@media` queries, `rem`, `dvh`, `clamp()`, `min()`, pièges viewport |
+| 08 | [[08 - CSS - Variables et Animations]] | Intermédiaire | Variables `:root`, `@font-face`, glassmorphism, transitions, `@keyframes`, `prefers-reduced-motion` |
 
 ---
 
@@ -54,15 +58,7 @@ projets_bts:
 
 ## 🎯 Feuille de route recommandée
 
-1. Éliminer les petites erreurs de syntaxe HTML repérées dans tes fichiers grâce à [[HTML - Structure Sémantique et Accessibilité]] et le validateur W3C.
-2. Fiabiliser tes formulaires HTML pour qu'ils dialoguent impeccablement avec PHP dans [[HTML - Formulaires et Contrôles IHM]].
-3. Compléter ta très bonne maîtrise de Flexbox par **CSS Grid** et corriger les propriétés CSS invalides dans [[CSS - Sélecteurs, Box Model, Flexbox et Grid]].
-4. Réparer tes `@media` queries et adopter le **Mobile-First** moderne avec [[CSS - Responsive, Typographie, Variables et Animations]].
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index JavaScript|Index JavaScript]]
-- [[00 - Index PHP|Index PHP]]
+1. Éliminer les petites erreurs de syntaxe HTML et maîtriser l'accessibilité avec [[01 - HTML - Sémantique]] et [[02 - HTML - Accessibilité]].
+2. Fiabiliser tes formulaires HTML pour qu'ils dialoguent impeccablement avec PHP dans [[03 - HTML - Formulaires]].
+3. Maîtriser sélecteurs, Box Model, Flexbox et **CSS Grid** dans [[04 - CSS - Sélecteurs]], [[05 - CSS - Box Model]] et [[06 - CSS - Flexbox et Grid]].
+4. Réparer tes `@media` queries, adopter le **Mobile-First** et peaufiner tes animations avec [[07 - CSS - Responsive]] et [[08 - CSS - Variables et Animations]].

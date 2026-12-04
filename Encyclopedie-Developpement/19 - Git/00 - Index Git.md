@@ -16,7 +16,7 @@ projets_bts:
 > [!nav] Navigation
 > [[00 - Accueil|Accueil]] [[00 - Index par Catégorie|Par Catégorie]] · [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]] [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 
-# Git — Index du cours complet
+# 🌿 Git — Index du cours complet
 
 > [!info] Pourquoi du comment
 > **Git** est le système de **gestion de versions distribué (DVCS)** devenu indispensable dans tout projet informatique. Il enregistre chaque évolution de ton code sous forme d'instantanés (*commits*), permet de travailler en parallèle sur plusieurs fonctionnalités grâce aux **branches**, de collaborer en équipe sans s'écraser le travail (via **GitHub** ou **GitLab**), et de revenir en arrière à tout moment en cas de régression.
@@ -36,14 +36,19 @@ flowchart LR
 
 ---
 
-## Plan progressif du cours (4 fiches)
+## Plan progressif du cours (9 fiches)
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| **01** | [[Git - Concepts, Zones, Installation et Commandes de Base]] | Fondamental | Git vs GitHub, les 4 zones, cycle de vie des fichiers, `git config`, `init`/`clone`, `status`, `add`, `commit`, `diff`, `log`, `.gitignore` et *Conventional Commits*. |
-| **02** | [[Git - Branches, Fusion (Merge), Rebase et Résolution de Conflits]] | Intermédiaire | Fonctionnement de `HEAD` et des branches, `git switch`, **Fast-Forward** vs **3-Way Merge**, `git rebase`, résolution complète d'un conflit et mise en réserve (`git stash`). |
-| **03** | [[Git - Travail Collaboratif, Dépôts Distants et Workflows (GitHub)]] | Intermédiaire | `remote`, authentification **SSH vs HTTPS**, `fetch` vs `pull` vs `push`, Pull Requests & revue de code, **GitHub Flow** vs **Git Flow**, tags et releases SemVer. |
-| **04** | [[Git - Annuler, Corriger, Déboguer et Outils Avancés]] | Avancé | `git restore`, `commit --amend`, `reset` (`--soft`/`--mixed`/`--hard`) vs `revert`, récupération d'urgence avec **`git reflog`**, `cherry-pick`, `rebase -i`, `blame`, `bisect` et hooks. |
+| **01** | [[01 - Git - Concepts]] | Fondamental | Git vs GitHub, instantanés (*snapshots*), les 4 zones, cycle de vie des fichiers, installation et `git config` (3 niveaux). |
+| **02** | [[02 - Git - Commandes]] | Fondamental | `init`/`clone`, `status`, `add` (`-p`), `diff`, `commit`, `log`/`show`, `.gitignore` (`rm --cached`) et *Conventional Commits*. |
+| **03** | [[03 - Git - Branches]] | Intermédiaire | Fonctionnement de `HEAD` et des branches, `git branch`, `git switch`, organisation BTS et état *Detached HEAD*. |
+| **04** | [[04 - Git - Merge et Rebase]] | Intermédiaire | **Fast-Forward** vs **3-Way Merge** (`--no-ff`), `git rebase` (`--continue`/`--abort`), comparatif et règle d'or du rebase. |
+| **05** | [[05 - Git - Conflits et Stash]] | Intermédiaire | Résolution complète d'un conflit de fusion pas à pas (`<<<<<<<`) et mise en réserve temporaire (`git stash`). |
+| **06** | [[06 - Git - GitHub]] | Intermédiaire | `git remote`, authentification **HTTPS vs SSH** (Ed25519), `fetch` vs `pull` vs `push` et `--force-with-lease`. |
+| **07** | [[07 - Git - Workflows]] | Intermédiaire | Routine **Pull Request** & revue de code, **GitHub Flow** vs **Git Flow** vs **Trunk-Based**, tags et releases **SemVer**. |
+| **08** | [[08 - Git - Annuler]] | Avancé | Arbre de décision, `git restore`, `commit --amend`, `reset` (`--soft`/`--mixed`/`--hard`) vs `revert` et sauvetage **`git reflog`**. |
+| **09** | [[09 - Git - Outils Avancés]] | Avancé | `cherry-pick`, `rebase -i` (*squash*/*fixup*), `blame`, `log -S`, recherche dichotomique **`git bisect`**, hooks et alias. |
 
 ---
 
@@ -78,16 +83,5 @@ flowchart LR
 
 > [!example] Dans tes projets BTS
 > Tu utilises déjà Git concrètement au quotidien sur deux dépôts réels :
-> - **AP-PHP (`eduQuiz`)** : travail collaboratif en binôme avec séparation par branches (`main`, `dev`, `dev-ali`, `dev-aubin`), Pull Requests vers `dev`/`main`, exclusion de `vendor/` et `build/` via `.gitignore`, et déclenchement automatique de la CI **GitHub Actions** (`.github/workflows/doxygen.yml`) à chaque `push` et `pull_request`.
-> - **`Encyclopedie-Developpement-Obsidian`** : synchronisation multi-PC via GitHub (`git pull`, `git add -A`, `git commit`, `git push`), `.gitignore` pour éviter les conflits sur `.obsidian/workspace.json`, et configuration locale du proxy (`git config http.proxy`) pour travailler derrière un réseau d'école ou d'entreprise.
-
----
-
-## Liens connexes
-
-- [[00 - Accueil]] — Retour à la page d'accueil de l'encyclopédie
-- [[00 - Index par Catégorie]] — Explorer toutes les fiches par thématique
-- [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — Intégration continue avec GitHub Actions sur `AP-PHP (eduQuiz)`
-- [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] — Clés SSH et connexions sécurisées
-- [[00 - Index YAML|Index YAML]] — Syntaxe des workflows `.github/workflows/*.yml`
-- [[00 - Index Docker|Index Docker]] — Déploiement reproductible en complément du versioning Git
+> - **AP-PHP (`eduQuiz`)** : travail collaboratif en binôme avec séparation par branches (`main`, `dev`, `dev-ali`, `dev-aubin` — voir [[03 - Git - Branches]]), Pull Requests vers `dev`/`main`, exclusion de `vendor/` et `build/` via `.gitignore` (voir [[02 - Git - Commandes]]), et déclenchement automatique de la CI **GitHub Actions** (`.github/workflows/doxygen.yml` — voir [[06 - Git - GitHub]]).
+> - **`Encyclopedie-Developpement-Obsidian`** : synchronisation multi-PC via GitHub (`git pull`, `git add -A`, `git commit`, `git push`), `.gitignore` pour éviter les conflits sur `.obsidian/workspace.json`, et configuration locale du proxy (`git config http.proxy`) pour travailler derrière un réseau d'école ou d'entreprise (voir [[01 - Git - Concepts]] et [[06 - Git - GitHub]]).

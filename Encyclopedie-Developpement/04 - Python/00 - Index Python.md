@@ -28,18 +28,27 @@ projets_bts:
 ## 🗺️ Parcours de lecture recommandé
 
 ### 1. Les fondamentaux du langage
-- [[Python - Bases, Conditions, Boucles et Exceptions]] — Types primitifs, chaînes et f-strings, `if/elif/else`, `match/case`, boucles `for`/`while`, gestion d'erreurs `try/except/else/finally`, expressions régulières (`re`) et `logging`.
-- [[Python - Fonctions, Récursivité et Lambdas]] — Définition de fonctions, paramètres par défaut/nommés, `*args`/`**kwargs`, unpacking, récursivité, lambdas, générateurs (`yield`), décorateurs et typage (`type hints`).
-- [[Python - Structures de Données (Listes, Dicts, Sets, Slicing)]] — Listes, tuples, dictionnaires, ensembles (`set`), compréhensions 1D/2D, slicing (`[debut:fin:pas]`) et pièges d'aliasing mémoire.
+- [[01 - Python - Bases]] — Types primitifs, constantes, chaînes de caractères, f-strings et expressions régulières (`re`).
+- [[02 - Python - Conditions]] — `if/elif/else`, opérateurs logiques, comparaisons chaînées, ternaire et `match/case`.
+- [[03 - Python - Boucles]] — Boucles `while`/`while True`, `for`, `range()`, `enumerate()` et pièges classiques.
+- [[04 - Python - Exceptions]] — Gestion d'erreurs `try/except/else/finally`, `raise` et journalisation (`logging`).
+- [[05 - Python - Fonctions]] — Définition, paramètres par défaut/nommés, `*args`/`**kwargs`, unpacking, récursivité et *type hints*.
+- [[06 - Python - Lambdas]] — Fonctions anonymes `lambda`, `map`/`filter`/`zip`/`any`/`all`, générateurs (`yield`) et décorateurs.
 
-### 2. Algorithmique & Programmation Orientée Objet
-- [[Python - Algorithmique Mathématique, Matrices et Graphes]] — Euclide, Bézout, Syracuse, tirage sans remise, calcul matriciel (déterminant, inverse, systèmes linéaires), graphes pondérés, BFS/DFS/Dijkstra et ouverture vers `numpy`/`matplotlib`.
-- [[Python - POO en Python]] — Classes, attributs privés (`__name`), `@property`, méthodes spéciales (`__str__`, `__repr__`, `__eq__`), héritage avec `super()`, `@dataclass`, classes abstraites (`ABC`).
+### 2. Structures de données, Algorithmique & POO
+- [[07 - Python - Listes et Slicing]] — Listes, tuples, slicing (`[debut:fin:pas]`), compréhensions 1D/2D et pièges d'aliasing mémoire.
+- [[08 - Python - Dicts et Sets]] — Dictionnaires (`dict`), ensembles (`set`), opérations ensemblistes et compréhensions.
+- [[09 - Python - Maths et Matrices]] — Euclide, Bézout, Syracuse, tirage sans remise, calcul matriciel (déterminant, inverse, systèmes linéaires) et `numpy`/`matplotlib`.
+- [[10 - Python - Graphes]] — Modélisation par listes d'adjacence (`Graphe`, `GraphePondere`) et parcours BFS, DFS et Dijkstra.
+- [[11 - Python - POO]] — Classes, attributs privés (`__name`), `@property`, méthodes spéciales (`__str__`, `__repr__`, `__eq__`), héritage avec `super()`, `@dataclass` et classes abstraites (`ABC`).
 
-### 3. Projets concrets, persistance & qualité logicielle
-- [[Python - Fichiers, JSON, Dates, SMTP et SQLite]] — Lecture/écriture sécurisée (`with open`), JSON, fichiers `.env`, `datetime`/`timedelta`, envoi d'e-mails SMTP, `pathlib`, CSV et base de données locale `sqlite3`.
-- [[Python - Web Scraping et Interfaces Graphiques (PySide6)]] — Requêtes HTTP avec `requests`, extraction HTML avec `BeautifulSoup`, interfaces desktop Qt avec `PySide6` (widgets, layouts, signaux & slots).
-- [[Python - Tests Unitaires et Mocking (unittest)]] — Tests isolés avec `unittest.TestCase`, `setUp`/`tearDown`, dossiers temporaires, mocking (`patch`, `MagicMock`), introduction à `pytest` et gestion d'environnement (`venv`).
+### 3. Persistance, Web, Interfaces & Qualité logicielle
+- [[12 - Python - Fichiers et JSON]] — Lecture/écriture sécurisée (`with open`), `pathlib`, JSON et RGPD (`chmod 0o600`), fichiers `.env` et CSV.
+- [[13 - Python - Dates et SMTP]] — Manipulation de dates (`datetime`, `strptime`, `timedelta`) et envoi d'e-mails SMTP chiffrés.
+- [[14 - Python - SQLite]] — Base de données relationnelle locale `sqlite3`, `Row` et requêtes paramétrées anti-injection SQL.
+- [[15 - Python - Web Scraping]] — Requêtes HTTP avec `requests`, extraction HTML avec `BeautifulSoup`, sélecteurs CSS et bonnes pratiques.
+- [[16 - Python - PySide6]] — Interfaces desktop Qt6 avec `PySide6` (widgets, layouts, signaux & slots, `QMainWindow`).
+- [[17 - Python - Tests]] — Tests isolés avec `unittest.TestCase`, `setUp`/`tearDown`, dossiers temporaires, mocking (`patch`, `MagicMock`), `pytest` et `venv`.
 
 ---
 
@@ -48,20 +57,11 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > Tu as pratiqué Python dans deux grands dossiers de ton espace `/mnt/c/BTS/MATH/` :
 >
-> | Projet / Dossier | Emplacement | Notions phares pratiquées |
-> | :--- | :--- | :--- |
-> | **AgendaCoachSportif** | `MATH/Projet/AgendaCoachSportif/` | Architecture propre, JSON, `.env`, `datetime`, `smtplib`, RGPD (`chmod 0o600`), `unittest` + `mock` |
-> | **QuizMathFariat** | `MATH/Projet/QuizMathFariat/` | Validation de saisie (`try/except`), classe `Question` avec encapsulation `__attribut` |
-> | **ScrapperFariah** | `MATH/Projet/Scrapper/ScrapperFariah/` | Web scraping HTTP (`requests` + `BeautifulSoup`), dictionnaires |
-> | **Agenda (PySide6)** | `MATH/Projet/Agenda/` | POO (`Client`, `RendezVous`), GUI Qt (`PySide6`, signaux/slots, héritage `QWidget`) |
-> | **Tirage au sort** | `MATH/Projet/Tirage au sort/` | Boucle de saisie robuste, tirage sans remise (et piège d'aliasing de liste !) |
-> | **Maths & Algo** | `MATH/Python/` | Euclide/Bézout, Syracuse, matrices 2x2 et 3x3, graphes pondérés, CCF blancs |
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index SQL|Index SQL]]
-- [[C♯ - POO - Classes, Encapsulation et Composition]]
-- [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]]
+> | Projet / Dossier | Emplacement | Notions phares pratiquées | Fiches associées |
+> | :--- | :--- | :--- | :--- |
+> | **AgendaCoachSportif** | `MATH/Projet/AgendaCoachSportif/` | Architecture propre, JSON, `.env`, `datetime`, `smtplib`, RGPD (`chmod 0o600`), `unittest` + `mock` | [[12 - Python - Fichiers et JSON]], [[13 - Python - Dates et SMTP]], [[17 - Python - Tests]] |
+> | **QuizMathFariat** | `MATH/Projet/QuizMathFariat/` | Validation de saisie (`try/except`), classe `Question` avec encapsulation `__attribut` | [[03 - Python - Boucles]], [[04 - Python - Exceptions]], [[11 - Python - POO]] |
+> | **ScrapperFariah** | `MATH/Projet/Scrapper/ScrapperFariah/` | Web scraping HTTP (`requests` + `BeautifulSoup`), dictionnaires | [[08 - Python - Dicts et Sets]], [[15 - Python - Web Scraping]] |
+> | **Agenda (PySide6)** | `MATH/Projet/Agenda/` | POO (`Client`, `RendezVous`), GUI Qt (`PySide6`, signaux/slots, héritage `QWidget`) | [[11 - Python - POO]], [[16 - Python - PySide6]] |
+> | **Tirage au sort** | `MATH/Projet/Tirage au sort/` | Boucle de saisie robuste, tirage sans remise (et piège d'aliasing de liste !) | [[03 - Python - Boucles]], [[07 - Python - Listes et Slicing]] |
+> | **Maths & Algo** | `MATH/Python/` | Euclide/Bézout, Syracuse, matrices 2x2 et 3x3, graphes pondérés, CCF blancs | [[09 - Python - Maths et Matrices]], [[10 - Python - Graphes]] |

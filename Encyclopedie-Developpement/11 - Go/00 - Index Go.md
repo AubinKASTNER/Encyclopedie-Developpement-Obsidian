@@ -26,12 +26,17 @@ projets_bts: []
 
 ## 🗺️ Parcours des fiches Go
 
-1. [[Go - Bases, Variables, Conditions, Boucles et Fonctions]] — Philosophie Go (`go mod`, `gofmt`), `var` vs `:=`, constantes & `iota`, *zero values*, `if` avec initialisation, `switch` moderne, la boucle unique `for` (classique, `while`, `range`), retours multiples, `defer`, gestion d'erreurs idiomatique et `panic`/`recover`.
-2. [[Go - Tableaux, Slices, Maps, Pointeurs et Structs]] — Tableaux fixes `[N]T` vs **Slices** dynamiques (`len`, `cap`, `append`, piège du partage mémoire), **Maps**, pointeurs simples (`*T`, `&x`), `struct` et tags JSON, méthodes (*value* vs *pointer receiver*) et composition par *embedding*.
-3. [[Go - Interfaces, Génériques et Architecture par Packages]] — **Interfaces implicites** (*duck typing* statique sans `implements`), interfaces clés (`error`, `fmt.Stringer`, `io.Reader`/`Writer`), `any`, *type assertions* et *type switch*, **Génériques** (Go 1.18+), visibilité par Majuscule/minuscule et architecture `cmd/` / `internal/`.
-4. [[Go - Connexion Base de Données (database-sql et pgx)]] — Package standard `database/sql` avec PostgreSQL (`pgx`) et MySQL, configuration du pool, requêtes paramétrées anti-injection SQL, `QueryContext`/`QueryRowContext`/`ExecContext`, valeurs nulles et transactions atomiques (`BeginTx`, `defer tx.Rollback()`).
-5. [[Go - Serveurs HTTP, API REST et JSON]] — Bibliothèque standard `net/http` sans framework obligatoire, routeur moderne Go 1.22+ (`"GET /api/users/{id}"`), encodage/décodage JSON (`encoding/json`), middlewares chaînés, timeouts serveur et arrêt propre (*Graceful Shutdown*).
-6. [[Go - Concurrence (Goroutines, Channels) et Tests]] — Modèle CSP, **Goroutines**, **Channels** (bufferisés ou non), `select` avec timeout, `sync.WaitGroup` / `Mutex` / `Once`, pattern *Worker Pool*, annulation via `context`, tests natifs (*table-driven tests*), benchmarks et détecteur `-race`.
+1. [[01 - Go - Bases]] — Philosophie Go (`go mod`, `gofmt`), `var` vs `:=`, *zero values*, constantes et `iota`.
+2. [[02 - Go - Conditions et Boucles]] — `if` avec initialisation, `switch` sans `break`, la boucle unique `for` (classique, `while`, infinie, `range`).
+3. [[03 - Go - Fonctions]] — Retours multiples, `defer` (LIFO), gestion d'erreurs idiomatique (`%w`, `errors.Is`, `errors.As`), `panic` et `recover`.
+4. [[04 - Go - Slices et Maps]] — Tableaux fixes `[N]T` vs **Slices** dynamiques (`len`, `cap`, `append`, partage mémoire) et **Maps** (`comma ok`).
+5. [[05 - Go - Pointeurs et Structs]] — Pointeurs simples (`*T`, `&x`), `struct` et tags JSON, méthodes (*value* vs *pointer receiver*) et composition (*embedding*).
+6. [[06 - Go - Interfaces]] — **Interfaces implicites** (*duck typing* statique), interfaces clés (`error`, `fmt.Stringer`, `io.Reader`/`Writer`), `any`, assertions et `type switch`.
+7. [[07 - Go - Génériques]] — **Génériques** (Go 1.18+, `cmp.Ordered`, `~`), visibilité Majuscule/minuscule et architecture `cmd/` / `internal/`.
+8. [[08 - Go - Base de Données]] — Package standard `database/sql` avec PostgreSQL (`pgx`) et MySQL, pool, requêtes paramétrées `*Context`, `NULL` SQL et transactions (`BeginTx`, `defer tx.Rollback()`).
+9. [[09 - Go - HTTP et REST]] — Bibliothèque standard `net/http` (routeur Go 1.22+), `encoding/json`, middlewares chaînés, timeouts serveur et *Graceful Shutdown*.
+10. [[10 - Go - Goroutines]] — Modèle CSP, **Goroutines**, **Channels**, `select` avec timeout, `sync.WaitGroup` / `Mutex` / `Once`, *Worker Pool* et annulation via `context`.
+11. [[11 - Go - Tests]] — Tests natifs (`testing`), *Table-Driven Tests* + `t.Run`, benchmarks (`b.Loop()`) et détecteur `-race`.
 
 ---
 
@@ -47,13 +52,3 @@ projets_bts: []
 
 > [!tip] La devise Go : *Clear is better than clever*
 > En Go, on évite la « magie » et les raccourcis trop malins. Un code Go idiomatique est volontairement simple, explicite et lisible par n'importe quel membre d'une équipe dès le premier jour.
-
----
-
-## 🔗 Liens connexes
-
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index Rust|Index Rust]] *(autre langage moderne compilé)*
-- [[00 - Index C♯|Index C♯]] *(langage backend typé avec Garbage Collector)*
-- [[JSON - Sérialisation Multi-Langages et API REST]]
