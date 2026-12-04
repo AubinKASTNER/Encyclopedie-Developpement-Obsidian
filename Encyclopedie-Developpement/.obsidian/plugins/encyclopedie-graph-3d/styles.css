@@ -1,0 +1,470 @@
+/* Encyclopédie Graphe 3D — Scoped styles */
+.eg3d-container {
+  padding: 0 !important;
+  overflow: hidden !important;
+  position: relative !important;
+  background: #04040a !important;
+}
+
+.eg3d-root {
+  --eg-bg: #04040a;
+  --eg-panel: rgba(14, 14, 20, 0.82);
+  --eg-panel-strong: rgba(16, 16, 24, 0.94);
+  --eg-border: rgba(255, 255, 255, 0.11);
+  --eg-border-hover: rgba(167, 139, 250, 0.55);
+  --eg-text: #f2f2f7;
+  --eg-muted: #9898ad;
+  --eg-accent: #a78bfa;
+  --eg-accent2: #c4b5fd;
+
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--eg-bg);
+  color: var(--eg-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  user-select: none;
+}
+
+.eg3d-root * {
+  box-sizing: border-box;
+}
+
+.eg3d-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+}
+.eg3d-canvas.dragging { cursor: grabbing; }
+.eg3d-canvas.pointer { cursor: pointer; }
+
+/* Top-left HUD */
+.eg3d-hud-tl {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  max-width: 335px;
+  pointer-events: none;
+}
+.eg3d-hud-tl > * { pointer-events: auto; }
+
+.eg3d-brand-card {
+  background: var(--eg-panel);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--eg-border);
+  border-radius: 13px;
+  padding: 11px 14px;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.5);
+}
+.eg3d-brand-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--eg-text);
+}
+.eg3d-brand-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff 0%, #c4b5fd 45%, #7c3aed 100%);
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.65);
+  flex-shrink: 0;
+}
+.eg3d-tag-3d {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(167, 139, 250, 0.2);
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  color: var(--eg-accent2);
+  margin-left: auto;
+}
+.eg3d-brand-stats {
+  margin-top: 5px;
+  font-size: 11.5px;
+  color: var(--eg-muted);
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.eg3d-brand-stats b { color: #ececf8; font-weight: 600; }
+
+/* Search */
+.eg3d-search-wrap { position: relative; }
+.eg3d-search-input {
+  width: 100% !important;
+  background: var(--eg-panel) !important;
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--eg-border) !important;
+  border-radius: 11px !important;
+  padding: 9px 14px !important;
+  color: var(--eg-text) !important;
+  font-size: 12.5px !important;
+  outline: none !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4) !important;
+}
+.eg3d-search-input:focus {
+  border-color: var(--eg-border-hover) !important;
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.22) !important;
+}
+.eg3d-search-input::placeholder { color: #84849d; }
+
+.eg3d-search-results {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: var(--eg-panel-strong);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--eg-border);
+  border-radius: 11px;
+  max-height: 280px;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+  z-index: 40;
+}
+.eg3d-search-results.open { display: block; }
+.eg3d-search-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 12px;
+  color: var(--eg-text);
+}
+.eg3d-search-item:hover { background: rgba(167, 139, 250, 0.2); }
+.eg3d-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.eg3d-meta { margin-left: auto; font-size: 10.5px; color: var(--eg-muted); white-space: nowrap; }
+
+/* Mode bar */
+.eg3d-mode-bar {
+  display: flex;
+  gap: 4px;
+  background: var(--eg-panel);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--eg-border);
+  border-radius: 10px;
+  padding: 4px;
+}
+.eg3d-mode-btn {
+  flex: 1;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: var(--eg-muted) !important;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 6px 7px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  height: auto !important;
+}
+.eg3d-mode-btn:hover { color: var(--eg-text) !important; }
+.eg3d-mode-btn.active {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.42), rgba(99, 102, 241, 0.34)) !important;
+  color: #fff !important;
+  box-shadow: inset 0 0 0 1px rgba(196, 181, 253, 0.45) !important;
+}
+
+.eg3d-hint {
+  font-size: 10.5px;
+  color: rgba(180, 180, 206, 0.72);
+  padding-left: 3px;
+}
+
+/* Legend (bottom-left) */
+.eg3d-legend-wrap {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  z-index: 20;
+  max-width: 335px;
+}
+.eg3d-legend-toggle {
+  background: var(--eg-panel) !important;
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--eg-border) !important;
+  color: var(--eg-text) !important;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: auto !important;
+}
+.eg3d-legend-toggle:hover { border-color: var(--eg-border-hover) !important; }
+.eg3d-legend-panel {
+  margin-bottom: 8px;
+  background: var(--eg-panel-strong);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--eg-border);
+  border-radius: 13px;
+  padding: 11px;
+  max-height: 44vh;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.7);
+}
+.eg3d-legend-panel.open { display: block; }
+.eg3d-legend-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--eg-muted);
+}
+.eg3d-legend-reset {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: var(--eg-accent2) !important;
+  font-size: 11px;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0 !important;
+  height: auto !important;
+}
+.eg3d-legend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.eg3d-legend-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 11px;
+  color: #dcdcf0;
+  border: 1px solid transparent;
+}
+.eg3d-legend-chip:hover { background: rgba(255, 255, 255, 0.07); }
+.eg3d-legend-chip.active {
+  background: rgba(167, 139, 250, 0.18);
+  border-color: rgba(196, 181, 253, 0.42);
+  color: #fff;
+}
+.eg3d-legend-chip.dim { opacity: 0.35; }
+.eg3d-legend-count { margin-left: auto; font-size: 10px; color: var(--eg-muted); }
+
+/* Controls (bottom-right) */
+.eg3d-controls {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  z-index: 20;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.eg3d-ctrl-btn {
+  background: var(--eg-panel) !important;
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--eg-border) !important;
+  color: var(--eg-text) !important;
+  height: 34px !important;
+  min-width: 34px;
+  padding: 0 10px !important;
+  border-radius: 9px !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45) !important;
+}
+.eg3d-ctrl-btn:hover { border-color: var(--eg-border-hover) !important; }
+.eg3d-ctrl-btn.active {
+  border-color: var(--eg-accent) !important;
+  color: var(--eg-accent2) !important;
+  background: rgba(124, 58, 237, 0.25) !important;
+}
+
+/* Settings Popover */
+.eg3d-settings {
+  position: absolute;
+  bottom: 56px;
+  right: 14px;
+  z-index: 25;
+  width: 260px;
+  background: var(--eg-panel-strong);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--eg-border);
+  border-radius: 13px;
+  padding: 13px;
+  display: none;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.72);
+}
+.eg3d-settings.open { display: block; }
+.eg3d-settings-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--eg-muted);
+  margin-bottom: 10px;
+}
+.eg3d-setting-row { margin-bottom: 10px; }
+.eg3d-setting-row label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #dcdcf0;
+  margin-bottom: 4px;
+}
+.eg3d-setting-row input[type="range"] { width: 100%; accent-color: var(--eg-accent); }
+.eg3d-setting-check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #dcdcf0;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+/* Inspector Drawer */
+.eg3d-inspector {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  bottom: 58px;
+  width: 345px;
+  max-width: calc(100% - 28px);
+  z-index: 30;
+  background: var(--eg-panel-strong);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--eg-border);
+  border-radius: 15px;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.78);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(calc(100% + 22px));
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+.eg3d-inspector.open { transform: translateX(0); }
+.eg3d-insp-head {
+  padding: 14px 14px 11px;
+  border-bottom: 1px solid var(--eg-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.eg3d-insp-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.eg3d-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.eg3d-close {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid var(--eg-border) !important;
+  color: var(--eg-muted) !important;
+  width: 26px;
+  height: 26px !important;
+  border-radius: 7px !important;
+  cursor: pointer;
+  padding: 0 !important;
+}
+.eg3d-insp-title { font-size: 15px; font-weight: 700; line-height: 1.3; user-select: text; }
+.eg3d-insp-actions { display: flex; gap: 7px; }
+.eg3d-btn-primary {
+  flex: 1;
+  background: linear-gradient(135deg, #7c3aed, #6366f1) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 7px 11px !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  cursor: pointer;
+  height: auto !important;
+}
+.eg3d-btn-secondary {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: var(--eg-text) !important;
+  border: 1px solid var(--eg-border) !important;
+  border-radius: 8px !important;
+  padding: 7px 10px !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  cursor: pointer;
+  height: auto !important;
+}
+.eg3d-insp-body {
+  padding: 13px 14px;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  user-select: text;
+}
+.eg3d-sec-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--eg-muted);
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+.eg3d-pill-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.eg3d-pill {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e4e4f6;
+  cursor: pointer;
+}
+.eg3d-pill:hover { background: rgba(167, 139, 250, 0.24); border-color: rgba(196, 181, 253, 0.5); }
+.eg3d-headings { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #cfd0e6; }
+.eg3d-headings li::before { content: "› "; color: var(--eg-accent2); font-weight: 700; }
+.eg3d-neighbors { display: flex; flex-direction: column; gap: 4px; }
+.eg3d-neighbor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  font-size: 12px;
+  color: #e6e6f8;
+}
+.eg3d-neighbor:hover { background: rgba(167, 139, 250, 0.2); }

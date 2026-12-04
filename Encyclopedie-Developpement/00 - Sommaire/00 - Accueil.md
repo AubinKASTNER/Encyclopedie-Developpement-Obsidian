@@ -19,7 +19,7 @@ tags:
 >
 > **Langages, Formats & Infra :** [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] · [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] · [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 >
-> **Accès directs :** [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
+> **Accès directs :** [✦ Graphe 3D Voie Lactée](obsidian://encyclopedie-graph-3d) · [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
 
 ---
 

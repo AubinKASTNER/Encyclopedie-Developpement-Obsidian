@@ -1027,16 +1027,16 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     activeChapter: null,
   };
 
-  // ---------- 3D Orbit Camera ----------
+  // ---------- 3D Orbit Camera (tilted galactic view) ----------
   const cam = {
     yaw: 0.45,
-    pitch: 0.24,
-    dist: 980,
+    pitch: 0.52,
+    dist: 1020,
     tx: 0, ty: 0, tz: 0,
     // Target values for smooth interpolation
     tyaw: 0.45,
-    tpitch: 0.24,
-    tdist: 980,
+    tpitch: 0.52,
+    tdist: 1020,
     ttx: 0, tty: 0, ttz: 0,
     fov: 760,
   };
@@ -1113,19 +1113,78 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     return c;
   }
 
-  // Subtle background dust particles in 3D for spatial depth
-  const bgStars = Array.from({ length: 140 }, () => {
+  // ---------- Animated Cosmic Backdrop (Pre-rendered Nebula Clouds + 3D Twinkling Stars) ----------
+  function createNebulaSprite(c1, c2, size = 512) {
+    const c = document.createElement("canvas");
+    c.width = size; c.height = size;
+    const g = c.getContext("2d");
+    const rad = size * 0.5;
+    const grad = g.createRadialGradient(rad, rad, rad * 0.04, rad, rad, rad);
+    grad.addColorStop(0.0, c1);
+    grad.addColorStop(0.45, c2);
+    grad.addColorStop(1.0, "rgba(0, 0, 0, 0)");
+    g.fillStyle = grad;
+    g.fillRect(0, 0, size, size);
+    return c;
+  }
+
+  const nebulaClouds = [
+    { sprite: createNebulaSprite("rgba(88, 60, 185, 0.16)", "rgba(48, 35, 120, 0.06)"), bx: 0.28, by: 0.36, rx: 0.14, ry: 0.08, sp: 0.00018, ph: 0.0, sc: 1.15 },
+    { sprite: createNebulaSprite("rgba(45, 95, 195, 0.14)", "rgba(25, 50, 125, 0.05)"), bx: 0.72, by: 0.62, rx: 0.13, ry: 0.09, sp: 0.00014, ph: 2.1, sc: 1.25 },
+    { sprite: createNebulaSprite("rgba(155, 65, 175, 0.11)", "rgba(75, 30, 115, 0.04)"), bx: 0.52, by: 0.48, rx: 0.10, ry: 0.10, sp: 0.00022, ph: 4.3, sc: 1.35 },
+  ];
+
+  // 320 multi-tinted 3D parallax stars with twinkling phases
+  const STAR_COLORS = ["#ffffff", "#dce8ff", "#e6dcff", "#fff2d6", "#b8d8ff"];
+  const bgStars = Array.from({ length: 320 }, (_, idx) => {
     const theta = Math.random() * Math.PI * 2;
     const phi = Math.acos(2 * Math.random() - 1);
-    const r = 750 + Math.random() * 900;
+    const r = 820 + Math.random() * 1400;
     return {
       x: r * Math.sin(phi) * Math.cos(theta),
       y: r * Math.sin(phi) * Math.sin(theta),
       z: r * Math.cos(phi),
-      size: 0.7 + Math.random() * 1.4,
-      alpha: 0.12 + Math.random() * 0.28,
+      size: Math.random() < 0.14 ? 1.5 + Math.random() * 1.1 : 0.6 + Math.random() * 0.9,
+      baseAlpha: 0.18 + Math.random() * 0.55,
+      twinkleSpeed: 0.0012 + Math.random() * 0.0026,
+      phase: Math.random() * Math.PI * 2,
+      color: STAR_COLORS[idx % STAR_COLORS.length],
     };
   });
+
+  // Occasional subtle shooting star across the cosmic background
+  let shootingStar = null;
+  let nextShootTime = performance.now() + 3500;
+
+  // ---------- Milky Way Spiral Arms + 3D Spatial Wave Anchors ----------
+  const chapterSpiral = new Map();
+  function computeGalacticSpiral() {
+    chapterSpiral.clear();
+    const chaps = GRAPH_DATA.chapters;
+    const nonRoot = chaps.filter(c => c.id !== "00 - Sommaire");
+    const arms = 3; // 3 sweeping Milky Way spiral arms
+    chapterSpiral.set("00 - Sommaire", { x: 0, y: 0, z: 0, arm: 0, r: 0 });
+
+    nonRoot.forEach((ch, i) => {
+      const arm = i % arms;
+      const stepOnArm = Math.floor(i / arms);
+      const t = (stepOnArm + 1) / Math.ceil(nonRoot.length / arms); // 0.14 -> 1.0
+      const radius = 115 + t * 340;
+      const armOffset = (arm * Math.PI * 2) / arms;
+      const spiralTwist = t * 2.55; // Graceful logarithmic-like spiral sweep
+      const angle = armOffset + spiralTwist;
+      // Spatial wave undulation along the galactic disk (warped Milky Way wave!)
+      const waveY = Math.sin(angle * 1.8 + radius * 0.009) * 68;
+      chapterSpiral.set(ch.id, {
+        x: Math.cos(angle) * radius,
+        y: waveY,
+        z: Math.sin(angle) * radius,
+        arm,
+        r: radius,
+      });
+    });
+  }
+  computeGalacticSpiral();
 
   // ---------- Active Graph & Organic 3D Growth State ----------
   let activeNodes = [];
@@ -1205,15 +1264,16 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     for (let i = revealedCount; i < nextLimit; i++) {
       const n = growthOrder[i];
       const p = n._parent && n._parent.born ? n._parent : { x: 0, y: 0, z: 0 };
+      const sp = chapterSpiral.get(n.chapter) || { x: 0, y: 0, z: 0 };
+      // Spawn near parent, biased subtly toward the node's galactic spiral arm
       const theta = Math.random() * Math.PI * 2;
-      const phi = Math.acos(2 * Math.random() - 1);
-      const r = 18 + Math.random() * 24;
-      n.x = p.x + r * Math.sin(phi) * Math.cos(theta);
-      n.y = p.y + r * Math.sin(phi) * Math.sin(theta);
-      n.z = p.z + r * Math.cos(phi);
-      n.vx = (n.x - p.x) * 0.18;
-      n.vy = (n.y - p.y) * 0.18;
-      n.vz = (n.z - p.z) * 0.18;
+      const r = 16 + Math.random() * 26;
+      n.x = p.x * 0.78 + sp.x * 0.22 + Math.cos(theta) * r;
+      n.z = p.z * 0.78 + sp.z * 0.22 + Math.sin(theta) * r;
+      n.y = p.y * 0.78 + sp.y * 0.22 + (Math.random() - 0.5) * 20;
+      n.vx = (n.x - p.x) * 0.14;
+      n.vy = (n.y - p.y) * 0.14;
+      n.vz = (n.z - p.z) * 0.14;
       n.born = true;
     }
     revealedCount = nextLimit;
@@ -1423,19 +1483,33 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     const oct = new OctNode(minX - 20, minY - 20, minZ - 20, size);
     for (let i = 0; i < N; i++) oct.insert(bornNodes[i]);
 
-    // Pure organic 3D repulsion (NO artificial sphere anchors -> real neural-web & fan-petal shape!)
-    const repelBase = (N > 450 ? 2200 : 2700) * config.repelScale;
+    // Galactic Milky Way spiral + 3D spatial wave physics
+    const repelBase = (N > 450 ? 1950 : 2400) * config.repelScale;
     const alpha = isWarmup ? Math.max(0.38, simAlpha) : simAlpha;
 
     for (let i = 0; i < N; i++) {
       const n = bornNodes[i];
-      const rFactor = n.type === "index" ? 1.7 : n.type === "tag" ? 0.65 : 1.05;
+      const rFactor = n.type === "index" ? 1.65 : n.type === "tag" ? 0.65 : 1.0;
       oct.applyForce(n, repelBase * rFactor * alpha, 0.95);
 
-      // Very gentle centering so outer arms & petal clusters can stretch organically
-      n.vx -= n.x * 0.0014 * alpha;
-      n.vy -= n.y * 0.0014 * alpha;
-      n.vz -= n.z * 0.0014 * alpha;
+      // Gentle pull toward the chapter's Milky Way spiral arm
+      const sp = chapterSpiral.get(n.chapter);
+      if (sp) {
+        const armPull = (n.type === "index" ? 0.026 : n.type === "note" ? 0.011 : 0.005) * alpha;
+        n.vx += (sp.x - n.x) * armPull;
+        n.vz += (sp.z - n.z) * armPull;
+      }
+
+      // 3D Spatial Wave (warped Milky Way galactic plane!)
+      const rXZ = Math.sqrt(n.x * n.x + n.z * n.z);
+      const ang = Math.atan2(n.z, n.x);
+      const waveY = Math.sin(ang * 1.8 + rXZ * 0.009) * (24 + Math.min(58, rXZ * 0.14));
+      const diskPull = (n.type === "index" ? 0.045 : 0.028) * alpha;
+      n.vy += (waveY - n.y) * diskPull;
+
+      // Subtle galactic core gravity
+      n.vx -= n.x * 0.0012 * alpha;
+      n.vz -= n.z * 0.0012 * alpha;
     }
 
     for (let i = 0; i < activeEdges.length; i++) {
@@ -2005,9 +2079,20 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     ctx.globalCompositeOperation = "source-over";
     ctx.globalAlpha = 1;
 
-    // Deep obsidian-black background from video (ultra fast single fillRect)
-    ctx.fillStyle = "#050508";
+    // Deep cosmic space background with gently drifting pre-rendered nebula clouds
+    const now = performance.now();
+    ctx.fillStyle = "#04040a";
     ctx.fillRect(0, 0, W, H);
+
+    // Subtle moving nebula clouds (only 3 fast drawImage calls -> 60 FPS!)
+    const minSide = Math.max(W, H);
+    for (let i = 0; i < nebulaClouds.length; i++) {
+      const nc = nebulaClouds[i];
+      const cx = (nc.bx + Math.sin(now * nc.sp + nc.ph) * nc.rx) * W;
+      const cy = (nc.by + Math.cos(now * nc.sp * 0.8 + nc.ph) * nc.ry) * H;
+      const rad = minSide * 0.42 * nc.sc;
+      ctx.drawImage(nc.sprite, cx - rad, cy - rad, rad * 2, rad * 2);
+    }
 
     const basis = getCameraBasis();
     const rx = basis.rx, ry = basis.ry, rz = basis.rz;
@@ -2016,6 +2101,57 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     const halfW = W * 0.5, halfH = H * 0.5;
     const ctxX = cam.tx, ctxY = cam.ty, ctxZ = cam.tz;
     const cDist = cam.dist, cFov = cam.fov;
+
+    // 3D parallax twinkling starfield (subtle cosmic drift)
+    const starDrift = now * 0.00003;
+    const cosD = Math.cos(starDrift), sinD = Math.sin(starDrift);
+    for (let i = 0, len = bgStars.length; i < len; i++) {
+      const st = bgStars[i];
+      // Slow background cosmic drift
+      const wx = st.x * cosD - st.z * sinD;
+      const wz = st.x * sinD + st.z * cosD;
+      const cz = wx * fx + st.y * fy + wz * fz + cDist * 0.85;
+      if (cz < 40) continue;
+      const sc = cFov / cz;
+      const sx = halfW + (wx * rx + st.y * ry + wz * rz) * sc;
+      const sy = halfH + (wx * ux + st.y * uy + wz * uz) * sc;
+      if (sx < -4 || sx > W + 4 || sy < -4 || sy > H + 4) continue;
+
+      const twinkle = 0.62 + 0.38 * Math.sin(now * st.twinkleSpeed + st.phase);
+      ctx.globalAlpha = st.baseAlpha * twinkle;
+      ctx.fillStyle = st.color;
+      ctx.fillRect(sx, sy, st.size, st.size);
+    }
+
+    // Occasional sleek shooting star
+    if (!shootingStar && now > nextShootTime) {
+      shootingStar = {
+        x: Math.random() * W * 0.8 + W * 0.1,
+        y: Math.random() * H * 0.45 + H * 0.05,
+        vx: (Math.random() < 0.5 ? 1 : -1) * (9 + Math.random() * 5),
+        vy: 3.5 + Math.random() * 3.5,
+        life: 0,
+        maxLife: 24 + Math.random() * 14,
+      };
+      nextShootTime = now + 5000 + Math.random() * 6500;
+    }
+    if (shootingStar) {
+      const ss = shootingStar;
+      ss.x += ss.vx; ss.y += ss.vy; ss.life++;
+      const t = 1 - ss.life / ss.maxLife;
+      if (t <= 0) {
+        shootingStar = null;
+      } else {
+        ctx.globalAlpha = t * 0.65;
+        ctx.strokeStyle = "#e2dcff";
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(ss.x, ss.y);
+        ctx.lineTo(ss.x - ss.vx * 4.5, ss.y - ss.vy * 4.5);
+        ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1;
 
     // Project all born nodes in-place (zero object allocations)
     visibleNodes.length = 0;

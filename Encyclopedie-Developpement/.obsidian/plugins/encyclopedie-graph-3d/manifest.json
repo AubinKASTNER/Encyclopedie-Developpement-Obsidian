@@ -1,0 +1,9 @@
+{
+  "id": "encyclopedie-graph-3d",
+  "name": "Encyclopédie Graphe 3D",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Graphe de connaissances 3D Voie Lactée temps réel pour l'Encyclopédie du Développement.",
+  "author": "OB1",
+  "isDesktopOnly": false
+}
