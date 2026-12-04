@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[07 - Python - Listes et Slicing|← Listes et Slicing]] [[09 - Python - Maths et Matrices|Maths et Matrices →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[07 - Python - Listes et Slicing|← Listes et Slicing]] [[09 - Python - Maths et Matrices|Maths et Matrices →]]
 
 # Python — Dictionnaires et Ensembles (`dict`, `set`)
 

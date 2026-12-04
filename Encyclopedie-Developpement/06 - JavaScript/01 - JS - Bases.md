@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[02 - JS - Conditions|Conditions →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[02 - JS - Conditions|Conditions →]]
 
 # 01 - JS - Bases
 

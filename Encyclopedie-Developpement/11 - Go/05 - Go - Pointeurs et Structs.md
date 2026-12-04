@@ -12,7 +12,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[04 - Go - Slices et Maps|← Slices et Maps]] [[06 - Go - Interfaces|Interfaces →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[04 - Go - Slices et Maps|← Slices et Maps]] [[06 - Go - Interfaces|Interfaces →]]
 
 # 🐹 Go — Pointeurs, Structs et Composition
 

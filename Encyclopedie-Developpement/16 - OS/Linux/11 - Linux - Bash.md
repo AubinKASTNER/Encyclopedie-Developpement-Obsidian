@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[10 - Linux - Pare-feu et LAMP|← Pare-feu et LAMP]] [[12 - Linux - Cron|Cron →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[10 - Linux - Pare-feu et LAMP|← Pare-feu et LAMP]] [[12 - Linux - Cron|Cron →]]
 
 # 📜 Linux — Scripts Bash
 

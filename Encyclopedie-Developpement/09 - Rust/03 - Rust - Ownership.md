@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[02 - Rust - Conditions et Boucles|← Conditions et Boucles]] [[04 - Rust - Lifetimes|Lifetimes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[02 - Rust - Conditions et Boucles|← Conditions et Boucles]] [[04 - Rust - Lifetimes|Lifetimes →]]
 
 # 🦀 Rust — Ownership et Borrowing
 

@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[02 - SQL - Normalisation|← Normalisation]] [[04 - SQL - Contraintes|Contraintes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] · [[02 - SQL - Normalisation|← Normalisation]] [[04 - SQL - Contraintes|Contraintes →]]
 
 # 03 - SQL - DDL
 

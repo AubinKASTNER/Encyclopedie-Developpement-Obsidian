@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[03 - Python - Boucles|← Boucles]] [[05 - Python - Fonctions|Fonctions →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[03 - Python - Boucles|← Boucles]] [[05 - Python - Fonctions|Fonctions →]]
 
 # Python — Exceptions et Journalisation (`logging`)
 

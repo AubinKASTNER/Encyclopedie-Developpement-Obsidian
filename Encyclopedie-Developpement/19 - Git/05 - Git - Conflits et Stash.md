@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[04 - Git - Merge et Rebase|← Merge et Rebase]] [[06 - Git - GitHub|GitHub →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[04 - Git - Merge et Rebase|← Merge et Rebase]] [[06 - Git - GitHub|GitHub →]]
 
 # ⚔️ Git — Résolution de Conflits et `git stash`
 

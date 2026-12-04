@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[02 - Git - Commandes|← Commandes]] [[04 - Git - Merge et Rebase|Merge et Rebase →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[02 - Git - Commandes|← Commandes]] [[04 - Git - Merge et Rebase|Merge et Rebase →]]
 
 # 🌿 Git — Branches et Pointeur `HEAD`
 

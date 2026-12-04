@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[05 - SQL - SELECT|← SELECT]] [[07 - SQL - Agrégations|Agrégations →]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] · [[05 - SQL - SELECT|← SELECT]] [[07 - SQL - Agrégations|Agrégations →]]
 
 # 06 - SQL - Jointures
 

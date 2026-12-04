@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index XML|← Index XML]] [[02 - XML - Namespaces|Namespaces →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[00 - Index XML|← Index XML]] [[02 - XML - Namespaces|Namespaces →]]
 
 # 🏷️ XML — Syntaxe, Attributs et CDATA
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[04 - Diagrammes - Séquence|← Séquence]] [[06 - Diagrammes - États|États →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[04 - Diagrammes - Séquence|← Séquence]] [[06 - Diagrammes - États|États →]]
 
 # 🔀 Diagrammes — Diagramme d'Activité
 

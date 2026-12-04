@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[01 - YAML - Syntaxe|← Syntaxe]] [[03 - YAML - Ancres et Alias|Ancres et Alias →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[01 - YAML - Syntaxe|← Syntaxe]] [[03 - YAML - Ancres et Alias|Ancres et Alias →]]
 
 # ⚠️ YAML — Les Pièges Célèbres
 

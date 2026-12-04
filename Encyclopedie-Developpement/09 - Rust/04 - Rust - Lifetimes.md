@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[03 - Rust - Ownership|← Ownership]] [[05 - Rust - Structs et Enums|Structs et Enums →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[03 - Rust - Ownership|← Ownership]] [[05 - Rust - Structs et Enums|Structs et Enums →]]
 
 # 🦀 Rust — Slices et Lifetimes (`'a`)
 

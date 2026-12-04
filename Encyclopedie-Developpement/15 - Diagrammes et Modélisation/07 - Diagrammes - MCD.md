@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[06 - Diagrammes - États|← États]] [[08 - Diagrammes - MLD et MPD|MLD et MPD →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[06 - Diagrammes - États|← États]] [[08 - Diagrammes - MLD et MPD|MLD et MPD →]]
 
 # 🗂️ Diagrammes — Merise : Dictionnaire de Données et MCD
 

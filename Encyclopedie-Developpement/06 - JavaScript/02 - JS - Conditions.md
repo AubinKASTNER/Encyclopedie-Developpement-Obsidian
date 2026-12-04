@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[01 - JS - Bases|← Bases]] [[03 - JS - Boucles|Boucles →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[01 - JS - Bases|← Bases]] [[03 - JS - Boucles|Boucles →]]
 
 # 02 - JS - Conditions
 

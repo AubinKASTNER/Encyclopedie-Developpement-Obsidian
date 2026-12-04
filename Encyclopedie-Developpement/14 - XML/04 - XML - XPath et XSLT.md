@@ -12,7 +12,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[03 - XML - DTD et XSD|← DTD et XSD]] [[05 - XML - Parsing|Parsing →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[03 - XML - DTD et XSD|← DTD et XSD]] [[05 - XML - Parsing|Parsing →]]
 
 # 🔍 XML — Interrogation (XPath) et Transformation (XSLT)
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[09 - JS - ES6+|← ES6+]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[09 - JS - ES6+|← ES6+]]
 
 # 10 - JS - Async et Fetch
 

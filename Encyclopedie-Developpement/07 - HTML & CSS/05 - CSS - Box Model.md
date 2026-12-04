@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[04 - CSS - Sélecteurs|← Sélecteurs]] [[06 - CSS - Flexbox et Grid|Flexbox et Grid →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[04 - CSS - Sélecteurs|← Sélecteurs]] [[06 - CSS - Flexbox et Grid|Flexbox et Grid →]]
 
 # 05 - CSS - Box Model
 

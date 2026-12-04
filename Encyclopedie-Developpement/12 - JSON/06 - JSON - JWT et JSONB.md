@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[05 - JSON - JSON Schema|← JSON Schema]] [[00 - Index YAML|YAML →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[05 - JSON - JSON Schema|← JSON Schema]] [[00 - Index YAML|YAML →]]
 
 # 🔐 JSON — JWT et Stockage BDD (JSONB)
 

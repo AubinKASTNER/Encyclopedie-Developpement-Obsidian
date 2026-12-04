@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[06 - Apache - Rewrite|← Rewrite]] [[08 - Apache - Reverse Proxy|Reverse Proxy →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[06 - Apache - Rewrite|← Rewrite]] [[08 - Apache - Reverse Proxy|Reverse Proxy →]]
 
 # 🔒 Apache — HTTPS (SSL/TLS) et Sécurité
 

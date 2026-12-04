@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[11 - Linux - Bash|← Bash]] [[00 - Index Linux|Index Linux →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[11 - Linux - Bash|← Bash]] [[00 - Index Linux|Index Linux →]]
 
 # ⏰ Linux — Automatisation (`Cron`) et Sauvegarde MariaDB
 

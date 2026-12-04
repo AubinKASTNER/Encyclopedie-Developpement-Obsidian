@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[09 - Linux - Réseau et SSH|← Réseau et SSH]] [[11 - Linux - Bash|Bash →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[09 - Linux - Réseau et SSH|← Réseau et SSH]] [[11 - Linux - Bash|Bash →]]
 
 # 🛡️ Linux — Pare-feu (`ufw`) et Déploiement LAMP
 

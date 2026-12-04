@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[07 - TS - Async et Fetch|← Async et Fetch]] [[09 - TS - Prisma|Prisma →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[07 - TS - Async et Fetch|← Async et Fetch]] [[09 - TS - Prisma|Prisma →]]
 
 # 🔷 TS — API REST Backend avec Node.js, Express et Zod
 

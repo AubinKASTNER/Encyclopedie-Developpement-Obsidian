@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[04 - PHP - Sessions|← Sessions]] [[06 - PHP - PDO|PDO →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[04 - PHP - Sessions|← Sessions]] [[06 - PHP - PDO|PDO →]]
 
 # PHP — Authentification et Hachage de Mots de Passe
 

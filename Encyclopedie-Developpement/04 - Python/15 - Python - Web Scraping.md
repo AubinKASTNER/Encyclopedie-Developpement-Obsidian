@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[14 - Python - SQLite|← SQLite]] [[16 - Python - PySide6|PySide6 →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[14 - Python - SQLite|← SQLite]] [[16 - Python - PySide6|PySide6 →]]
 
 # Python — Web Scraping (`requests` & `BeautifulSoup`)
 

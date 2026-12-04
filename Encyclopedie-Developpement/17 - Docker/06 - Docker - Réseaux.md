@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[05 - Docker - Volumes|← Volumes]] [[07 - Docker - Compose|Compose →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[05 - Docker - Volumes|← Volumes]] [[07 - Docker - Compose|Compose →]]
 
 # 🌐 Docker — Réseaux et DNS Interne
 

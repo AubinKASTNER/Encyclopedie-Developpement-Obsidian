@@ -11,7 +11,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[01 - Python - Bases|← Bases]] [[03 - Python - Boucles|Boucles →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[01 - Python - Bases|← Bases]] [[03 - Python - Boucles|Boucles →]]
 
 # Python — Conditions et `match / case`
 

@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[04 - TS - Classes|← Classes]] [[06 - TS - Narrowing|Narrowing →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[04 - TS - Classes|← Classes]] [[06 - TS - Narrowing|Narrowing →]]
 
 # 🔷 TS — Génériques et Types Utilitaires
 

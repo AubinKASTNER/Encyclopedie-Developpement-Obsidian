@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[10 - Go - Goroutines|← Goroutines]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[10 - Go - Goroutines|← Goroutines]]
 
 # 🐹 Go — Tests, Benchmarks et Détecteur `-race`
 

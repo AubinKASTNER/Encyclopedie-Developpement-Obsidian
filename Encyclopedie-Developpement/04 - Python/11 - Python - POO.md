@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[10 - Python - Graphes|← Graphes]] [[12 - Python - Fichiers et JSON|Fichiers et JSON →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[10 - Python - Graphes|← Graphes]] [[12 - Python - Fichiers et JSON|Fichiers et JSON →]]
 
 # Python — Programmation Orientée Objet (POO)
 

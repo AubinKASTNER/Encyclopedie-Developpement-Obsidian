@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[05 - CSS - Box Model|← Box Model]] [[07 - CSS - Responsive|Responsive →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[05 - CSS - Box Model|← Box Model]] [[07 - CSS - Responsive|Responsive →]]
 
 # 06 - CSS - Flexbox et Grid
 

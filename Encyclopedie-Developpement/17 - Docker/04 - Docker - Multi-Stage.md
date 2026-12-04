@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[03 - Docker - Dockerfile|← Dockerfile]] [[05 - Docker - Volumes|Volumes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[03 - Docker - Dockerfile|← Dockerfile]] [[05 - Docker - Volumes|Volumes →]]
 
 # 🏗️ Docker — Builds Multi-Étapes (*Multi-Stage Builds*)
 

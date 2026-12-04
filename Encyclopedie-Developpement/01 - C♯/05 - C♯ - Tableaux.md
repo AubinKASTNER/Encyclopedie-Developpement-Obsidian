@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[04 - C♯ - Boucles|← Boucles]] [[06 - C♯ - Listes|Listes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[04 - C♯ - Boucles|← Boucles]] [[06 - C♯ - Listes|Listes →]]
 
 # C# — Tableaux statiques (1D et 2D)
 

@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[15 - Python - Web Scraping|← Web Scraping]] [[17 - Python - Tests|Tests →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[15 - Python - Web Scraping|← Web Scraping]] [[17 - Python - Tests|Tests →]]
 
 # Python — Interfaces Graphiques Desktop (`PySide6`)
 

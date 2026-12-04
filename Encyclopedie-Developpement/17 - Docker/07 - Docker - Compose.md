@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[06 - Docker - Réseaux|← Réseaux]] [[08 - Docker - Sécurité|Sécurité →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[06 - Docker - Réseaux|← Réseaux]] [[08 - Docker - Sécurité|Sécurité →]]
 
 # 🎼 Docker — Docker Compose (`compose.yaml`)
 

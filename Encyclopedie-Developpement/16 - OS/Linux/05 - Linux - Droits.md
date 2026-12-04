@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[04 - Linux - Utilisateurs|← Utilisateurs]] [[06 - Linux - Flux et Pipes|Flux et Pipes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[04 - Linux - Utilisateurs|← Utilisateurs]] [[06 - Linux - Flux et Pipes|Flux et Pipes →]]
 
 # 🔐 Linux — Droits, Permissions (`chmod`, `chown`, `umask`, ACL)
 

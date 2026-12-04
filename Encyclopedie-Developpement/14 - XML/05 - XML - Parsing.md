@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[04 - XML - XPath et XSLT|← XPath et XSLT]] [[06 - XML - Sécurité XXE|Sécurité XXE →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[04 - XML - XPath et XSLT|← XPath et XSLT]] [[06 - XML - Sécurité XXE|Sécurité XXE →]]
 
 # ⚙️ XML — Parsing (DOM, SAX, StAX) et Formats (SVG, SOAP)
 

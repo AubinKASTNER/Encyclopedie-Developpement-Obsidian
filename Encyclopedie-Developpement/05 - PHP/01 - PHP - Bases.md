@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[02 - PHP - Fonctions|Fonctions →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[02 - PHP - Fonctions|Fonctions →]]
 
 # PHP — Bases, Conditions et Boucles
 

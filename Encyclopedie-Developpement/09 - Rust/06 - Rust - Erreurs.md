@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[05 - Rust - Structs et Enums|← Structs et Enums]] [[07 - Rust - Traits et Génériques|Traits et Génériques →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[05 - Rust - Structs et Enums|← Structs et Enums]] [[07 - Rust - Traits et Génériques|Traits et Génériques →]]
 
 # 🦀 Rust — Gestion d'Erreurs (`Option` et `Result`)
 

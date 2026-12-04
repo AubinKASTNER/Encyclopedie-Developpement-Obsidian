@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[05 - Git - Conflits et Stash|← Conflits et Stash]] [[07 - Git - Workflows|Workflows →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[05 - Git - Conflits et Stash|← Conflits et Stash]] [[07 - Git - Workflows|Workflows →]]
 
 # ☁️ Git — Dépôts Distants (`remote`), SSH et GitHub
 

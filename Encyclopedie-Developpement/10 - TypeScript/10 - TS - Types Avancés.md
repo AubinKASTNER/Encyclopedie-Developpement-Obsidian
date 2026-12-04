@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[09 - TS - Prisma|← Prisma]] [[11 - TS - Tests|Tests →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[09 - TS - Prisma|← Prisma]] [[11 - TS - Tests|Tests →]]
 
 # 🔷 TS — Types Avancés et Unions Discriminées
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[04 - JSON - API REST|← API REST]] [[06 - JSON - JWT et JSONB|JWT et JSONB →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[04 - JSON - API REST|← API REST]] [[06 - JSON - JWT et JSONB|JWT et JSONB →]]
 
 # 📐 JSON — JSON Schema, JSON-LD, NDJSON et JSONPath
 

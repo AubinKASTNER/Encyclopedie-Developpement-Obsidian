@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[03 - Linux - Recherche et Archives|← Recherche et Archives]] [[05 - Linux - Droits|Droits →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[03 - Linux - Recherche et Archives|← Recherche et Archives]] [[05 - Linux - Droits|Droits →]]
 
 # 👥 Linux — Utilisateurs, Groupes et `sudo`
 

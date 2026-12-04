@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[08 - Diagrammes - MLD et MPD|← MLD et MPD]] [[10 - Diagrammes - Architecture|Architecture →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[08 - Diagrammes - MLD et MPD|← MLD et MPD]] [[10 - Diagrammes - Architecture|Architecture →]]
 
 # 📅 Diagrammes — Gestion de Projet (Gantt et PERT / MPM)
 

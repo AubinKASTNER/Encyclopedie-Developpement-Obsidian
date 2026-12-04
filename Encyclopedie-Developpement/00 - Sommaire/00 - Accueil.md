@@ -14,12 +14,12 @@ tags:
 
 # Encyclopédie du Développement — BTS SIO SLAM & Au-delà
 
-> [!nav] Accès rapide — 215 notes (194 fiches atomiques) · 19 chapitres
+> [!nav] Accès rapide — 214 notes (194 fiches atomiques) · 19 chapitres
 > **Langages BTS :** [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]]
 >
 > **Langages, Formats & Infra :** [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] · [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] · [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 >
-> **Accès directs :** [[00 - Index par Catégorie|Comparatif par Catégorie]] [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
+> **Accès directs :** [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
 
 ---
 
@@ -298,7 +298,7 @@ tags:
 
 ## Menu par Catégorie
 
-*Tu cherches un concept précis quel que soit le langage ? Déroule un thème ou ouvre le [[00 - Index par Catégorie|comparatif complet inter-langages]].*
+*Tu cherches un concept précis quel que soit le langage ? Déroule un thème ci-dessous.*
 
 > [!abstract]- Connexion Base de Données & Persistance
 > - [[06 - PHP - PDO|PHP — PDO & mysqli]]

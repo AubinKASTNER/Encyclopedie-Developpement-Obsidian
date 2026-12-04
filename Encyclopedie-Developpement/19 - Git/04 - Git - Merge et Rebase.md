@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[03 - Git - Branches|← Branches]] [[05 - Git - Conflits et Stash|Conflits et Stash →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[03 - Git - Branches|← Branches]] [[05 - Git - Conflits et Stash|Conflits et Stash →]]
 
 # 🔀 Git — Fusion (`Merge`) et `Rebase`
 

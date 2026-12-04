@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[05 - PHP - Authentification|← Authentification]] [[07 - PHP - POO|POO →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[05 - PHP - Authentification|← Authentification]] [[07 - PHP - POO|POO →]]
 
 # PHP — Connexion Base de Données (`PDO` et `mysqli`)
 

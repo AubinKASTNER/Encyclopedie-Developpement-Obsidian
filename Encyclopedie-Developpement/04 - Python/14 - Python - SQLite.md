@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[13 - Python - Dates et SMTP|← Dates et SMTP]] [[15 - Python - Web Scraping|Web Scraping →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[13 - Python - Dates et SMTP|← Dates et SMTP]] [[15 - Python - Web Scraping|Web Scraping →]]
 
 # Python — Base de Données Locale (`sqlite3`)
 

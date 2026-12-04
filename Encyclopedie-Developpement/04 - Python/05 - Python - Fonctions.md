@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[04 - Python - Exceptions|← Exceptions]] [[06 - Python - Lambdas|Lambdas →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[04 - Python - Exceptions|← Exceptions]] [[06 - Python - Lambdas|Lambdas →]]
 
 # Python — Fonctions, Récursivité et Type Hints
 

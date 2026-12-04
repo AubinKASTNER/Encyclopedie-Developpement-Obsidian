@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[05 - Linux - Droits|← Droits]] [[07 - Linux - Processus|Processus →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[05 - Linux - Droits|← Droits]] [[07 - Linux - Processus|Processus →]]
 
 # 🔀 Linux — Flux Standard, Redirections et Pipes
 

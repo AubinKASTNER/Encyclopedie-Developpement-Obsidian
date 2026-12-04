@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[12 - PHP - PHPUnit|← PHPUnit]] [[14 - PHP - Symfony|Symfony →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[12 - PHP - PHPUnit|← PHPUnit]] [[14 - PHP - Symfony|Symfony →]]
 
 # PHP — Documentation (`PHPDoc`/`Doxygen`) et CI/CD
 

@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[03 - JSON - Sérialisation|← Sérialisation]] [[05 - JSON - JSON Schema|JSON Schema →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[03 - JSON - Sérialisation|← Sérialisation]] [[05 - JSON - JSON Schema|JSON Schema →]]
 
 # 🔌 JSON — Concevoir une API REST
 

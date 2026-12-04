@@ -11,7 +11,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[08 - C++ - STL|← STL]] [[10 - C++ - Classes|Classes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] · [[08 - C++ - STL|← STL]] [[10 - C++ - Classes|Classes →]]
 
 # C++ — Fichiers (`<fstream>`)
 

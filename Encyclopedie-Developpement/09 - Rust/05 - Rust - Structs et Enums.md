@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[04 - Rust - Lifetimes|← Lifetimes]] [[06 - Rust - Erreurs|Erreurs →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[04 - Rust - Lifetimes|← Lifetimes]] [[06 - Rust - Erreurs|Erreurs →]]
 
 # 🦀 Rust — Structs, Enums et Pattern Matching
 

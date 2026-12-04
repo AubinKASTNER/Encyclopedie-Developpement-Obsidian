@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[04 - YAML - Cas Réels|← Cas Réels]] [[06 - YAML - Parsing et Sécurité|Parsing et Sécurité →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[04 - YAML - Cas Réels|← Cas Réels]] [[06 - YAML - Parsing et Sécurité|Parsing et Sécurité →]]
 
 # 🚀 YAML — DevOps (Kubernetes, OpenAPI, Ansible et Linting)
 

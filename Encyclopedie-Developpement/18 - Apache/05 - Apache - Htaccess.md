@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[04 - Apache - PHP-FPM|← PHP-FPM]] [[06 - Apache - Rewrite|Rewrite →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[04 - Apache - PHP-FPM|← PHP-FPM]] [[06 - Apache - Rewrite|Rewrite →]]
 
 # ⚙️ Apache — Fichier `.htaccess` et Protection Locale
 

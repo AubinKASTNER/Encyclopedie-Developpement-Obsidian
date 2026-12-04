@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[01 - TS - Bases|← Bases]] [[03 - TS - Interfaces et Types|Interfaces et Types →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[01 - TS - Bases|← Bases]] [[03 - TS - Interfaces et Types|Interfaces et Types →]]
 
 # 🔷 TS — Typage Statique, Types Spéciaux et Unions
 

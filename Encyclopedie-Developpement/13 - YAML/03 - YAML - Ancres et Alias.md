@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[02 - YAML - Pièges|← Pièges]] [[04 - YAML - Cas Réels|Cas Réels →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[02 - YAML - Pièges|← Pièges]] [[04 - YAML - Cas Réels|Cas Réels →]]
 
 # 🔗 YAML — Ancres, Alias, Fusion et Multi-Documents
 

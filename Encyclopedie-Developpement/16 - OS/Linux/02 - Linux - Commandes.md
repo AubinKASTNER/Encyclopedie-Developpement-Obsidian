@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[01 - Linux - Noyau et FHS|← Noyau et FHS]] [[03 - Linux - Recherche et Archives|Recherche et Archives →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[01 - Linux - Noyau et FHS|← Noyau et FHS]] [[03 - Linux - Recherche et Archives|Recherche et Archives →]]
 
 # ⌨️ Linux — Commandes Utiles et Manipulation de Fichiers
 

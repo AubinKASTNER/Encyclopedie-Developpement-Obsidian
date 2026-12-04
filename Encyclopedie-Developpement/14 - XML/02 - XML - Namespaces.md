@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[01 - XML - Syntaxe|← Syntaxe]] [[03 - XML - DTD et XSD|DTD et XSD →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[01 - XML - Syntaxe|← Syntaxe]] [[03 - XML - DTD et XSD|DTD et XSD →]]
 
 # 🌐 XML — Namespaces et Fichiers BTS
 

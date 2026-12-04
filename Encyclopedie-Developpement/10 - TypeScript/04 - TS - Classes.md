@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[03 - TS - Interfaces et Types|← Interfaces et Types]] [[05 - TS - Génériques|Génériques →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[03 - TS - Interfaces et Types|← Interfaces et Types]] [[05 - TS - Génériques|Génériques →]]
 
 # 🔷 TS — Classes et POO
 

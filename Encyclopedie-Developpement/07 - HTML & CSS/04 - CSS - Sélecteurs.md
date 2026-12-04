@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[03 - HTML - Formulaires|← Formulaires]] [[05 - CSS - Box Model|Box Model →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[03 - HTML - Formulaires|← Formulaires]] [[05 - CSS - Box Model|Box Model →]]
 
 # 04 - CSS - Sélecteurs
 

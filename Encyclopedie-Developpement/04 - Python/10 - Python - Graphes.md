@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[09 - Python - Maths et Matrices|← Maths et Matrices]] [[11 - Python - POO|POO →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[09 - Python - Maths et Matrices|← Maths et Matrices]] [[11 - Python - POO|POO →]]
 
 # Python — Graphes et Algorithmes de Parcours
 

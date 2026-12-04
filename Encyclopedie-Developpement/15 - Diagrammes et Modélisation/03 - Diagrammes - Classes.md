@@ -20,7 +20,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[02 - Diagrammes - Use Case|← Use Case]] [[04 - Diagrammes - Séquence|Séquence →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[02 - Diagrammes - Use Case|← Use Case]] [[04 - Diagrammes - Séquence|Séquence →]]
 
 # 🧱 Diagrammes — Diagramme de Classes UML
 

@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[07 - Diagrammes - MCD|← MCD]] [[09 - Diagrammes - Gantt et PERT|Gantt et PERT →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[07 - Diagrammes - MCD|← MCD]] [[09 - Diagrammes - Gantt et PERT|Gantt et PERT →]]
 
 # 🗄️ Diagrammes — Merise : MLD, MPD et Normalisation
 

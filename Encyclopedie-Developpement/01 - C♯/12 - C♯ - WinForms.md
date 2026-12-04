@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[11 - C♯ - DLL|← DLL]] [[13 - C♯ - ADO.NET|ADO.NET →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[11 - C♯ - DLL|← DLL]] [[13 - C♯ - ADO.NET|ADO.NET →]]
 
 # C# — WinForms et Événements
 

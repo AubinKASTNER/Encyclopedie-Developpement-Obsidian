@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[02 - C++ - Entrées-Sorties|← Entrées-Sorties]] [[04 - C++ - Boucles|Boucles →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] · [[02 - C++ - Entrées-Sorties|← Entrées-Sorties]] [[04 - C++ - Boucles|Boucles →]]
 
 # C++ — Conditions
 

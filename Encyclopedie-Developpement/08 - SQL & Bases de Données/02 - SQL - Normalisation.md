@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[01 - SQL - Modélisation|← Modélisation]] [[03 - SQL - DDL|DDL →]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] · [[01 - SQL - Modélisation|← Modélisation]] [[03 - SQL - DDL|DDL →]]
 
 # 02 - SQL - Normalisation
 

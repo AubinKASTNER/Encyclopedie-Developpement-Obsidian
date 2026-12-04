@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[05 - Apache - Htaccess|← Htaccess]] [[07 - Apache - HTTPS|HTTPS →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[05 - Apache - Htaccess|← Htaccess]] [[07 - Apache - HTTPS|HTTPS →]]
 
 # 🔀 Apache — Réécriture d'URL (`mod_rewrite`)
 

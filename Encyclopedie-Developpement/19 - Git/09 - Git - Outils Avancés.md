@@ -13,7 +13,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[08 - Git - Annuler|← Annuler]] [[00 - Index Git|Index Git →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[08 - Git - Annuler|← Annuler]] [[00 - Index Git|Index Git →]]
 
 # 🛠️ Git — Outils Avancés (`cherry-pick`, `rebase -i`, `bisect`, Hooks)
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[03 - Apache - VirtualHosts|← VirtualHosts]] [[05 - Apache - Htaccess|Htaccess →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[03 - Apache - VirtualHosts|← VirtualHosts]] [[05 - Apache - Htaccess|Htaccess →]]
 
 # ⚡ Apache — Exécuter PHP : `mod_php` vs `PHP-FPM`
 

@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[05 - Go - Pointeurs et Structs|← Pointeurs et Structs]] [[07 - Go - Génériques|Génériques →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[05 - Go - Pointeurs et Structs|← Pointeurs et Structs]] [[07 - Go - Génériques|Génériques →]]
 
 # 🐹 Go — Interfaces Implicites et `any`
 

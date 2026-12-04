@@ -11,7 +11,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[12 - Python - Fichiers et JSON|← Fichiers et JSON]] [[14 - Python - SQLite|SQLite →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[12 - Python - Fichiers et JSON|← Fichiers et JSON]] [[14 - Python - SQLite|SQLite →]]
 
 # Python — Dates (`datetime`) et E-mails SMTP
 

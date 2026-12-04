@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[07 - Linux - Processus|← Processus]] [[09 - Linux - Réseau et SSH|Réseau et SSH →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[07 - Linux - Processus|← Processus]] [[09 - Linux - Réseau et SSH|Réseau et SSH →]]
 
 # 🔧 Linux — Services Système avec `systemd`
 

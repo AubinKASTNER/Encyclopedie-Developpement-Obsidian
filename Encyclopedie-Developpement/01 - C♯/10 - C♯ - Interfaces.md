@@ -12,7 +12,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[09 - C♯ - Héritage|← Héritage]] [[11 - C♯ - DLL|DLL →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[09 - C♯ - Héritage|← Héritage]] [[11 - C♯ - DLL|DLL →]]
 
 # C# — Classes abstraites et Interfaces
 

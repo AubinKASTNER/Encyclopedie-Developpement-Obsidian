@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[08 - PHP - Namespaces|← Namespaces]] [[10 - PHP - Routage|Routage →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[08 - PHP - Namespaces|← Namespaces]] [[10 - PHP - Routage|Routage →]]
 
 # PHP — Architecture MVC et `.htaccess`
 

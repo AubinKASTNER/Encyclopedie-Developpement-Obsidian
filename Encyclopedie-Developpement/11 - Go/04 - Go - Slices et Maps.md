@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[03 - Go - Fonctions|← Fonctions]] [[05 - Go - Pointeurs et Structs|Pointeurs et Structs →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[03 - Go - Fonctions|← Fonctions]] [[05 - Go - Pointeurs et Structs|Pointeurs et Structs →]]
 
 # 🐹 Go — Tableaux, Slices et Maps
 

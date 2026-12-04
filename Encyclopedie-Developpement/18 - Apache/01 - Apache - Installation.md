@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Apache|← Index Apache]] [[02 - Apache - Arborescence|Arborescence →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[00 - Index Apache|← Index Apache]] [[02 - Apache - Arborescence|Arborescence →]]
 
 # 🌐 Apache — Fonctionnement et Installation
 

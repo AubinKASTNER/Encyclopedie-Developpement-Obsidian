@@ -12,7 +12,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[01 - Rust - Bases|← Bases]] [[03 - Rust - Ownership|Ownership →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[01 - Rust - Bases|← Bases]] [[03 - Rust - Ownership|Ownership →]]
 
 # 🦀 Rust — Conditions, Boucles et Fonctions
 

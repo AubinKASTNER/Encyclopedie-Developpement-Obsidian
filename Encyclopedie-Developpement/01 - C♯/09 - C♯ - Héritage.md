@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[08 - C♯ - Classes|← Classes]] [[10 - C♯ - Interfaces|Interfaces →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[08 - C♯ - Classes|← Classes]] [[10 - C♯ - Interfaces|Interfaces →]]
 
 # C# — Héritage et Polymorphisme
 

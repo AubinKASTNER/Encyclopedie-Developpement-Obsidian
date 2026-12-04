@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[02 - Docker - Commandes|← Commandes]] [[04 - Docker - Multi-Stage|Multi-Stage →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[02 - Docker - Commandes|← Commandes]] [[04 - Docker - Multi-Stage|Multi-Stage →]]
 
 # 📄 Docker — `Dockerfile`, Couches et Cache de Build
 

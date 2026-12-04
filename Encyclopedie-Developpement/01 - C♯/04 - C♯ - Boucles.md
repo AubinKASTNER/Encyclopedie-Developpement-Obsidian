@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[03 - C♯ - Conditions|← Conditions]] [[05 - C♯ - Tableaux|Tableaux →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[03 - C♯ - Conditions|← Conditions]] [[05 - C♯ - Tableaux|Tableaux →]]
 
 # C# — Boucles (`for`, `foreach`, `while`, `do...while`)
 

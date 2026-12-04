@@ -19,7 +19,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Linux|← Index Linux]] [[02 - Linux - Commandes|Commandes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[00 - Index Linux|← Index Linux]] [[02 - Linux - Commandes|Commandes →]]
 
 # 🧠 Linux — Fonctionnement, Noyau, Shell et Arborescence FHS
 

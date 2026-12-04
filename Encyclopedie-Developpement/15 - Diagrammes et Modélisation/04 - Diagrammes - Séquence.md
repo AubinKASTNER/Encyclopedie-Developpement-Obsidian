@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[03 - Diagrammes - Classes|← Classes]] [[05 - Diagrammes - Activité|Activité →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[03 - Diagrammes - Classes|← Classes]] [[05 - Diagrammes - Activité|Activité →]]
 
 # ⏱️ Diagrammes — Diagramme de Séquence
 

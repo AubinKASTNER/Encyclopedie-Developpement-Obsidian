@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[02 - Linux - Commandes|← Commandes]] [[04 - Linux - Utilisateurs|Utilisateurs →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[02 - Linux - Commandes|← Commandes]] [[04 - Linux - Utilisateurs|Utilisateurs →]]
 
 # 🔍 Linux — Recherche, Archives et Éditeurs
 

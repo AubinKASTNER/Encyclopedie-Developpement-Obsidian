@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[06 - Git - GitHub|← GitHub]] [[08 - Git - Annuler|Annuler →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[06 - Git - GitHub|← GitHub]] [[08 - Git - Annuler|Annuler →]]
 
 # 🔄 Git — Pull Requests, Workflows et Tags (SemVer)
 

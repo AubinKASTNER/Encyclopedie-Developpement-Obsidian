@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[06 - TS - Narrowing|← Narrowing]] [[08 - TS - Express et Zod|Express et Zod →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[06 - TS - Narrowing|← Narrowing]] [[08 - TS - Express et Zod|Express et Zod →]]
 
 # 🔷 TS — Asynchrone, `Promise<T>` et Fetch Typé
 

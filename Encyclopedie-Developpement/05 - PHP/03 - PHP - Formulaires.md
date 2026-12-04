@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[02 - PHP - Fonctions|← Fonctions]] [[04 - PHP - Sessions|Sessions →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[02 - PHP - Fonctions|← Fonctions]] [[04 - PHP - Sessions|Sessions →]]
 
 # PHP — Formulaires, Superglobales et Upload (`$_FILES`)
 

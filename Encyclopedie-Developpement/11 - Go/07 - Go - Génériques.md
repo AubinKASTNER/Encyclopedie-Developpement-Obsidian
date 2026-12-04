@@ -11,7 +11,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[06 - Go - Interfaces|← Interfaces]] [[08 - Go - Base de Données|Base de Données →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[06 - Go - Interfaces|← Interfaces]] [[08 - Go - Base de Données|Base de Données →]]
 
 # 🐹 Go — Génériques et Architecture par Packages
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[01 - Git - Concepts|← Concepts]] [[03 - Git - Branches|Branches →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[01 - Git - Concepts|← Concepts]] [[03 - Git - Branches|Branches →]]
 
 # ⌨️ Git — Commandes de Base, `.gitignore` et Commits
 

@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[06 - JS - Événements|← Événements]] [[08 - JS - Timers et Storage|Timers et Storage →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[06 - JS - Événements|← Événements]] [[08 - JS - Timers et Storage|Timers et Storage →]]
 
 # 07 - JS - UI et Modales
 

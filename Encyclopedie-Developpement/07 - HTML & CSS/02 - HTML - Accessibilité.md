@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[01 - HTML - Sémantique|← Sémantique]] [[03 - HTML - Formulaires|Formulaires →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[01 - HTML - Sémantique|← Sémantique]] [[03 - HTML - Formulaires|Formulaires →]]
 
 # 02 - HTML - Accessibilité
 

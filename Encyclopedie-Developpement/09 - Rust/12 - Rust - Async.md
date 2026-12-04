@@ -14,7 +14,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[11 - Rust - Concurrence|← Concurrence]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[11 - Rust - Concurrence|← Concurrence]]
 
 # 🦀 Rust — Asynchrone (Tokio) et Concepts Avancés
 

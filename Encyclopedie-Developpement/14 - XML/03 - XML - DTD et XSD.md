@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[02 - XML - Namespaces|← Namespaces]] [[04 - XML - XPath et XSLT|XPath et XSLT →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[02 - XML - Namespaces|← Namespaces]] [[04 - XML - XPath et XSLT|XPath et XSLT →]]
 
 # 📐 XML — Validation (DTD et XSD)
 

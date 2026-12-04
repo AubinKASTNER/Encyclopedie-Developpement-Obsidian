@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[05 - TS - Génériques|← Génériques]] [[07 - TS - Async et Fetch|Async et Fetch →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[05 - TS - Génériques|← Génériques]] [[07 - TS - Async et Fetch|Async et Fetch →]]
 
 # 🔷 TS — Type Narrowing et `satisfies`
 

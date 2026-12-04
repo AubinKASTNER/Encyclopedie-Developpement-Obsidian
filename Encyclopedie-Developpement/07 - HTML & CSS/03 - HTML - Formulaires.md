@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[02 - HTML - Accessibilité|← Accessibilité]] [[04 - CSS - Sélecteurs|Sélecteurs →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[02 - HTML - Accessibilité|← Accessibilité]] [[04 - CSS - Sélecteurs|Sélecteurs →]]
 
 # 03 - HTML - Formulaires
 

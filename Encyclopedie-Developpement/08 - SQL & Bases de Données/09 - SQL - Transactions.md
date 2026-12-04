@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[08 - SQL - DML|← DML]] [[10 - SQL - Sécurité|Sécurité →]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] · [[08 - SQL - DML|← DML]] [[10 - SQL - Sécurité|Sécurité →]]
 
 # 09 - SQL - Transactions
 

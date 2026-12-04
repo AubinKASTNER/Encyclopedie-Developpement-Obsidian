@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[09 - Diagrammes - Gantt et PERT|← Gantt et PERT]] [[00 - Index Linux|Linux →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[09 - Diagrammes - Gantt et PERT|← Gantt et PERT]] [[00 - Index Linux|Linux →]]
 
 # 🏗️ Diagrammes — Architecture et Déploiement
 

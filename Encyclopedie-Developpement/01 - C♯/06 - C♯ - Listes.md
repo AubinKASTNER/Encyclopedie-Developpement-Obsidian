@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[05 - C♯ - Tableaux|← Tableaux]] [[07 - C♯ - LINQ|LINQ →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[05 - C♯ - Tableaux|← Tableaux]] [[07 - C♯ - LINQ|LINQ →]]
 
 # C# — Collections génériques (`List<T>`, `Dictionary`, `HashSet`)
 

@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[09 - Go - HTTP et REST|← HTTP et REST]] [[11 - Go - Tests|Tests →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[09 - Go - HTTP et REST|← HTTP et REST]] [[11 - Go - Tests|Tests →]]
 
 # 🐹 Go — Concurrence : Goroutines, Channels et Context
 

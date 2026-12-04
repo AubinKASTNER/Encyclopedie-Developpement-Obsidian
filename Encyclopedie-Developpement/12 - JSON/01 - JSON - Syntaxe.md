@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index JSON|← Index JSON]] [[02 - JSON - Outils|Outils →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[00 - Index JSON|← Index JSON]] [[02 - JSON - Outils|Outils →]]
 
 # 🧾 JSON — Syntaxe et Types
 

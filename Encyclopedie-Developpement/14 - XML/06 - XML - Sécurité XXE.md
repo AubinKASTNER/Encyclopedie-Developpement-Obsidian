@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] [[00 - Index par Catégorie|Catégories]] · [[05 - XML - Parsing|← Parsing]] [[00 - Index Diagrammes|Diagrammes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index XML|Index XML]] · [[05 - XML - Parsing|← Parsing]] [[00 - Index Diagrammes|Diagrammes →]]
 
 # 🛡️ XML — Sécurité et Faille XXE
 

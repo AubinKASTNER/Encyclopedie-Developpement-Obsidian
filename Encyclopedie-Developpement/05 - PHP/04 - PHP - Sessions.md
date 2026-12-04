@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[03 - PHP - Formulaires|← Formulaires]] [[05 - PHP - Authentification|Authentification →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[03 - PHP - Formulaires|← Formulaires]] [[05 - PHP - Authentification|Authentification →]]
 
 # PHP — Sessions et Cookies HTTP
 

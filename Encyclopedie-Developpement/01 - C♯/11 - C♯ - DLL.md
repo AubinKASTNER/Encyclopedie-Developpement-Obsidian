@@ -23,7 +23,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[10 - C♯ - Interfaces|← Interfaces]] [[12 - C♯ - WinForms|WinForms →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[10 - C♯ - Interfaces|← Interfaces]] [[12 - C♯ - WinForms|WinForms →]]
 
 # C# — Bibliothèques DLL et Interopérabilité VB.NET
 

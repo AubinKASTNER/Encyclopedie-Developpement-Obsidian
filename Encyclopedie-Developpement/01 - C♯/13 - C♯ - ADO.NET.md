@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[12 - C♯ - WinForms|← WinForms]] [[14 - C♯ - Dates|Dates →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[12 - C♯ - WinForms|← WinForms]] [[14 - C♯ - Dates|Dates →]]
 
 # C# — Connexion Base de Données (ADO.NET)
 

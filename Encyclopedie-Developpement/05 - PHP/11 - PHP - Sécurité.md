@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[10 - PHP - Routage|← Routage]] [[12 - PHP - PHPUnit|PHPUnit →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[10 - PHP - Routage|← Routage]] [[12 - PHP - PHPUnit|PHPUnit →]]
 
 # PHP — Sécurité Web (XSS, CSRF, Injection SQL, RBAC)
 

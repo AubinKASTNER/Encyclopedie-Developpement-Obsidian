@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[08 - Docker - Sécurité|← Sécurité]] [[00 - Index Docker|Index Docker →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[08 - Docker - Sécurité|← Sécurité]] [[00 - Index Docker|Index Docker →]]
 
 # 🔧 Docker — Résilience, Ressources et Débogage
 

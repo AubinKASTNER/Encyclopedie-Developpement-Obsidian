@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[14 - C♯ - Dates|← Dates]] [[16 - C♯ - Fichiers|Fichiers →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[14 - C♯ - Dates|← Dates]] [[16 - C♯ - Fichiers|Fichiers →]]
 
 # C# — Gestion des Exceptions (`try / catch / finally`)
 

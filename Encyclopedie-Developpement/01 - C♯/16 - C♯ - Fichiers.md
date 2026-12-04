@@ -13,7 +13,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[15 - C♯ - Exceptions|← Exceptions]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[15 - C♯ - Exceptions|← Exceptions]]
 
 # C# — Lecture et Écriture de Fichiers (`System.IO`, CSV, JSON)
 

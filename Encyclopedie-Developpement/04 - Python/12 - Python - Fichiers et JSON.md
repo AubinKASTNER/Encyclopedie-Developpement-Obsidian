@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[11 - Python - POO|← POO]] [[13 - Python - Dates et SMTP|Dates et SMTP →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[11 - Python - POO|← POO]] [[13 - Python - Dates et SMTP|Dates et SMTP →]]
 
 # Python — Fichiers, JSON, `.env` et CSV
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[05 - JS - DOM|← DOM]] [[07 - JS - UI et Modales|UI et Modales →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[05 - JS - DOM|← DOM]] [[07 - JS - UI et Modales|UI et Modales →]]
 
 # 06 - JS - Événements
 

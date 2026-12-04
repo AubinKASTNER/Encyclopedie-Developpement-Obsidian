@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[07 - Docker - Compose|← Compose]] [[09 - Docker - Débogage|Débogage →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[07 - Docker - Compose|← Compose]] [[09 - Docker - Débogage|Débogage →]]
 
 # 🛡️ Docker — Sécurité, Secrets et Scan CVE
 

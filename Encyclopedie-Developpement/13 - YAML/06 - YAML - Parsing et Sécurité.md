@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[05 - YAML - DevOps|← DevOps]] [[00 - Index XML|XML →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[05 - YAML - DevOps|← DevOps]] [[00 - Index XML|XML →]]
 
 # 🛡️ YAML — Parsing et Sécurité (RCE)
 

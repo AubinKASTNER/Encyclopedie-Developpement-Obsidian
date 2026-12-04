@@ -15,7 +15,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[07 - Go - Génériques|← Génériques]] [[09 - Go - HTTP et REST|HTTP et REST →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[07 - Go - Génériques|← Génériques]] [[09 - Go - HTTP et REST|HTTP et REST →]]
 
 # 🐹 Go — Base de Données (`database/sql` et `pgx`)
 

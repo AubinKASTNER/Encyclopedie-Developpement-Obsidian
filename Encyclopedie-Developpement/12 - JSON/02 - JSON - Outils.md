@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[01 - JSON - Syntaxe|← Syntaxe]] [[03 - JSON - Sérialisation|Sérialisation →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[01 - JSON - Syntaxe|← Syntaxe]] [[03 - JSON - Sérialisation|Sérialisation →]]
 
 # 🛠️ JSON — Outils, Projets BTS et Comparatif
 

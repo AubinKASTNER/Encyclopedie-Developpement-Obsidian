@@ -12,7 +12,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[09 - Rust - SQLx|← SQLx]] [[11 - Rust - Concurrence|Concurrence →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[09 - Rust - SQLx|← SQLx]] [[11 - Rust - Concurrence|Concurrence →]]
 
 # 🦀 Rust — API REST avec Axum et Serde
 

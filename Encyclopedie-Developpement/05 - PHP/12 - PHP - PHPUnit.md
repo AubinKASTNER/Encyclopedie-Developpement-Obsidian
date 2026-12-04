@@ -11,7 +11,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[11 - PHP - Sécurité|← Sécurité]] [[13 - PHP - Doxygen et CI|Doxygen et CI →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[11 - PHP - Sécurité|← Sécurité]] [[13 - PHP - Doxygen et CI|Doxygen et CI →]]
 
 # PHP — Tests Unitaires (`PHPUnit`)
 

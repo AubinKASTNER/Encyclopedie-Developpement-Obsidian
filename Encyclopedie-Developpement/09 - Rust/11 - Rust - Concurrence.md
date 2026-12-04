@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[10 - Rust - Axum|← Axum]] [[12 - Rust - Async|Async →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[10 - Rust - Axum|← Axum]] [[12 - Rust - Async|Async →]]
 
 # 🦀 Rust — Concurrence et Multithreading
 

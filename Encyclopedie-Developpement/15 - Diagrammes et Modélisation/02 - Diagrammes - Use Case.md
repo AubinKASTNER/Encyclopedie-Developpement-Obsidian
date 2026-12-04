@@ -17,7 +17,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[01 - Diagrammes - Contexte|← Contexte]] [[03 - Diagrammes - Classes|Classes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[01 - Diagrammes - Contexte|← Contexte]] [[03 - Diagrammes - Classes|Classes →]]
 
 # 🎯 Diagrammes — Cas d'Utilisation (Use Case UML)
 

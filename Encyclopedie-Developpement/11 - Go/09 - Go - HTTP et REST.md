@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[08 - Go - Base de Données|← Base de Données]] [[10 - Go - Goroutines|Goroutines →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[08 - Go - Base de Données|← Base de Données]] [[10 - Go - Goroutines|Goroutines →]]
 
 # 🐹 Go — Serveurs HTTP, API REST et JSON
 

@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[02 - Python - Conditions|Conditions →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[02 - Python - Conditions|Conditions →]]
 
 # Python — Bases, Types et Chaînes
 

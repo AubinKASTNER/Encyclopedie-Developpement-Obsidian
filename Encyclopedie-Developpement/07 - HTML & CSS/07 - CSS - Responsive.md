@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] [[00 - Index par Catégorie|Catégories]] · [[06 - CSS - Flexbox et Grid|← Flexbox et Grid]] [[08 - CSS - Variables et Animations|Variables et Animations →]]
+> [[00 - Accueil|Accueil]] [[00 - Index HTML & CSS|Index HTML & CSS]] · [[06 - CSS - Flexbox et Grid|← Flexbox et Grid]] [[08 - CSS - Variables et Animations|Variables et Animations →]]
 
 # 07 - CSS - Responsive
 

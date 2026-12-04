@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[07 - JS - UI et Modales|← UI et Modales]] [[09 - JS - ES6+|ES6+ →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[07 - JS - UI et Modales|← UI et Modales]] [[09 - JS - ES6+|ES6+ →]]
 
 # 08 - JS - Timers et Storage
 

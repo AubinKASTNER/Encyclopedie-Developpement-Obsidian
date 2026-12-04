@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] [[00 - Index par Catégorie|Catégories]] · [[05 - Diagrammes - Activité|← Activité]] [[07 - Diagrammes - MCD|MCD →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Diagrammes|Index Diagrammes]] · [[05 - Diagrammes - Activité|← Activité]] [[07 - Diagrammes - MCD|MCD →]]
 
 # 🔄 Diagrammes — États-Transitions
 

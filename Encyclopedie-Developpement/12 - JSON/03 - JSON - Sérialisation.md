@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] [[00 - Index par Catégorie|Catégories]] · [[02 - JSON - Outils|← Outils]] [[04 - JSON - API REST|API REST →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JSON|Index JSON]] · [[02 - JSON - Outils|← Outils]] [[04 - JSON - API REST|API REST →]]
 
 # 🔄 JSON — Sérialisation Multi-Langages
 

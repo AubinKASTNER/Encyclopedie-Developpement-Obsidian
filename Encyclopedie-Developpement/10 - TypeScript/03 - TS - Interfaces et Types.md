@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[02 - TS - Typage|← Typage]] [[04 - TS - Classes|Classes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[02 - TS - Typage|← Typage]] [[04 - TS - Classes|Classes →]]
 
 # 🔷 TS — Interfaces, Types et Énumérations (`as const`)
 

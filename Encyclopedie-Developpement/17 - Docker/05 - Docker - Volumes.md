@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[04 - Docker - Multi-Stage|← Multi-Stage]] [[06 - Docker - Réseaux|Réseaux →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[04 - Docker - Multi-Stage|← Multi-Stage]] [[06 - Docker - Réseaux|Réseaux →]]
 
 # 💾 Docker — Volumes et Persistance des Données
 

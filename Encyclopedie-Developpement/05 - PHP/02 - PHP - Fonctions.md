@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[01 - PHP - Bases|← Bases]] [[03 - PHP - Formulaires|Formulaires →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[01 - PHP - Bases|← Bases]] [[03 - PHP - Formulaires|Formulaires →]]
 
 # PHP — Fonctions, Inclusions, JSON et Dates
 

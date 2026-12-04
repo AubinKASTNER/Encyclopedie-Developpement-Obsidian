@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[07 - PHP - POO|← POO]] [[09 - PHP - MVC|MVC →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[07 - PHP - POO|← POO]] [[09 - PHP - MVC|MVC →]]
 
 # PHP — Namespaces, Composer et Autoloading PSR-4
 

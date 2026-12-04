@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[07 - Rust - Traits et Génériques|← Traits et Génériques]] [[09 - Rust - SQLx|SQLx →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[07 - Rust - Traits et Génériques|← Traits et Génériques]] [[09 - Rust - SQLx|SQLx →]]
 
 # 🦀 Rust — Collections, Closures et Itérateurs
 

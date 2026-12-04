@@ -12,7 +12,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[06 - C++ - Pointeurs|← Pointeurs]] [[08 - C++ - STL|STL →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] · [[06 - C++ - Pointeurs|← Pointeurs]] [[08 - C++ - STL|STL →]]
 
 # C++ — Tableaux
 

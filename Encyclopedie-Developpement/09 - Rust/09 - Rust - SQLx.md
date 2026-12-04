@@ -13,7 +13,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] [[00 - Index par Catégorie|Catégories]] · [[08 - Rust - Collections|← Collections]] [[10 - Rust - Axum|Axum →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Rust|Index Rust]] · [[08 - Rust - Collections|← Collections]] [[10 - Rust - Axum|Axum →]]
 
 # 🦀 Rust — Base de Données avec SQLx
 

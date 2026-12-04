@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[08 - Linux - Systemd|← Systemd]] [[10 - Linux - Pare-feu et LAMP|Pare-feu et LAMP →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[08 - Linux - Systemd|← Systemd]] [[10 - Linux - Pare-feu et LAMP|Pare-feu et LAMP →]]
 
 # 🌐 Linux — Réseau, SSH et Transferts (`scp`, `rsync`)
 

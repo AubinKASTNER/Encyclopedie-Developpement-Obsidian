@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] [[00 - Index par Catégorie|Catégories]] · [[06 - PHP - PDO|← PDO]] [[08 - PHP - Namespaces|Namespaces →]]
+> [[00 - Accueil|Accueil]] [[00 - Index PHP|Index PHP]] · [[06 - PHP - PDO|← PDO]] [[08 - PHP - Namespaces|Namespaces →]]
 
 # PHP — Programmation Orientée Objet (POO PHP 8)
 

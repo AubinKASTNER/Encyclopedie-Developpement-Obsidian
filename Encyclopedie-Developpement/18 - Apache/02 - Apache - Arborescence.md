@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[01 - Apache - Installation|← Installation]] [[03 - Apache - VirtualHosts|VirtualHosts →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[01 - Apache - Installation|← Installation]] [[03 - Apache - VirtualHosts|VirtualHosts →]]
 
 # 📂 Apache — Arborescence, `www-data` et Logs
 

@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] [[00 - Index par Catégorie|Catégories]] · [[06 - Linux - Flux et Pipes|← Flux et Pipes]] [[08 - Linux - Systemd|Systemd →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Linux|Index Linux]] · [[06 - Linux - Flux et Pipes|← Flux et Pipes]] [[08 - Linux - Systemd|Systemd →]]
 
 # ⚙️ Linux — Processus, Signaux et Ressources Système
 

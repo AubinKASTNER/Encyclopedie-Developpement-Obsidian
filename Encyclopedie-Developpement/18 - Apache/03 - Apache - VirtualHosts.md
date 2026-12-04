@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] [[00 - Index par Catégorie|Catégories]] · [[02 - Apache - Arborescence|← Arborescence]] [[04 - Apache - PHP-FPM|PHP-FPM →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Apache|Index Apache]] · [[02 - Apache - Arborescence|← Arborescence]] [[04 - Apache - PHP-FPM|PHP-FPM →]]
 
 # 🏠 Apache — VirtualHosts et Déploiement Multi-Sites
 

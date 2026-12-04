@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[16 - Python - PySide6|← PySide6]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[16 - Python - PySide6|← PySide6]]
 
 # Python — Tests Unitaires et Mocking (`unittest`)
 

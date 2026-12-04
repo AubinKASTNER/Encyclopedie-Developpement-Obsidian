@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] [[00 - Index par Catégorie|Catégories]] · [[08 - JS - Timers et Storage|← Timers et Storage]] [[10 - JS - Async et Fetch|Async et Fetch →]]
+> [[00 - Accueil|Accueil]] [[00 - Index JavaScript|Index JavaScript]] · [[08 - JS - Timers et Storage|← Timers et Storage]] [[10 - JS - Async et Fetch|Async et Fetch →]]
 
 # 09 - JS - ES6+
 

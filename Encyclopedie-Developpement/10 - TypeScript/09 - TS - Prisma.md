@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] [[00 - Index par Catégorie|Catégories]] · [[08 - TS - Express et Zod|← Express et Zod]] [[10 - TS - Types Avancés|Types Avancés →]]
+> [[00 - Accueil|Accueil]] [[00 - Index TypeScript|Index TypeScript]] · [[08 - TS - Express et Zod|← Express et Zod]] [[10 - TS - Types Avancés|Types Avancés →]]
 
 # 🔷 TS — Base de Données : PostgreSQL (`pg`) et Prisma
 

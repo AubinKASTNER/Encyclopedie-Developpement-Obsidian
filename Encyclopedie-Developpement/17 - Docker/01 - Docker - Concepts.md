@@ -13,7 +13,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index Docker|← Index Docker]] [[02 - Docker - Commandes|Commandes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Docker|Index Docker]] · [[00 - Index Docker|← Index Docker]] [[02 - Docker - Commandes|Commandes →]]
 
 # 🐳 Docker — Concepts, Images et Conteneurs
 

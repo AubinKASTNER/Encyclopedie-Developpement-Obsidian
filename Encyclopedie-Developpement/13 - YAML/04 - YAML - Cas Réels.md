@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[03 - YAML - Ancres et Alias|← Ancres et Alias]] [[05 - YAML - DevOps|DevOps →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[03 - YAML - Ancres et Alias|← Ancres et Alias]] [[05 - YAML - DevOps|DevOps →]]
 
 # 📂 YAML — Cas Réels BTS (Docker, CI/CD, Symfony)
 

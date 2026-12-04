@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] [[00 - Index par Catégorie|Catégories]] · [[03 - SQL - DDL|← DDL]] [[05 - SQL - SELECT|SELECT →]]
+> [[00 - Accueil|Accueil]] [[00 - Index SQL|Index SQL]] · [[03 - SQL - DDL|← DDL]] [[05 - SQL - SELECT|SELECT →]]
 
 # 04 - SQL - Contraintes
 

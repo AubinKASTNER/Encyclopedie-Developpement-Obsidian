@@ -12,7 +12,7 @@ tags:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] [[00 - Index par Catégorie|Catégories]] · [[07 - Git - Workflows|← Workflows]] [[09 - Git - Outils Avancés|Outils Avancés →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Git|Index Git]] · [[07 - Git - Workflows|← Workflows]] [[09 - Git - Outils Avancés|Outils Avancés →]]
 
 # ⏪ Git — Annuler, Corriger et Récupérer (`reflog`)
 

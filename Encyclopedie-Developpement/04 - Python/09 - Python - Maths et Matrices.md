@@ -18,7 +18,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] [[00 - Index par Catégorie|Catégories]] · [[08 - Python - Dicts et Sets|← Dicts et Sets]] [[10 - Python - Graphes|Graphes →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Python|Index Python]] · [[08 - Python - Dicts et Sets|← Dicts et Sets]] [[10 - Python - Graphes|Graphes →]]
 
 # Python — Algorithmique Mathématique et Matrices
 

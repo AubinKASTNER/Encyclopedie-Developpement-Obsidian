@@ -16,7 +16,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] [[00 - Index par Catégorie|Catégories]] · [[00 - Index YAML|← Index YAML]] [[02 - YAML - Pièges|Pièges →]]
+> [[00 - Accueil|Accueil]] [[00 - Index YAML|Index YAML]] · [[00 - Index YAML|← Index YAML]] [[02 - YAML - Pièges|Pièges →]]
 
 # ⚙️ YAML — Syntaxe, Types, Listes et Blocs
 

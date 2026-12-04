@@ -14,7 +14,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] [[00 - Index par Catégorie|Catégories]] · [[10 - C++ - Classes|← Classes]]
+> [[00 - Accueil|Accueil]] [[00 - Index C++|Index C++]] · [[10 - C++ - Classes|← Classes]]
 
 # C++ — Héritage & Polymorphisme
 

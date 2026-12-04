@@ -15,7 +15,7 @@ projets_bts:
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] [[00 - Index par Catégorie|Catégories]] · [[02 - C♯ - Console|Console →]]
+> [[00 - Accueil|Accueil]] [[00 - Index C♯|Index C#]] · [[02 - C♯ - Console|Console →]]
 
 # C# — Bases, Types et Variables
 

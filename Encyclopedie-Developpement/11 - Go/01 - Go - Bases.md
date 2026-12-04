@@ -12,7 +12,7 @@ projets_bts: []
 ---
 
 > [!nav] Navigation
-> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] [[00 - Index par Catégorie|Catégories]] · [[02 - Go - Conditions et Boucles|Conditions et Boucles →]]
+> [[00 - Accueil|Accueil]] [[00 - Index Go|Index Go]] · [[02 - Go - Conditions et Boucles|Conditions et Boucles →]]
 
 # 🐹 Go — Bases, Outillage et Variables
 
