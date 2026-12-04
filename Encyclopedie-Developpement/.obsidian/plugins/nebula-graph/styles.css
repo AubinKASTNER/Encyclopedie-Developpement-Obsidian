@@ -1,0 +1,172 @@
+/* Selectors are specific enough to beat the app's defaults without !important. */
+.workspace-leaf-content[data-type='nebula-graph-view'] .view-content.nebula-graph {
+	position: relative;
+	padding: 0;
+	overflow: hidden;
+	user-select: none;
+}
+
+.nebula-stage {
+	position: absolute;
+	inset: 0;
+}
+
+.nebula-canvas,
+.nebula-labels {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+.nebula-labels {
+	cursor: grab;
+	touch-action: none;
+}
+
+.nebula-labels:active {
+	cursor: grabbing;
+}
+
+.nebula-labels.is-hovering {
+	cursor: pointer;
+}
+
+.nebula-hud {
+	flex-wrap: wrap;
+	position: absolute;
+	top: var(--size-4-3);
+	left: var(--size-4-3);
+	right: var(--size-4-3);
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	pointer-events: none;
+}
+
+.nebula-hud > * {
+	pointer-events: auto;
+}
+
+.nebula-search {
+	display: flex;
+	align-items: center;
+	gap: var(--size-2-3);
+	padding: 0 var(--size-4-2);
+	height: 32px;
+	width: min(280px, 60%);
+	border-radius: 999px;
+	background: rgba(14, 18, 36, 0.55);
+	border: 1px solid rgba(160, 180, 255, 0.18);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	color: #dfe5ff;
+	transition: border-color 150ms ease, background 150ms ease;
+}
+
+.nebula-search:focus-within {
+	border-color: rgba(160, 180, 255, 0.45);
+	background: rgba(14, 18, 36, 0.75);
+}
+
+.nebula-search-icon {
+	display: flex;
+	opacity: 0.6;
+}
+
+.nebula-search-icon svg {
+	width: 14px;
+	height: 14px;
+}
+
+.nebula-graph .nebula-search input[type='search'],
+.nebula-graph .nebula-search input[type='search']:hover,
+.nebula-graph .nebula-search input[type='search']:focus,
+.nebula-graph .nebula-search input[type='search']:focus-visible {
+	flex: 1;
+	min-width: 0;
+	background: transparent;
+	border: none;
+	box-shadow: none;
+	color: inherit;
+	font-size: var(--font-ui-small);
+	padding: 0;
+}
+
+.nebula-buttons {
+	display: flex;
+	gap: 2px;
+	margin-left: auto;
+	padding: 2px;
+	border-radius: 999px;
+	background: rgba(14, 18, 36, 0.55);
+	border: 1px solid rgba(160, 180, 255, 0.18);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+}
+
+.nebula-graph .nebula-buttons .nebula-button.clickable-icon {
+	color: #c9d2f5;
+	border-radius: 999px;
+}
+
+.nebula-graph .nebula-buttons .nebula-button.clickable-icon:hover {
+	background: rgba(160, 180, 255, 0.15);
+	color: #ffffff;
+}
+
+.nebula-stats {
+	position: absolute;
+	left: var(--size-4-3);
+	bottom: var(--size-4-3);
+	font-size: var(--font-ui-smaller);
+	color: rgba(200, 210, 245, 0.55);
+	font-variant-numeric: tabular-nums;
+	pointer-events: none;
+}
+
+.nebula-error {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+	color: var(--text-muted);
+}
+
+.nebula-labels.is-refreshing {
+	opacity: 0.999;
+}
+
+.nebula-panel {
+	position: absolute;
+	z-index: 2;
+	top: var(--nebula-panel-top, 56px);
+	right: var(--size-4-3);
+	width: min(360px, calc(100% - 2 * var(--size-4-3)));
+	max-height: calc(100% - var(--nebula-panel-top, 56px) - 16px);
+	overflow-y: auto;
+	padding: 0 var(--size-4-3);
+	border-radius: 14px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	box-shadow: var(--shadow-l);
+	display: none;
+}
+
+.nebula-panel.is-open {
+	display: block;
+}
+
+.nebula-hud,
+.nebula-stats,
+.nebula-panel {
+	transition: opacity 600ms ease;
+}
+
+.nebula-graph.is-touring .nebula-hud,
+.nebula-graph.is-touring .nebula-stats,
+.nebula-graph.is-touring .nebula-panel {
+	opacity: 0;
+	pointer-events: none;
+}

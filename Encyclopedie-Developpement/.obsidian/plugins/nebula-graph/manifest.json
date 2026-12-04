@@ -1,0 +1,10 @@
+{
+	"id": "nebula-graph",
+	"name": "Nebula Graph",
+	"version": "1.4.0",
+	"minAppVersion": "1.7.2",
+	"description": "A fast, GPU-rendered graph of your vault with glowing nodes, live layout, focus, and search.",
+	"author": "Scott Duby",
+	"authorUrl": "https://github.com/Scott-Duby",
+	"isDesktopOnly": false
+}
