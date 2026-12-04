@@ -27,7 +27,7 @@ projets_bts:
 ## 1. `$_GET` vs `$_POST` et validation `filter_var`
 
 - **`$_GET`** : paramètres dans l'URL (`?page=2&search=php`). Idéal pour la recherche, le tri, la pagination (jamais pour un mot de passe !).
-- **`$_POST`** : données envoyées dans le corps de la requête HTTP. Idéal pour la création/modification de données et l'authentification (voir [[HTML - Formulaires et Contrôles IHM]]).
+- **`$_POST`** : données envoyées dans le corps de la requête HTTP. Idéal pour la création/modification de données et l'authentification (voir [[03 - HTML - Formulaires]]).
 
 ```php
 // Validation d'un email et d'un entier avec filter_var

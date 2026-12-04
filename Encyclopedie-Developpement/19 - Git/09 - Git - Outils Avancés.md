@@ -9,7 +9,7 @@ tags:
   - blame
   - bisect
   - hooks
-  - alias
+  - git-alias
 ---
 
 > [!nav] Navigation

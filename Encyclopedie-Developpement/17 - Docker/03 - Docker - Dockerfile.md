@@ -6,7 +6,7 @@ tags:
   - docker
   - dockerfile
   - build
-  - cache
+  - docker-cache
   - dockerignore
 projets_bts:
   - SymfonyProject (my_project)

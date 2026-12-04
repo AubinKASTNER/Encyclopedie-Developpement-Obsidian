@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-flow
   - git-flow
-  - tags
+  - git-tags
   - semver
 projets_bts:
   - AP-PHP (eduQuiz)

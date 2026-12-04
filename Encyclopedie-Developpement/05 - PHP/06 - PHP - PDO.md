@@ -169,7 +169,7 @@ $stmt->execute(['id' => $nouvelId]);
 
 ## 3. Transactions PDO (`beginTransaction`, `commit`, `rollBack`)
 
-Une transaction garantit le principe **tout ou rien** (propriétés ACID, voir [[SQL - DML, Transactions, Administration et Sécurité]]). Indispensable dès que tu dois exécuter plusieurs écritures liées (ex : créer une tentative de quiz ET enregistrer toutes ses réponses).
+Une transaction garantit le principe **tout ou rien** (propriétés ACID, voir [[09 - SQL - Transactions]]). Indispensable dès que tu dois exécuter plusieurs écritures liées (ex : créer une tentative de quiz ET enregistrer toutes ses réponses).
 
 ```php
 try {

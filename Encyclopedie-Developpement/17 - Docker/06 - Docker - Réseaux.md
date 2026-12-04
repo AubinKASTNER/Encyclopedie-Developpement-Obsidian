@@ -58,7 +58,7 @@ docker run -d --name web --network mon-reseau -p 8080:80 mon-app-php:1.0
 
 > [!warning] Point de vigilance : le piège classique du `localhost` dans un conteneur
 > Dans un conteneur PHP, `localhost` (ou `127.0.0.1`) désigne **le conteneur PHP lui-même**, PAS la base de données qui tourne dans un autre conteneur !
-> Si tu obtiens `SQLSTATE[HY000] [2002] Connection refused` en PDO (voir [[PHP - Connexion Base de Données (PDO et mysqli)]]), vérifie que ton DSN utilise bien `host=db` (ou `host=database`) et non `host=localhost`.
+> Si tu obtiens `SQLSTATE[HY000] [2002] Connection refused` en PDO (voir [[06 - PHP - PDO]]), vérifie que ton DSN utilise bien `host=db` (ou `host=database`) et non `host=localhost`.
 
 ---
 

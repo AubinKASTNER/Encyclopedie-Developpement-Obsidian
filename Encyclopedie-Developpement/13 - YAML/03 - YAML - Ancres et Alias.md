@@ -5,7 +5,7 @@ niveau: Intermédiaire
 tags:
   - yaml
   - ancres
-  - alias
+  - yaml-alias
   - dry
   - multi-documents
   - bts-sio

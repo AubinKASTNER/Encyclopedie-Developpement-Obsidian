@@ -106,7 +106,7 @@ sudo a2enmod headers
 sudo systemctl restart apache2
 ```
 
-Puis ajoute ces en-têtes dans ton VirtualHost HTTPS (ou dans `conf-available/security.conf`) pour renforcer les protections vues dans [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] :
+Puis ajoute ces en-têtes dans ton VirtualHost HTTPS (ou dans `conf-available/security.conf`) pour renforcer les protections vues dans [[11 - PHP - Sécurité]] :
 
 ```apache
 <IfModule mod_headers.c>

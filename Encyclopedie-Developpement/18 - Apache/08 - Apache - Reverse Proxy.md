@@ -7,7 +7,7 @@ tags:
   - reverse-proxy
   - mod_proxy
   - performances
-  - cache
+  - http-cache
   - compression
 projets_bts:
   - AP-PHP eduQuiz

@@ -92,7 +92,7 @@ class Option
 ```
 
 ### Visibilité (`public`, `protected`, `private`) et `readonly`
-- `private` : accessible uniquement à l'intérieur de la classe elle-même (principe d'encapsulation, comme en [[C♯ - POO - Classes, Encapsulation et Composition]]).
+- `private` : accessible uniquement à l'intérieur de la classe elle-même (principe d'encapsulation, comme en [[08 - C♯ - Classes]]).
 - `protected` : accessible dans la classe et ses classes filles (`extends`).
 - `public` : accessible partout.
 - `readonly` (PHP 8.1+) : une propriété initialisée une fois dans le constructeur qui ne pourra plus jamais être modifiée.

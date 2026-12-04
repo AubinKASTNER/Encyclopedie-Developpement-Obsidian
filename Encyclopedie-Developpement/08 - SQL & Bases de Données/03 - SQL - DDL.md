@@ -7,7 +7,7 @@ tags:
   - ddl
   - create-table
   - types-sql
-  - index
+  - sql-index
   - vues
 projets_bts:
   - EDUQUIZ

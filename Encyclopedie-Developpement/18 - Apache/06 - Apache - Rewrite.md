@@ -19,7 +19,7 @@ projets_bts:
 
 ## 1. `mod_rewrite` décortiqué ligne par ligne
 
-Le module **`mod_rewrite`** permet de réécrire les URL à la volée côté serveur. C'est le cœur du pattern **Front Controller** utilisé en MVC (voir [[PHP - Architecture MVC et Routage]]).
+Le module **`mod_rewrite`** permet de réécrire les URL à la volée côté serveur. C'est le cœur du pattern **Front Controller** utilisé en MVC (voir [[09 - PHP - MVC]] et [[10 - PHP - Routage]]).
 
 Avant de l'utiliser, assure-toi que le module est activé :
 

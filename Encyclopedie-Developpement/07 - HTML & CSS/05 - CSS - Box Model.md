@@ -6,7 +6,7 @@ tags:
   - css
   - box-model
   - border-box
-  - reset
+  - css-reset
 projets_bts:
   - site_portfolio
   - TP JPO

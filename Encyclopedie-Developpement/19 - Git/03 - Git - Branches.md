@@ -6,7 +6,7 @@ tags:
   - git
   - branches
   - head
-  - switch
+  - git-switch
 projets_bts:
   - AP-PHP (eduQuiz)
 ---

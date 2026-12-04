@@ -5,7 +5,7 @@ niveau: Avancé
 tags:
   - git
   - restore
-  - reset
+  - git-reset
   - revert
   - reflog
   - amend
