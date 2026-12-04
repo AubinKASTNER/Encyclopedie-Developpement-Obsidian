@@ -18,30 +18,31 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 VAULT_DIR = os.path.join(BASE_DIR, "Encyclopedie-Developpement")
 OUTPUT_HTML = os.path.join(BASE_DIR, "graph-encyclopedie.html")
 
+# Palette inspirée de la vidéo Obsidian : tons argentés/lavande dominants + accents bijoux subtils
 CHAPTER_COLORS = {
-    "00 - Sommaire": "#f8e4a0",
-    "01 - C♯": "#ff7a33",
-    "02 - VB.NET": "#ffa94d",
-    "03 - C++": "#ff4d6d",
-    "04 - Python": "#ffd147",
-    "05 - PHP": "#d966ff",
-    "06 - JavaScript": "#ffe066",
-    "07 - HTML & CSS": "#ff6b4a",
-    "08 - SQL & Bases de Données": "#38d9f5",
-    "09 - Rust": "#f76734",
-    "10 - TypeScript": "#5c9cff",
-    "11 - Go": "#4be0e8",
-    "12 - JSON": "#a9e34b",
-    "13 - YAML": "#f783ac",
-    "14 - XML": "#ff9248",
-    "15 - Diagrammes et Modélisation": "#b197fc",
-    "16 - OS": "#38d9a9",
-    "17 - Docker": "#66b8ff",
-    "18 - Apache": "#ff6384",
-    "19 - Git": "#ff8787",
+    "00 - Sommaire": "#f1f0f7",
+    "01 - C♯": "#a78bfa",
+    "02 - VB.NET": "#818cf8",
+    "03 - C++": "#f472b6",
+    "04 - Python": "#c084fc",
+    "05 - PHP": "#e879f9",
+    "06 - JavaScript": "#e2d9f3",
+    "07 - HTML & CSS": "#fb7185",
+    "08 - SQL & Bases de Données": "#38bdf8",
+    "09 - Rust": "#fb923c",
+    "10 - TypeScript": "#60a5fa",
+    "11 - Go": "#2dd4bf",
+    "12 - JSON": "#a3e635",
+    "13 - YAML": "#f9a8d4",
+    "14 - XML": "#c4b5fd",
+    "15 - Diagrammes et Modélisation": "#93c5fd",
+    "16 - OS": "#34d399",
+    "17 - Docker": "#4f86f7",
+    "18 - Apache": "#f87171",
+    "19 - Git": "#d8b4fe",
 }
 
-DEFAULT_COLOR = "#8da2fb"
+DEFAULT_COLOR = "#c7c5d8"
 
 
 def parse_frontmatter_fallback(raw: str) -> dict:
@@ -256,6 +257,10 @@ def build_graph_data():
             )
             if not dst or dst == src:
                 continue
+            # Les liens du menu déroulant d'Accueil vers les sous-fiches sont des raccourcis de nav :
+            # on garde Accueil -> Index comme structure principale pour éviter l'effet "boule"
+            if src == "note:00 - Accueil" and not dst.startswith("note:00 -"):
+                kind = "nav"
             if (src, dst, "body") in edge_dedup:
                 continue
             if kind == "nav" and (src, dst, "nav") in edge_dedup:
@@ -361,13 +366,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <title>Encyclopédie du Développement — Graphe 3D</title>
 <style>
   :root {
-    --bg: #121633;
-    --panel: rgba(20, 22, 50, 0.78);
-    --panel-strong: rgba(22, 22, 54, 0.92);
-    --border: rgba(180, 175, 255, 0.16);
+    --bg: #050508;
+    --panel: rgba(14, 14, 20, 0.80);
+    --panel-strong: rgba(16, 16, 24, 0.94);
+    --border: rgba(255, 255, 255, 0.11);
     --border-hover: rgba(167, 139, 250, 0.55);
-    --text: #f2f3fb;
-    --muted: #a6acd0;
+    --text: #f2f2f7;
+    --muted: #9898ad;
     --accent: #a78bfa;
     --accent2: #c4b5fd;
   }
@@ -952,6 +957,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 <!-- Bottom-Right Controls -->
 <div class="controls-bar">
+  <button id="btn-replay" class="ctrl-btn" title="Rejouer l'animation de croissance">✦ Croissance</button>
   <button id="btn-fit" class="ctrl-btn" title="Centrer la vue (F)">⌖ Centrer</button>
   <button id="btn-rotate" class="ctrl-btn active" title="Rotation 3D automatique">↻</button>
   <button id="btn-zoom-in" class="ctrl-btn" title="Zoom +">+</button>
@@ -965,12 +971,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <div id="settings-panel" class="settings-panel">
   <div class="settings-title">Rendu 3D & Physique</div>
   <div class="setting-row">
-    <label><span>Halo lumineux</span><span id="val-glow">0.30</span></label>
-    <input id="rng-glow" type="range" min="0.0" max="1.2" step="0.05" value="0.30" />
+    <label><span>Halo lumineux</span><span id="val-glow">0.05</span></label>
+    <input id="rng-glow" type="range" min="0.0" max="1.0" step="0.05" value="0.05" />
   </div>
   <div class="setting-row">
-    <label><span>Opacité des liens</span><span id="val-edge">0.24</span></label>
-    <input id="rng-edge" type="range" min="0.05" max="0.65" step="0.02" value="0.24" />
+    <label><span>Opacité des liens</span><span id="val-edge">0.26</span></label>
+    <input id="rng-edge" type="range" min="0.05" max="0.65" step="0.02" value="0.26" />
   </div>
   <div class="setting-row">
     <label><span>Répulsion 3D</span><span id="val-repel">1.0</span></label>
@@ -1011,8 +1017,8 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   // ---------- Config State ----------
   const config = {
     mode: "nebula",       // "nebula" | "projects" | "notes"
-    glow: 0.30,           // Subtle halo instead of heavy bloom
-    edgeAlpha: 0.24,
+    glow: 0.05,           // Ultra-crisp Obsidian look from video
+    edgeAlpha: 0.26,
     repelScale: 1.0,
     showNavLinks: false,
     showKeyLabels: false,
@@ -1037,12 +1043,12 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
   let W = window.innerWidth;
   let H = window.innerHeight;
-  let DPR = Math.min(window.devicePixelRatio || 1, 2);
+  let DPR = Math.min(window.devicePixelRatio || 1, 1.5);
 
   function resize() {
     W = window.innerWidth;
     H = window.innerHeight;
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    DPR = Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.floor(W * DPR);
     canvas.height = Math.floor(H * DPR);
     canvas.style.width = W + "px";
@@ -1051,7 +1057,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   window.addEventListener("resize", resize);
   resize();
 
-  // ---------- Pre-rendered 3D Shaded Sphere Sprites ----------
+  // ---------- Pre-rendered Compact 32x32 3D Sphere Sprites (high FPS) ----------
   const sphereCache = new Map();
   const haloCache = new Map();
 
@@ -1063,41 +1069,34 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
   function getSphereSprite(color) {
     if (sphereCache.has(color)) return sphereCache.get(color);
-    const size = 64;
+    const size = 32;
     const c = document.createElement("canvas");
     c.width = size;
     c.height = size;
     const g = c.getContext("2d");
     const [r, gr, b] = hexToRgb(color);
-    const cx = size / 2, cy = size / 2, rad = size * 0.46;
+    const cx = size / 2, cy = size / 2, rad = size * 0.45;
 
-    // 3D lit sphere shading (top-left specular highlight -> rich body -> deep rim)
     const grad = g.createRadialGradient(
-      cx - rad * 0.32, cy - rad * 0.32, rad * 0.06,
+      cx - rad * 0.3, cy - rad * 0.3, rad * 0.05,
       cx, cy, rad
     );
-    grad.addColorStop(0.0, `rgba(${Math.min(255, r + 130)}, ${Math.min(255, gr + 130)}, ${Math.min(255, b + 130)}, 1)`);
-    grad.addColorStop(0.32, `rgba(${Math.min(255, r + 35)}, ${Math.min(255, gr + 35)}, ${Math.min(255, b + 35)}, 1)`);
-    grad.addColorStop(0.75, `rgba(${r}, ${gr}, ${b}, 1)`);
-    grad.addColorStop(1.0, `rgba(${Math.floor(r * 0.42)}, ${Math.floor(gr * 0.42)}, ${Math.floor(b * 0.52)}, 0.98)`);
+    grad.addColorStop(0.0, `rgba(${Math.min(255, r + 115)}, ${Math.min(255, gr + 115)}, ${Math.min(255, b + 115)}, 1)`);
+    grad.addColorStop(0.4, `rgba(${Math.min(255, r + 25)}, ${Math.min(255, gr + 25)}, ${Math.min(255, b + 25)}, 1)`);
+    grad.addColorStop(0.82, `rgba(${r}, ${gr}, ${b}, 1)`);
+    grad.addColorStop(1.0, `rgba(${Math.floor(r * 0.45)}, ${Math.floor(gr * 0.45)}, ${Math.floor(b * 0.5)}, 0.96)`);
 
     g.fillStyle = grad;
     g.beginPath();
     g.arc(cx, cy, rad, 0, Math.PI * 2);
     g.fill();
-
-    // Subtle crisp rim highlight
-    g.strokeStyle = `rgba(255, 255, 255, 0.22)`;
-    g.lineWidth = 1.2;
-    g.stroke();
-
     sphereCache.set(color, c);
     return c;
   }
 
   function getHaloSprite(color) {
     if (haloCache.has(color)) return haloCache.get(color);
-    const size = 64;
+    const size = 32;
     const c = document.createElement("canvas");
     c.width = size;
     c.height = size;
@@ -1105,8 +1104,8 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     const [r, gr, b] = hexToRgb(color);
     const rad = size / 2;
     const grad = g.createRadialGradient(rad, rad, rad * 0.15, rad, rad, rad);
-    grad.addColorStop(0.0, `rgba(${r}, ${gr}, ${b}, 0.55)`);
-    grad.addColorStop(0.45, `rgba(${r}, ${gr}, ${b}, 0.18)`);
+    grad.addColorStop(0.0, `rgba(${r}, ${gr}, ${b}, 0.5)`);
+    grad.addColorStop(0.5, `rgba(${r}, ${gr}, ${b}, 0.14)`);
     grad.addColorStop(1.0, `rgba(${r}, ${gr}, ${b}, 0.0)`);
     g.fillStyle = grad;
     g.fillRect(0, 0, size, size);
@@ -1128,40 +1127,117 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     };
   });
 
-  // ---------- 3D Fibonacci Sphere Anchors for Chapters ----------
+  // ---------- Active Graph & Organic 3D Growth State ----------
   let activeNodes = [];
   let activeEdges = [];
   let nodeById = new Map();
   let adjMap = new Map();
-  let chapterAnchors = new Map();
-
-  function computeChapterAnchors() {
-    chapterAnchors.clear();
-    const chaps = GRAPH_DATA.chapters;
-    const nonRoot = chaps.filter(c => c.id !== "00 - Sommaire");
-    const N = nonRoot.length;
-    const goldenAngle = Math.PI * (3 - Math.sqrt(5));
-
-    chapterAnchors.set("00 - Sommaire", { x: 0, y: 0, z: 0 });
-    nonRoot.forEach((ch, i) => {
-      const y = 1 - (i / Math.max(1, N - 1)) * 2;
-      const rSlice = Math.sqrt(Math.max(0, 1 - y * y));
-      const theta = goldenAngle * i;
-      const sphereR = 270;
-      chapterAnchors.set(ch.id, {
-        x: Math.cos(theta) * rSlice * sphereR,
-        y: y * sphereR,
-        z: Math.sin(theta) * rSlice * sphereR,
-      });
-    });
-  }
-  computeChapterAnchors();
+  let growthOrder = [];
+  let revealedCount = 0;
+  let isGrowing = false;
+  let growthFitted = false;
 
   const savedPos = new Map();
 
-  function rebuildActiveGraph(runWarmup = true) {
+  function computeGrowthOrder() {
+    // BFS from Accueil so the graph blossoms organically: Accueil -> Indexes -> Fiches -> Tags & Projets
+    const visited = new Set();
+    const order = [];
+    const queue = [];
+    const root = nodeById.get("note:00 - Accueil") || activeNodes[0];
+    if (root) {
+      visited.add(root.id);
+      queue.push(root);
+    }
+
+    while (queue.length) {
+      const cur = queue.shift();
+      order.push(cur);
+      const nbs = Array.from(adjMap.get(cur.id) || [])
+        .map(id => nodeById.get(id))
+        .filter(nb => nb && !visited.has(nb.id));
+      // Reveal indexes first, then notes, then projects, then tags
+      const rank = t => (t === "index" ? 0 : t === "note" ? 1 : t === "project" ? 2 : 3);
+      nbs.sort((a, b) => rank(a.type) - rank(b.type) || b.degree - a.degree);
+      for (const nb of nbs) {
+        visited.add(nb.id);
+        nb._parent = cur;
+        queue.push(nb);
+      }
+    }
+
+    // Any disconnected nodes at the end
     for (const n of activeNodes) {
-      savedPos.set(n.id, { x: n.x, y: n.y, z: n.z });
+      if (!visited.has(n.id)) {
+        visited.add(n.id);
+        order.push(n);
+      }
+    }
+    return order;
+  }
+
+  function startGrowthAnimation() {
+    growthOrder = computeGrowthOrder();
+    for (let i = 0; i < growthOrder.length; i++) {
+      const n = growthOrder[i];
+      n.born = false;
+      n.vx = 0; n.vy = 0; n.vz = 0;
+      if (i === 0) {
+        n.x = 0; n.y = 0; n.z = 0;
+        n.born = true;
+      }
+    }
+    revealedCount = Math.min(1, growthOrder.length);
+    isGrowing = growthOrder.length > 1;
+    growthFitted = false;
+    simAlpha = 1.0;
+    cam.ttx = 0; cam.tty = 0; cam.ttz = 0;
+    cam.tdist = 520;
+    cam.tx = 0; cam.ty = 0; cam.tz = 0;
+    cam.dist = 520;
+  }
+
+  function advanceGrowth() {
+    if (!isGrowing) return;
+    // Smooth progressive blossoming (~4 seconds total for full 848-node graph)
+    const batch = Math.max(2, Math.ceil(growthOrder.length / 210));
+    const nextLimit = Math.min(growthOrder.length, revealedCount + batch);
+    for (let i = revealedCount; i < nextLimit; i++) {
+      const n = growthOrder[i];
+      const p = n._parent && n._parent.born ? n._parent : { x: 0, y: 0, z: 0 };
+      const theta = Math.random() * Math.PI * 2;
+      const phi = Math.acos(2 * Math.random() - 1);
+      const r = 18 + Math.random() * 24;
+      n.x = p.x + r * Math.sin(phi) * Math.cos(theta);
+      n.y = p.y + r * Math.sin(phi) * Math.sin(theta);
+      n.z = p.z + r * Math.cos(phi);
+      n.vx = (n.x - p.x) * 0.18;
+      n.vy = (n.y - p.y) * 0.18;
+      n.vz = (n.z - p.z) * 0.18;
+      n.born = true;
+    }
+    revealedCount = nextLimit;
+    simAlpha = Math.max(simAlpha, 0.72);
+
+    // Gently pull camera back as the constellation expands
+    const progress = revealedCount / Math.max(1, growthOrder.length);
+    const targetDist = 460 + progress * 680;
+    if (!dragMode && !selectedNode && cam.tdist < targetDist) {
+      cam.tdist = targetDist;
+    }
+
+    if (revealedCount >= growthOrder.length) {
+      isGrowing = false;
+      if (!growthFitted && !selectedNode) {
+        growthFitted = true;
+        setTimeout(() => { if (!selectedNode && !dragMode) fitToScreen(true); }, 650);
+      }
+    }
+  }
+
+  function rebuildActiveGraph(animateGrowth = true) {
+    for (const n of activeNodes) {
+      if (n.born) savedPos.set(n.id, { x: n.x, y: n.y, z: n.z });
     }
 
     const allowType = (t) => {
@@ -1174,26 +1250,27 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     activeNodes = [];
     nodeById = new Map();
     adjMap = new Map();
+    cachedFocusId = null;
+    cachedFirstDegreeIds = null;
 
     for (const raw of GRAPH_DATA.nodes) {
       if (!allowType(raw.type)) continue;
-      const anchor = chapterAnchors.get(raw.chapter) || { x: 0, y: 0, z: 0 };
       const prev = savedPos.get(raw.id);
-      const jitter = raw.type === "index" ? 18 : raw.type === "note" ? 95 : 135;
       const theta = Math.random() * Math.PI * 2;
       const phi = Math.acos(2 * Math.random() - 1);
-      const dist = Math.random() * jitter;
+      const dist = 40 + Math.random() * 140;
 
       const node = {
         ...raw,
-        x: prev ? prev.x : anchor.x + dist * Math.sin(phi) * Math.cos(theta),
-        y: prev ? prev.y : anchor.y + dist * Math.sin(phi) * Math.sin(theta),
-        z: prev ? prev.z : anchor.z + dist * Math.cos(phi),
+        x: prev ? prev.x : dist * Math.sin(phi) * Math.cos(theta),
+        y: prev ? prev.y : dist * Math.sin(phi) * Math.sin(theta),
+        z: prev ? prev.z : dist * Math.cos(phi),
         vx: 0, vy: 0, vz: 0,
         degree: 0,
-        radius: 4,
+        radius: 3,
         rgb: hexToRgb(raw.color),
-        // Projected screen coords
+        born: !animateGrowth,
+        _parent: null,
         sx: 0, sy: 0, sz: 0, scale: 1, visible: true,
       };
       activeNodes.push(node);
@@ -1214,28 +1291,27 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       activeEdges.push({ source: s, target: t, kind: e.kind });
     }
 
+    // Finer, crisper node sizes matching the delicate neural-constellation look
     for (const n of activeNodes) {
       if (n.type === "index") {
-        n.radius = 7.5 + Math.min(7, Math.sqrt(n.degree) * 1.15);
+        n.radius = 4.2 + Math.min(4.6, Math.sqrt(n.degree) * 0.72);
       } else if (n.type === "note") {
-        n.radius = 4.6 + Math.min(5.2, Math.sqrt(n.degree) * 0.8);
+        n.radius = 2.4 + Math.min(3.2, Math.sqrt(n.degree) * 0.48);
       } else if (n.type === "project") {
-        n.radius = 5.0 + Math.min(4.5, Math.sqrt(n.degree) * 0.85);
+        n.radius = 3.0 + Math.min(2.8, Math.sqrt(n.degree) * 0.5);
       } else {
-        n.radius = 2.8 + Math.min(3.6, Math.sqrt(n.degree) * 0.65);
+        n.radius = 1.6 + Math.min(2.0, Math.sqrt(n.degree) * 0.36);
       }
     }
 
     updateStatsBar();
 
-    if (runWarmup) {
-      simAlpha = 1.0;
-      const steps = activeNodes.length > 500 ? 80 : 115;
-      for (let i = 0; i < steps; i++) stepPhysics(true);
-      simAlpha = 0.25;
-      fitToScreen(false);
+    if (animateGrowth) {
+      startGrowthAnimation();
     } else {
-      simAlpha = Math.max(simAlpha, 0.35);
+      for (const n of activeNodes) n.born = true;
+      isGrowing = false;
+      simAlpha = Math.max(simAlpha, 0.45);
     }
   }
 
@@ -1267,7 +1343,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
         this.cx = b.x; this.cy = b.y; this.cz = b.z;
         return;
       }
-      if (depth > 12) {
+      if (depth > 10) {
         const m = this.mass + 1;
         this.cx = (this.cx * this.mass + b.x) / m;
         this.cy = (this.cy * this.mass + b.y) / m;
@@ -1328,64 +1404,73 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   let simAlpha = 1.0;
 
   function stepPhysics(isWarmup = false) {
-    const N = activeNodes.length;
-    if (N === 0) return;
+    const bornNodes = [];
+    for (let i = 0; i < activeNodes.length; i++) {
+      if (activeNodes[i].born) bornNodes.push(activeNodes[i]);
+    }
+    const N = bornNodes.length;
+    if (N <= 1) return;
 
     let minX = Infinity, minY = Infinity, minZ = Infinity;
     let maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity;
     for (let i = 0; i < N; i++) {
-      const n = activeNodes[i];
+      const n = bornNodes[i];
       if (n.x < minX) minX = n.x; if (n.x > maxX) maxX = n.x;
       if (n.y < minY) minY = n.y; if (n.y > maxY) maxY = n.y;
       if (n.z < minZ) minZ = n.z; if (n.z > maxZ) maxZ = n.z;
     }
     const size = Math.max(maxX - minX, maxY - minY, maxZ - minZ, 120) + 40;
     const oct = new OctNode(minX - 20, minY - 20, minZ - 20, size);
-    for (let i = 0; i < N; i++) oct.insert(activeNodes[i]);
+    for (let i = 0; i < N; i++) oct.insert(bornNodes[i]);
 
-    const repelBase = (activeNodes.length > 500 ? 1500 : 2100) * config.repelScale;
+    // Pure organic 3D repulsion (NO artificial sphere anchors -> real neural-web & fan-petal shape!)
+    const repelBase = (N > 450 ? 2200 : 2700) * config.repelScale;
     const alpha = isWarmup ? Math.max(0.38, simAlpha) : simAlpha;
 
     for (let i = 0; i < N; i++) {
-      const n = activeNodes[i];
-      const rFactor = n.type === "index" ? 1.45 : n.type === "tag" ? 0.72 : 1.0;
-      oct.applyForce(n, repelBase * rFactor * alpha, 0.85);
+      const n = bornNodes[i];
+      const rFactor = n.type === "index" ? 1.7 : n.type === "tag" ? 0.65 : 1.05;
+      oct.applyForce(n, repelBase * rFactor * alpha, 0.95);
 
-      const anc = chapterAnchors.get(n.chapter);
-      if (anc) {
-        const pull = (n.type === "index" ? 0.025 : n.type === "note" ? 0.015 : 0.009) * alpha;
-        n.vx += (anc.x - n.x) * pull;
-        n.vy += (anc.y - n.y) * pull;
-        n.vz += (anc.z - n.z) * pull;
-      }
-
-      n.vx -= n.x * 0.003 * alpha;
-      n.vy -= n.y * 0.003 * alpha;
-      n.vz -= n.z * 0.003 * alpha;
+      // Very gentle centering so outer arms & petal clusters can stretch organically
+      n.vx -= n.x * 0.0014 * alpha;
+      n.vy -= n.y * 0.0014 * alpha;
+      n.vz -= n.z * 0.0014 * alpha;
     }
 
     for (let i = 0; i < activeEdges.length; i++) {
       const e = activeEdges[i];
       const s = e.source, t = e.target;
+      if (!s.born || !t.born) continue;
       const dx = t.x - s.x;
       const dy = t.y - s.y;
       const dz = t.z - s.z;
       const dist = Math.sqrt(dx * dx + dy * dy + dz * dz) || 0.01;
 
-      let targetDist = 80;
-      let k = 0.042;
+      let targetDist = 115;
+      let k = 0.032;
       if (e.kind === "tag") {
-        targetDist = 48;
-        k = 0.032;
+        // Tight delicate petal fans around notes
+        targetDist = 28;
+        k = 0.055;
       } else if (e.kind === "project") {
-        targetDist = 85;
-        k = 0.024;
+        targetDist = 64;
+        k = 0.032;
       } else if (e.kind === "nav") {
-        targetDist = 130;
+        targetDist = 150;
         k = 0.008;
       } else if (s.chapter === t.chapter) {
-        targetDist = 58;
-        k = 0.062;
+        // Cohesive chapter sub-constellations
+        targetDist = s.type === "index" || t.type === "index" ? 54 : 40;
+        k = 0.072;
+      } else if (s.id === "note:00 - Accueil" || t.id === "note:00 - Accueil") {
+        // Accueil -> Chapter Indexes backbone
+        targetDist = 130;
+        k = 0.038;
+      } else {
+        // Cross-chapter bridges (long sweeping filaments)
+        targetDist = 135;
+        k = 0.024;
       }
 
       const force = (dist - targetDist) * k * alpha;
@@ -1396,23 +1481,23 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       t.vx -= fx; t.vy -= fy; t.vz -= fz;
     }
 
-    const damping = isWarmup ? 0.80 : 0.84;
+    const damping = isWarmup ? 0.80 : 0.83;
     for (let i = 0; i < N; i++) {
-      const n = activeNodes[i];
+      const n = bornNodes[i];
       if (n === draggedNode) {
         n.vx = 0; n.vy = 0; n.vz = 0;
         continue;
       }
       n.vx *= damping; n.vy *= damping; n.vz *= damping;
       const speed = Math.sqrt(n.vx * n.vx + n.vy * n.vy + n.vz * n.vz);
-      if (speed > 28) {
-        const s = 28 / speed;
-        n.vx *= s; n.vy *= s; n.vz *= s;
+      if (speed > 26) {
+        const sc = 26 / speed;
+        n.vx *= sc; n.vy *= sc; n.vz *= sc;
       }
       n.x += n.vx; n.y += n.vy; n.z += n.vz;
     }
 
-    simAlpha = Math.max(0.012, simAlpha * 0.992);
+    simAlpha = Math.max(0.01, simAlpha * (isGrowing ? 0.996 : 0.988));
   }
 
   // ---------- 3D Projection Helpers ----------
@@ -1560,6 +1645,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   function fitToScreen(animate = true) {
     let cx = 0, cy = 0, cz = 0, count = 0;
     for (const n of activeNodes) {
+      if (!n.born) continue;
       if (config.activeChapter && n.chapter !== config.activeChapter) continue;
       cx += n.x; cy += n.y; cz += n.z; count++;
     }
@@ -1568,6 +1654,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
     let maxR = 120;
     for (const n of activeNodes) {
+      if (!n.born) continue;
       if (config.activeChapter && n.chapter !== config.activeChapter) continue;
       const d = Math.hypot(n.x - cx, n.y - cy, n.z - cz);
       if (d > maxR) maxR = d;
@@ -1776,18 +1863,23 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     fitToScreen(true);
   };
 
-  // ---------- Mode Switcher ----------
+  // ---------- Mode Switcher (NO growth replay when switching modes!) ----------
   document.querySelectorAll(".mode-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       config.mode = btn.dataset.mode;
       selectNode(null);
-      rebuildActiveGraph(true);
+      rebuildActiveGraph(false);
+      fitToScreen(true);
     });
   });
 
   // ---------- Controls & Settings ----------
+  document.getElementById("btn-replay").onclick = () => {
+    selectNode(null);
+    startGrowthAnimation();
+  };
   document.getElementById("btn-fit").onclick = () => fitToScreen(true);
   document.getElementById("btn-rotate").onclick = (e) => {
     config.autoRotate = !config.autoRotate;
@@ -1846,12 +1938,54 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     }
   });
 
-  // ---------- 3D Render Loop ----------
+  // Cached 1st-degree label set (avoids re-allocating a Set every animation frame)
+  let cachedFocusId = null;
+  let cachedFirstDegreeIds = null;
+
+  function getFirstDegreeLabelIds(focus) {
+    if (!focus) {
+      cachedFocusId = null;
+      cachedFirstDegreeIds = null;
+      return null;
+    }
+    if (focus.id === cachedFocusId && cachedFirstDegreeIds) {
+      return cachedFirstDegreeIds;
+    }
+    const ids = new Set([focus.id]);
+    const rawNeighbors = adjMap.get(focus.id);
+    if (rawNeighbors) {
+      if (focus.id === "note:00 - Accueil") {
+        for (const nid of rawNeighbors) {
+          const nb = nodeById.get(nid);
+          if (nb && nb.type === "index") ids.add(nid);
+        }
+      } else if (focus.type === "index") {
+        for (const nid of rawNeighbors) {
+          const nb = nodeById.get(nid);
+          if (nb && (nb.type === "note" || nb.id === "note:00 - Accueil")) ids.add(nid);
+        }
+      } else {
+        for (const nid of rawNeighbors) ids.add(nid);
+      }
+    }
+    cachedFocusId = focus.id;
+    cachedFirstDegreeIds = ids;
+    return ids;
+  }
+
+  // Reusable projection buffer & edge buckets (zero GC pressure per frame)
+  const visibleNodes = [];
+  const edgeNear = [];
+  const edgeMid = [];
+  const edgeFar = [];
+  const edgeFocus = [];
+
+  // ---------- 3D Render Loop (Batched & Optimized for 60 FPS) ----------
   function render() {
     requestAnimationFrame(render);
 
     if (config.autoRotate && !dragMode && !selectedNode) {
-      cam.tyaw += 0.0022;
+      cam.tyaw += 0.0020;
     }
 
     // Smooth camera damping
@@ -1862,251 +1996,213 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     cam.ty += (cam.tty - cam.ty) * 0.12;
     cam.tz += (cam.ttz - cam.tz) * 0.12;
 
-    if (!config.paused && simAlpha > 0.013) {
-      stepPhysics(false);
+    if (!config.paused) {
+      if (isGrowing) advanceGrowth();
+      if (simAlpha > 0.015) stepPhysics(false);
     }
 
-    ctx.save();
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.globalCompositeOperation = "source-over";
+    ctx.globalAlpha = 1;
 
-    // Rich midnight-blue to indigo-violet background (less dark, atmospheric)
-    const bgLin = ctx.createLinearGradient(0, 0, W, H);
-    bgLin.addColorStop(0.0, "#101738");   // Bleu nuit profond
-    bgLin.addColorStop(0.48, "#171842");  // Indigo nuit
-    bgLin.addColorStop(1.0, "#241646");   // Violet nuit
-    ctx.fillStyle = bgLin;
-    ctx.fillRect(0, 0, W, H);
-
-    // Soft central violet-blue ambient lift
-    const bgRad = ctx.createRadialGradient(W * 0.5, H * 0.48, 20, W * 0.5, H * 0.5, Math.max(W, H) * 0.65);
-    bgRad.addColorStop(0.0, "rgba(108, 92, 231, 0.15)");
-    bgRad.addColorStop(0.55, "rgba(56, 65, 148, 0.06)");
-    bgRad.addColorStop(1.0, "rgba(12, 10, 32, 0.22)");
-    ctx.fillStyle = bgRad;
+    // Deep obsidian-black background from video (ultra fast single fillRect)
+    ctx.fillStyle = "#050508";
     ctx.fillRect(0, 0, W, H);
 
     const basis = getCameraBasis();
+    const rx = basis.rx, ry = basis.ry, rz = basis.rz;
+    const ux = basis.ux, uy = basis.uy, uz = basis.uz;
+    const fx = basis.fx, fy = basis.fy, fz = basis.fz;
+    const halfW = W * 0.5, halfH = H * 0.5;
+    const ctxX = cam.tx, ctxY = cam.ty, ctxZ = cam.tz;
+    const cDist = cam.dist, cFov = cam.fov;
 
-    // Subtle 3D background stars for parallax depth
-    ctx.fillStyle = "#c9d1ff";
-    for (let i = 0; i < bgStars.length; i++) {
-      const st = bgStars[i];
-      const p = projectPoint(st.x, st.y, st.z, basis);
-      if (!p || p.sx < -10 || p.sx > W + 10 || p.sy < -10 || p.sy > H + 10) continue;
-      ctx.globalAlpha = st.alpha;
-      ctx.beginPath();
-      ctx.arc(p.sx, p.sy, st.size, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-
-    // Project all nodes
-    const visibleNodes = [];
-    for (let i = 0; i < activeNodes.length; i++) {
+    // Project all born nodes in-place (zero object allocations)
+    visibleNodes.length = 0;
+    for (let i = 0, len = activeNodes.length; i < len; i++) {
       const n = activeNodes[i];
-      const p = projectPoint(n.x, n.y, n.z, basis);
-      if (!p || p.sx < -80 || p.sx > W + 80 || p.sy < -80 || p.sy > H + 80) {
+      if (!n.born) { n.visible = false; continue; }
+      const dx = n.x - ctxX, dy = n.y - ctxY, dz = n.z - ctxZ;
+      const cz = dx * fx + dy * fy + dz * fz + cDist;
+      if (cz < 20) { n.visible = false; continue; }
+      const scale = cFov / cz;
+      const sx = halfW + (dx * rx + dy * ry + dz * rz) * scale;
+      const sy = halfH + (dx * ux + dy * uy + dz * uz) * scale;
+      if (sx < -60 || sx > W + 60 || sy < -60 || sy > H + 60) {
         n.visible = false;
         continue;
       }
-      n.sx = p.sx;
-      n.sy = p.sy;
-      n.sz = p.sz;
-      n.scale = p.scale;
-      n.visible = true;
+      n.sx = sx; n.sy = sy; n.sz = cz; n.scale = scale; n.visible = true;
       visibleNodes.push(n);
     }
 
-    // Painter's algorithm: sort back-to-front (largest sz first)
+    // Painter's algorithm: sort back-to-front
     visibleNodes.sort((a, b) => b.sz - a.sz);
 
     const focusNode = hoveredNode || selectedNode;
     const focusSet = focusNode ? adjMap.get(focusNode.id) : null;
+    const activeChap = config.activeChapter;
 
-    const isHighlighted = (n) => {
-      if (focusNode) return n === focusNode || (focusSet && focusSet.has(n.id));
-      if (config.activeChapter) return n.chapter === config.activeChapter;
-      return true;
-    };
+    // 1. Batched 3D Edges: 4 stroke() calls total instead of 1,800 -> massive FPS boost!
+    edgeNear.length = 0;
+    edgeMid.length = 0;
+    edgeFar.length = 0;
+    edgeFocus.length = 0;
 
-    // Depth fade helper: nodes closer to camera are crisp, far nodes soften into the night-violet mist
-    const depthFactor = (sz) => {
-      const norm = (sz - cam.dist * 0.45) / (cam.dist * 1.15);
-      return Math.max(0.28, Math.min(1.0, 1.08 - norm * 0.65));
-    };
+    const zNearCut = cDist * 0.88;
+    const zMidCut = cDist * 1.18;
 
-    // 1. Draw crisp 3D edges (normal blending -> no blown-out glow!)
-    ctx.lineCap = "round";
-    for (let i = 0; i < activeEdges.length; i++) {
+    for (let i = 0, len = activeEdges.length; i < len; i++) {
       const e = activeEdges[i];
       const s = e.source, t = e.target;
       if (!s.visible || !t.visible) continue;
 
-      const midZ = (s.sz + t.sz) * 0.5;
-      const df = depthFactor(midZ);
-
-      let alpha = config.edgeAlpha * df;
-      let width = (e.kind === "body" ? 1.15 : 0.75) * Math.min(1.5, (s.scale + t.scale) * 0.55);
-
       if (focusNode) {
-        const direct = s === focusNode || t === focusNode;
-        if (direct) {
-          alpha = Math.min(0.92, config.edgeAlpha * 3.2);
-          width = Math.max(1.5, width * 1.6);
-        } else {
-          alpha = 0.025;
-          width = 0.5;
-        }
-      } else if (config.activeChapter) {
-        const inChap = s.chapter === config.activeChapter && t.chapter === config.activeChapter;
-        const touchChap = s.chapter === config.activeChapter || t.chapter === config.activeChapter;
-        alpha = inChap ? Math.min(0.6, config.edgeAlpha * 1.9 * df) : touchChap ? config.edgeAlpha * 0.4 * df : 0.02;
+        if (s === focusNode || t === focusNode) edgeFocus.push(e);
+        else edgeFar.push(e);
+      } else if (activeChap) {
+        if (s.chapter === activeChap && t.chapter === activeChap) edgeFocus.push(e);
+        else if (s.chapter === activeChap || t.chapter === activeChap) edgeMid.push(e);
+        else edgeFar.push(e);
+      } else {
+        const midZ = (s.sz + t.sz) * 0.5;
+        if (midZ < zNearCut) edgeNear.push(e);
+        else if (midZ < zMidCut) edgeMid.push(e);
+        else edgeFar.push(e);
       }
-
-      if (alpha < 0.015) continue;
-
-      const [r, g, b] = s.rgb;
-      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(3)})`;
-      ctx.lineWidth = Math.max(0.45, width);
-      ctx.beginPath();
-      ctx.moveTo(s.sx, s.sy);
-      ctx.lineTo(t.sx, t.sy);
-      ctx.stroke();
     }
 
-    // 2. Draw 3D Spheres (back-to-front) with minimal, refined halo
-    for (let i = 0; i < visibleNodes.length; i++) {
-      const n = visibleNodes[i];
-      const hi = isHighlighted(n);
-      const df = depthFactor(n.sz);
-      const r = Math.max(1.8, n.radius * n.scale);
+    const ea = config.edgeAlpha;
+    const drawEdgeBatch = (arr, colorStr, lineW) => {
+      if (!arr.length) return;
+      ctx.strokeStyle = colorStr;
+      ctx.lineWidth = lineW;
+      ctx.beginPath();
+      for (let i = 0, len = arr.length; i < len; i++) {
+        const e = arr[i];
+        ctx.moveTo(e.source.sx, e.source.sy);
+        ctx.lineTo(e.target.sx, e.target.sy);
+      }
+      ctx.stroke();
+    };
 
-      // Subtle optional halo (much lighter than before)
-      if (config.glow > 0.01 && hi) {
+    if (focusNode) {
+      drawEdgeBatch(edgeFar, "rgba(165, 168, 195, 0.04)", 0.55);
+      drawEdgeBatch(edgeFocus, `rgba(216, 200, 255, ${Math.min(0.9, ea * 3.1).toFixed(2)})`, 1.25);
+    } else if (activeChap) {
+      drawEdgeBatch(edgeFar, "rgba(165, 168, 195, 0.035)", 0.5);
+      drawEdgeBatch(edgeMid, `rgba(180, 182, 210, ${(ea * 0.45).toFixed(2)})`, 0.65);
+      drawEdgeBatch(edgeFocus, `rgba(210, 200, 250, ${Math.min(0.75, ea * 2.0).toFixed(2)})`, 0.95);
+    } else {
+      // Crisp silvery-lavender Obsidian web filaments in 3 depth tiers
+      drawEdgeBatch(edgeFar, `rgba(155, 158, 184, ${(ea * 0.38).toFixed(2)})`, 0.55);
+      drawEdgeBatch(edgeMid, `rgba(178, 180, 206, ${(ea * 0.72).toFixed(2)})`, 0.72);
+      drawEdgeBatch(edgeNear, `rgba(205, 204, 232, ${Math.min(0.85, ea * 1.15).toFixed(2)})`, 0.92);
+    }
+
+    // 2. Draw Crisp 3D Nodes (back-to-front)
+    const glowVal = config.glow;
+    const zMin = cDist * 0.45;
+    const zRangeInv = 1 / (cDist * 1.15);
+
+    for (let i = 0, len = visibleNodes.length; i < len; i++) {
+      const n = visibleNodes[i];
+      const hi = focusNode
+        ? (n === focusNode || (focusSet && focusSet.has(n.id)))
+        : (activeChap ? n.chapter === activeChap : true);
+
+      let df = 1.08 - (n.sz - zMin) * zRangeInv * 0.65;
+      if (df < 0.30) df = 0.30;
+      else if (df > 1.0) df = 1.0;
+
+      const r = Math.max(1.4, n.radius * n.scale);
+
+      if (glowVal > 0.01 && hi) {
         const halo = getHaloSprite(n.color);
-        const hr = r * (1.8 + config.glow * 1.6);
-        ctx.globalAlpha = Math.min(0.65, config.glow * 0.75 * df);
+        const hr = r * (1.6 + glowVal * 1.6);
+        ctx.globalAlpha = Math.min(0.55, glowVal * 0.7 * df);
         ctx.drawImage(halo, n.sx - hr, n.sy - hr, hr * 2, hr * 2);
       }
 
-      // Crisp 3D shaded sphere (or diamond for BTS projects)
-      ctx.globalAlpha = hi ? (0.35 + 0.65 * df) : 0.14;
+      ctx.globalAlpha = hi ? (0.38 + 0.62 * df) : 0.12;
 
       if (n.type === "project") {
         ctx.fillStyle = n === focusNode ? "#ffffff" : n.color;
         ctx.beginPath();
-        ctx.moveTo(n.sx, n.sy - r * 1.15);
-        ctx.lineTo(n.sx + r * 1.15, n.sy);
-        ctx.lineTo(n.sx, n.sy + r * 1.15);
-        ctx.lineTo(n.sx - r * 1.15, n.sy);
+        const dr = r * 1.15;
+        ctx.moveTo(n.sx, n.sy - dr);
+        ctx.lineTo(n.sx + dr, n.sy);
+        ctx.lineTo(n.sx, n.sy + dr);
+        ctx.lineTo(n.sx - dr, n.sy);
         ctx.closePath();
         ctx.fill();
-        ctx.strokeStyle = "rgba(255,255,255,0.45)";
-        ctx.lineWidth = 0.9;
-        ctx.stroke();
       } else {
         const sprite = getSphereSprite(n.color);
         ctx.drawImage(sprite, n.sx - r, n.sy - r, r * 2, r * 2);
       }
 
       if (n === selectedNode || n === hoveredNode) {
-        ctx.globalAlpha = 0.96;
+        ctx.globalAlpha = 0.95;
         ctx.strokeStyle = "#ffffff";
-        ctx.lineWidth = 1.8;
+        ctx.lineWidth = 1.5;
         ctx.beginPath();
-        ctx.arc(n.sx, n.sy, r + 4, 0, Math.PI * 2);
+        ctx.arc(n.sx, n.sy, r + 3.5, 0, Math.PI * 2);
         ctx.stroke();
       }
-    }
-
-    // Helper: 1st-degree module labels for the active node (hovered or selected)
-    function getFirstDegreeLabelIds(focus) {
-      if (!focus) return null;
-      const ids = new Set([focus.id]);
-      const rawNeighbors = adjMap.get(focus.id);
-      if (!rawNeighbors) return ids;
-
-      if (focus.id === "note:00 - Accueil") {
-        // Sur Accueil : montrer uniquement les index de langages / chapitres (1er degré)
-        for (const nid of rawNeighbors) {
-          const nb = nodeById.get(nid);
-          if (nb && nb.type === "index") ids.add(nid);
-        }
-      } else if (focus.type === "index") {
-        // Sur un index de langage : montrer ses fiches directes + Accueil
-        for (const nid of rawNeighbors) {
-          const nb = nodeById.get(nid);
-          if (nb && (nb.type === "note" || nb.id === "note:00 - Accueil")) ids.add(nid);
-        }
-      } else {
-        // Sur une fiche, un tag ou un projet : montrer ses voisins directs (1er degré)
-        for (const nid of rawNeighbors) {
-          ids.add(nid);
-        }
-      }
-      return ids;
     }
 
     const firstDegreeLabelIds = getFirstDegreeLabelIds(focusNode);
 
     // 3. Draw Crisp Labels (hovered/selected node + its 1st-degree modules only)
-    ctx.globalAlpha = 1;
-    ctx.textAlign = "center";
-    ctx.textBaseline = "top";
+    if (firstDegreeLabelIds || config.showKeyLabels) {
+      ctx.globalAlpha = 1;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
 
-    for (let i = 0; i < visibleNodes.length; i++) {
-      const n = visibleNodes[i];
-      const isPrimary = n === focusNode;
-      const isFirstDegree = firstDegreeLabelIds && firstDegreeLabelIds.has(n.id);
-      const showAlwaysIndex = config.showKeyLabels && n.type === "index" && n.scale > 0.45 && !focusNode;
+      for (let i = 0, len = visibleNodes.length; i < len; i++) {
+        const n = visibleNodes[i];
+        const isPrimary = n === focusNode;
+        const isFirstDegree = firstDegreeLabelIds && firstDegreeLabelIds.has(n.id);
+        const showAlwaysIndex = config.showKeyLabels && n.type === "index" && n.scale > 0.45 && !focusNode;
 
-      if (!isFirstDegree && !showAlwaysIndex) continue;
-      if (config.activeChapter && n.chapter !== config.activeChapter && !isFirstDegree) continue;
+        if (!isFirstDegree && !showAlwaysIndex) continue;
+        if (activeChap && n.chapter !== activeChap && !isFirstDegree) continue;
 
-      const r = Math.max(2, n.radius * n.scale);
-      const fontSize = isPrimary ? 13.5 : isFirstDegree ? 11.5 : Math.max(10, Math.min(13, 12 * Math.pow(n.scale, 0.25)));
-      ctx.font = `${isPrimary || n.type === "index" ? "700" : "500"} ${fontSize.toFixed(1)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        const r = Math.max(2, n.radius * n.scale);
+        const fontSize = isPrimary ? 13.5 : isFirstDegree ? 11.5 : 11.5;
+        ctx.font = `${isPrimary || n.type === "index" ? "700" : "500"} ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
 
-      const labelY = n.sy + r + (isPrimary ? 7 : 5);
+        const labelY = n.sy + r + (isPrimary ? 7 : 5);
 
-      if (isPrimary) {
-        const textW = ctx.measureText(n.label).width;
-        const padX = 9, padY = 4;
-        const boxX = n.sx - textW / 2 - padX;
-        const boxY = labelY - padY;
-        const boxW = textW + padX * 2;
-        const boxH = fontSize + padY * 2;
-
-        ctx.fillStyle = "rgba(16, 18, 44, 0.94)";
-        ctx.strokeStyle = n.color;
-        ctx.lineWidth = 1.4;
-        ctx.beginPath();
-        ctx.roundRect(boxX, boxY, boxW, boxH, 7);
-        ctx.fill();
-        ctx.stroke();
-
-        ctx.fillStyle = "#ffffff";
-        ctx.fillText(n.label, n.sx, labelY);
-      } else if (isFirstDegree) {
-        const textW = ctx.measureText(n.label).width;
-        const padX = 6, padY = 2.5;
-        ctx.fillStyle = "rgba(16, 18, 44, 0.78)";
-        ctx.beginPath();
-        ctx.roundRect(n.sx - textW / 2 - padX, labelY - padY, textW + padX * 2, fontSize + padY * 2, 5);
-        ctx.fill();
-
-        ctx.fillStyle = "#eef0ff";
-        ctx.fillText(n.label, n.sx, labelY);
-      } else {
-        ctx.fillStyle = "rgba(12, 14, 36, 0.85)";
-        ctx.fillText(n.label, n.sx + 1, labelY + 1);
-        ctx.fillStyle = "#f4f0ff";
-        ctx.fillText(n.label, n.sx, labelY);
+        if (isPrimary) {
+          const textW = ctx.measureText(n.label).width;
+          const padX = 9, padY = 4;
+          ctx.fillStyle = "rgba(10, 10, 16, 0.94)";
+          ctx.strokeStyle = n.color;
+          ctx.lineWidth = 1.3;
+          ctx.beginPath();
+          ctx.roundRect(n.sx - textW / 2 - padX, labelY - padY, textW + padX * 2, fontSize + padY * 2, 7);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = "#ffffff";
+          ctx.fillText(n.label, n.sx, labelY);
+        } else if (isFirstDegree) {
+          const textW = ctx.measureText(n.label).width;
+          const padX = 6, padY = 2.5;
+          ctx.fillStyle = "rgba(10, 10, 16, 0.80)";
+          ctx.beginPath();
+          ctx.roundRect(n.sx - textW / 2 - padX, labelY - padY, textW + padX * 2, fontSize + padY * 2, 5);
+          ctx.fill();
+          ctx.fillStyle = "#ececf6";
+          ctx.fillText(n.label, n.sx, labelY);
+        } else {
+          ctx.fillStyle = "rgba(5, 5, 8, 0.88)";
+          ctx.fillText(n.label, n.sx + 1, labelY + 1);
+          ctx.fillStyle = "#e6e5f2";
+          ctx.fillText(n.label, n.sx, labelY);
+        }
       }
     }
-
-    ctx.restore();
   }
 
   rebuildActiveGraph(true);
