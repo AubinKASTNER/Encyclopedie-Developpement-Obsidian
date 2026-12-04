@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Générateur du graphe interactif de l'Encyclopédie du Développement.
+Générateur du graphe 3D interactif de l'Encyclopédie du Développement.
 Scanne toutes les notes Markdown du coffre Obsidian et génère un fichier HTML
 autonome (graph-encyclopedie.html) ouvrable instantanément en local sans serveur.
 
@@ -19,29 +19,29 @@ VAULT_DIR = os.path.join(BASE_DIR, "Encyclopedie-Developpement")
 OUTPUT_HTML = os.path.join(BASE_DIR, "graph-encyclopedie.html")
 
 CHAPTER_COLORS = {
-    "00 - Sommaire": "#ffe082",
-    "01 - C♯": "#ff6a00",
-    "02 - VB.NET": "#ff9e2c",
-    "03 - C++": "#ff3b5c",
-    "04 - Python": "#ffb800",
-    "05 - PHP": "#e040fb",
-    "06 - JavaScript": "#ffd60a",
-    "07 - HTML & CSS": "#ff5722",
-    "08 - SQL & Bases de Données": "#00d2ff",
-    "09 - Rust": "#ff4d00",
-    "10 - TypeScript": "#3b82f6",
-    "11 - Go": "#22d3ee",
-    "12 - JSON": "#a3e635",
-    "13 - YAML": "#f472b6",
-    "14 - XML": "#fb923c",
-    "15 - Diagrammes et Modélisation": "#c084fc",
-    "16 - OS": "#10b981",
-    "17 - Docker": "#38bdf8",
-    "18 - Apache": "#f43f5e",
-    "19 - Git": "#fb7185",
+    "00 - Sommaire": "#f8e4a0",
+    "01 - C♯": "#ff7a33",
+    "02 - VB.NET": "#ffa94d",
+    "03 - C++": "#ff4d6d",
+    "04 - Python": "#ffd147",
+    "05 - PHP": "#d966ff",
+    "06 - JavaScript": "#ffe066",
+    "07 - HTML & CSS": "#ff6b4a",
+    "08 - SQL & Bases de Données": "#38d9f5",
+    "09 - Rust": "#f76734",
+    "10 - TypeScript": "#5c9cff",
+    "11 - Go": "#4be0e8",
+    "12 - JSON": "#a9e34b",
+    "13 - YAML": "#f783ac",
+    "14 - XML": "#ff9248",
+    "15 - Diagrammes et Modélisation": "#b197fc",
+    "16 - OS": "#38d9a9",
+    "17 - Docker": "#66b8ff",
+    "18 - Apache": "#ff6384",
+    "19 - Git": "#ff8787",
 }
 
-DEFAULT_COLOR = "#ff8a3d"
+DEFAULT_COLOR = "#8da2fb"
 
 
 def parse_frontmatter_fallback(raw: str) -> dict:
@@ -120,7 +120,6 @@ def extract_summary(body: str) -> str:
     if buf:
         summary = clean_markdown(" ".join(buf))
         return summary[:320] + ("…" if len(summary) > 320 else "")
-    # Fallback: first non-empty paragraph
     for line in lines:
         s = line.strip()
         if s and not s.startswith("#") and not s.startswith(">") and not s.startswith("---") and not s.startswith("|"):
@@ -142,9 +141,7 @@ def extract_wikilinks(body: str):
 
         kind = "nav" if in_nav else "body"
         for m in re.finditer(r"\[\[([^\]]+)\]\]", line):
-            raw = m.group(1)
-            # Handle escaped pipe in markdown tables: [[target\|alias]]
-            raw = raw.replace("\\|", "|")
+            raw = m.group(1).replace("\\|", "|")
             target = raw.split("|", 1)[0].split("#", 1)[0].strip()
             if target:
                 results.append((target, kind))
@@ -159,7 +156,6 @@ def build_graph_data():
     notes_by_stem = {}
     notes_by_lower = {}
     alias_map = {}
-
     raw_notes = []
 
     for fpath in md_files:
@@ -171,11 +167,8 @@ def build_graph_data():
             text = fp.read()
 
         fm, body = parse_frontmatter(text)
-
-        # First H1 title
         h1_match = re.search(r"^#\s+(.+)$", body, re.M)
         title = clean_markdown(h1_match.group(1)) if h1_match else stem
-        # Short display label for the canvas
         short_label = re.sub(r"^\d+\s*-\s*", "", stem).strip()
 
         headings = [
@@ -230,7 +223,6 @@ def build_graph_data():
     edges = []
     edge_dedup = set()
 
-    # 1. Add note nodes
     for n in raw_notes:
         nodes.append(
             {
@@ -251,7 +243,6 @@ def build_graph_data():
             }
         )
 
-    # 2. Add note-to-note wikilink edges
     for n in raw_notes:
         src = n["id"]
         for target_raw, kind in n["raw_links"]:
@@ -265,8 +256,6 @@ def build_graph_data():
             )
             if not dst or dst == src:
                 continue
-            # Keep strongest kind if duplicate ('body' > 'nav')
-            pair = (src, dst)
             if (src, dst, "body") in edge_dedup:
                 continue
             if kind == "nav" and (src, dst, "nav") in edge_dedup:
@@ -274,7 +263,6 @@ def build_graph_data():
             edge_dedup.add((src, dst, kind))
             edges.append({"source": src, "target": dst, "kind": kind})
 
-    # 3. Build Tag nodes (colored by dominant chapter of notes using that tag)
     tag_notes = defaultdict(list)
     tag_chapters = defaultdict(Counter)
     for n in raw_notes:
@@ -307,7 +295,6 @@ def build_graph_data():
         for nid in note_ids:
             edges.append({"source": nid, "target": tag_id, "kind": "tag"})
 
-    # 4. Build Projet BTS nodes
     proj_notes = defaultdict(list)
     proj_chapters = defaultdict(Counter)
     for n in raw_notes:
@@ -371,18 +358,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Encyclopédie du Développement — Graphe de Connaissances</title>
+<title>Encyclopédie du Développement — Graphe 3D</title>
 <style>
   :root {
-    --bg: #020205;
-    --panel: rgba(10, 11, 18, 0.78);
-    --panel-strong: rgba(12, 13, 22, 0.92);
-    --border: rgba(255, 255, 255, 0.11);
-    --border-hover: rgba(255, 165, 60, 0.45);
-    --text: #f3f4f8;
-    --muted: #9aa0b4;
-    --accent: #ff7a18;
-    --accent2: #ffb800;
+    --bg: #121633;
+    --panel: rgba(20, 22, 50, 0.78);
+    --panel-strong: rgba(22, 22, 54, 0.92);
+    --border: rgba(180, 175, 255, 0.16);
+    --border-hover: rgba(167, 139, 250, 0.55);
+    --text: #f2f3fb;
+    --muted: #a6acd0;
+    --accent: #a78bfa;
+    --accent2: #c4b5fd;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -415,7 +402,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex;
     flex-direction: column;
     gap: 10px;
-    max-width: 340px;
+    max-width: 345px;
     pointer-events: none;
   }
   .hud-top-left > * { pointer-events: auto; }
@@ -427,7 +414,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border: 1px solid var(--border);
     border-radius: 14px;
     padding: 12px 15px;
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    box-shadow: 0 12px 36px rgba(8, 8, 28, 0.45);
   }
   .brand-title {
     display: flex;
@@ -439,42 +426,50 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .brand-dot {
     width: 10px; height: 10px; border-radius: 50%;
-    background: radial-gradient(circle, #fff 0%, #ff8a00 55%, #ff3b00 100%);
-    box-shadow: 0 0 12px #ff7a18, 0 0 24px #ff3b00;
+    background: radial-gradient(circle at 35% 35%, #ffffff 0%, #c4b5fd 45%, #7c3aed 100%);
+    box-shadow: 0 0 8px rgba(167, 139, 250, 0.65);
     flex-shrink: 0;
   }
+  .tag-3d {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: rgba(167, 139, 250, 0.2);
+    border: 1px solid rgba(167, 139, 250, 0.4);
+    color: var(--accent2);
+    margin-left: auto;
+  }
   .brand-stats {
-    margin-top: 4px;
+    margin-top: 5px;
     font-size: 11.5px;
     color: var(--muted);
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
   }
-  .brand-stats b { color: #e2e6f3; font-weight: 600; }
+  .brand-stats b { color: #e8ebff; font-weight: 600; }
 
   /* Search box */
-  .search-wrap {
-    position: relative;
-  }
+  .search-wrap { position: relative; }
   .search-input {
     width: 100%;
     background: var(--panel);
     backdrop-filter: blur(14px);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 10px 38px 10px 14px;
+    padding: 10px 48px 10px 14px;
     color: var(--text);
     font-size: 13px;
     outline: none;
     transition: border-color 0.2s, box-shadow 0.2s;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 8px 24px rgba(8, 8, 28, 0.38);
   }
   .search-input:focus {
     border-color: var(--border-hover);
-    box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.16), 0 8px 28px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.18), 0 8px 28px rgba(8, 8, 28, 0.5);
   }
-  .search-input::placeholder { color: #757c94; }
+  .search-input::placeholder { color: #8b92b8; }
   .search-kbd {
     position: absolute;
     right: 10px;
@@ -498,7 +493,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     max-height: 300px;
     overflow-y: auto;
     display: none;
-    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.75);
+    box-shadow: 0 18px 44px rgba(8, 8, 28, 0.65);
     z-index: 40;
   }
   .search-results.open { display: block; }
@@ -508,12 +503,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     gap: 9px;
     padding: 8px 12px;
     cursor: pointer;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 12.5px;
   }
-  .search-item:hover, .search-item.active {
-    background: rgba(255, 122, 24, 0.16);
-  }
+  .search-item:hover { background: rgba(167, 139, 250, 0.18); }
   .search-item-dot {
     width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
   }
@@ -533,7 +526,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border: 1px solid var(--border);
     border-radius: 11px;
     padding: 4px;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 8px 24px rgba(8, 8, 28, 0.38);
   }
   .mode-btn {
     flex: 1;
@@ -550,9 +543,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .mode-btn:hover { color: var(--text); }
   .mode-btn.active {
-    background: linear-gradient(135deg, rgba(255, 106, 0, 0.34), rgba(255, 184, 0, 0.22));
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.42), rgba(99, 102, 241, 0.34));
     color: #fff;
-    box-shadow: inset 0 0 0 1px rgba(255, 154, 60, 0.45);
+    box-shadow: inset 0 0 0 1px rgba(196, 181, 253, 0.45);
+  }
+
+  .hint-bar {
+    font-size: 11px;
+    color: rgba(186, 192, 228, 0.72);
+    padding-left: 4px;
   }
 
   /* Collapsible Legend (bottom-left) */
@@ -561,7 +560,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     bottom: 16px;
     left: 16px;
     z-index: 20;
-    max-width: 340px;
+    max-width: 345px;
   }
   .legend-toggle {
     background: var(--panel);
@@ -576,7 +575,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px rgba(8, 8, 28, 0.42);
   }
   .legend-toggle:hover { border-color: var(--border-hover); }
   .legend-panel {
@@ -589,7 +588,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     max-height: 46vh;
     overflow-y: auto;
     display: none;
-    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 16px 44px rgba(8, 8, 28, 0.62);
   }
   .legend-panel.open { display: block; }
   .legend-header {
@@ -623,25 +622,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border-radius: 8px;
     cursor: pointer;
     font-size: 11.5px;
-    color: #d8dcec;
+    color: #dde0f5;
     border: 1px solid transparent;
     transition: all 0.15s;
   }
-  .legend-chip:hover { background: rgba(255, 255, 255, 0.06); }
+  .legend-chip:hover { background: rgba(255, 255, 255, 0.07); }
   .legend-chip.active {
-    background: rgba(255, 255, 255, 0.12);
-    border-color: rgba(255, 255, 255, 0.25);
+    background: rgba(167, 139, 250, 0.18);
+    border-color: rgba(196, 181, 253, 0.42);
     color: #fff;
   }
   .legend-chip.dim { opacity: 0.35; }
-  .legend-dot {
-    width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0;
-  }
-  .legend-count {
-    margin-left: auto;
-    font-size: 10px;
-    color: var(--muted);
-  }
+  .legend-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .legend-count { margin-left: auto; font-size: 10px; color: var(--muted); }
 
   /* Bottom-right quick controls */
   .controls-bar {
@@ -670,15 +663,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     justify-content: center;
     gap: 6px;
     transition: all 0.16s;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px rgba(8, 8, 28, 0.42);
   }
   .ctrl-btn:hover {
     border-color: var(--border-hover);
-    background: rgba(25, 27, 42, 0.9);
+    background: rgba(34, 34, 74, 0.9);
   }
   .ctrl-btn.active {
     border-color: var(--accent);
     color: var(--accent2);
+    background: rgba(124, 58, 237, 0.25);
   }
 
   /* Settings popover */
@@ -694,7 +688,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border-radius: 14px;
     padding: 14px;
     display: none;
-    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.78);
+    box-shadow: 0 18px 48px rgba(8, 8, 28, 0.68);
   }
   .settings-panel.open { display: block; }
   .settings-title {
@@ -704,14 +698,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     color: var(--muted);
     margin-bottom: 10px;
   }
-  .setting-row {
-    margin-bottom: 11px;
-  }
+  .setting-row { margin-bottom: 11px; }
   .setting-row label {
     display: flex;
     justify-content: space-between;
     font-size: 12px;
-    color: #d8dcec;
+    color: #dde0f5;
     margin-bottom: 4px;
   }
   .setting-row input[type="range"] {
@@ -724,7 +716,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     align-items: center;
     justify-content: space-between;
     font-size: 12px;
-    color: #d8dcec;
+    color: #dde0f5;
     padding: 4px 0;
     cursor: pointer;
   }
@@ -744,7 +736,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--border);
     border-radius: 16px;
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8);
+    box-shadow: 0 24px 60px rgba(8, 8, 28, 0.7);
     display: flex;
     flex-direction: column;
     transform: translateX(calc(100% + 24px));
@@ -793,15 +785,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     line-height: 1.3;
     user-select: text;
   }
-  .inspector-actions {
-    display: flex;
-    gap: 8px;
-    margin-top: 2px;
-  }
+  .inspector-actions { display: flex; gap: 8px; margin-top: 2px; }
   .btn-primary {
     flex: 1;
-    background: linear-gradient(135deg, #ff6a00, #ffb800);
-    color: #0b0b10;
+    background: linear-gradient(135deg, #7c3aed, #6366f1);
+    color: #ffffff;
     border: none;
     border-radius: 9px;
     padding: 8px 12px;
@@ -812,9 +800,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     text-align: center;
     transition: filter 0.15s;
   }
-  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-primary:hover { filter: brightness(1.12); }
   .btn-secondary {
-    background: rgba(255, 255, 255, 0.07);
+    background: rgba(255, 255, 255, 0.08);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 9px;
@@ -845,30 +833,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .summary-box {
     font-size: 12.5px;
     line-height: 1.55;
-    color: #d6daea;
-    background: rgba(255, 255, 255, 0.04);
+    color: #dde1f7;
+    background: rgba(255, 255, 255, 0.05);
     border-left: 2px solid var(--accent);
     padding: 9px 11px;
     border-radius: 0 8px 8px 0;
   }
-  .pill-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 5px;
-  }
+  .pill-list { display: flex; flex-wrap: wrap; gap: 5px; }
   .pill {
     font-size: 11px;
     padding: 4px 8px;
     border-radius: 7px;
     background: rgba(255, 255, 255, 0.07);
-    border: 1px solid rgba(255, 255, 255, 0.09);
-    color: #e2e6f5;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e4e8fb;
     cursor: pointer;
     transition: all 0.14s;
   }
   .pill:hover {
-    background: rgba(255, 122, 24, 0.22);
-    border-color: rgba(255, 154, 60, 0.45);
+    background: rgba(167, 139, 250, 0.24);
+    border-color: rgba(196, 181, 253, 0.5);
   }
   .heading-list {
     list-style: none;
@@ -876,33 +860,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     flex-direction: column;
     gap: 4px;
     font-size: 12px;
-    color: #c8cde0;
+    color: #cfd4ef;
   }
   .heading-list li::before {
     content: "› ";
     color: var(--accent2);
     font-weight: 700;
   }
-  .neighbor-list {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
+  .neighbor-list { display: flex; flex-direction: column; gap: 4px; }
   .neighbor-item {
     display: flex;
     align-items: center;
     gap: 8px;
     padding: 6px 9px;
     border-radius: 8px;
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(255, 255, 255, 0.05);
     cursor: pointer;
     font-size: 12px;
-    color: #e4e8f7;
+    color: #e6e9fc;
     transition: background 0.14s;
   }
-  .neighbor-item:hover { background: rgba(255, 122, 24, 0.18); }
+  .neighbor-item:hover { background: rgba(167, 139, 250, 0.2); }
 
-  /* Subtle toast */
   .toast {
     position: fixed;
     top: 16px;
@@ -923,7 +902,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   ::-webkit-scrollbar { width: 6px; height: 6px; }
   ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.16); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb { background: rgba(196, 181, 253, 0.22); border-radius: 3px; }
 </style>
 </head>
 <body>
@@ -936,6 +915,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="brand-title">
       <span class="brand-dot"></span>
       <span>Encyclopédie du Développement</span>
+      <span class="tag-3d">3D</span>
     </div>
     <div class="brand-stats" id="stats-bar"></div>
   </div>
@@ -951,6 +931,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <button class="mode-btn" data-mode="projects" title="Fiches + Projets BTS">Fiches & Projets</button>
     <button class="mode-btn" data-mode="notes" title="Uniquement les 214 fiches">Fiches seules</button>
   </div>
+
+  <div class="hint-bar">Glisser : orbiter 3D · Clic droit / Shift : déplacer · Molette : zoom</div>
 </div>
 
 <!-- Bottom-Left Chapter Legend -->
@@ -971,26 +953,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <!-- Bottom-Right Controls -->
 <div class="controls-bar">
   <button id="btn-fit" class="ctrl-btn" title="Centrer la vue (F)">⌖ Centrer</button>
+  <button id="btn-rotate" class="ctrl-btn active" title="Rotation 3D automatique">↻</button>
   <button id="btn-zoom-in" class="ctrl-btn" title="Zoom +">+</button>
   <button id="btn-zoom-out" class="ctrl-btn" title="Zoom -">−</button>
-  <button id="btn-pause" class="ctrl-btn" title="Mettre en pause / reprendre la physique">⏸</button>
+  <button id="btn-pause" class="ctrl-btn" title="Pause / reprendre la physique">⏸</button>
   <button id="btn-screenshot" class="ctrl-btn" title="Exporter en image PNG">📷</button>
   <button id="btn-settings" class="ctrl-btn" title="Réglages visuels & physique">⚙</button>
 </div>
 
 <!-- Settings Popover -->
 <div id="settings-panel" class="settings-panel">
-  <div class="settings-title">Rendu & Physique</div>
+  <div class="settings-title">Rendu 3D & Physique</div>
   <div class="setting-row">
-    <label><span>Intensité Glow</span><span id="val-glow">1.25</span></label>
-    <input id="rng-glow" type="range" min="0.4" max="2.4" step="0.05" value="1.25" />
+    <label><span>Halo lumineux</span><span id="val-glow">0.30</span></label>
+    <input id="rng-glow" type="range" min="0.0" max="1.2" step="0.05" value="0.30" />
   </div>
   <div class="setting-row">
-    <label><span>Opacité des liens</span><span id="val-edge">0.20</span></label>
-    <input id="rng-edge" type="range" min="0.04" max="0.55" step="0.02" value="0.20" />
+    <label><span>Opacité des liens</span><span id="val-edge">0.24</span></label>
+    <input id="rng-edge" type="range" min="0.05" max="0.65" step="0.02" value="0.24" />
   </div>
   <div class="setting-row">
-    <label><span>Répulsion</span><span id="val-repel">1.0</span></label>
+    <label><span>Répulsion 3D</span><span id="val-repel">1.0</span></label>
     <input id="rng-repel" type="range" min="0.4" max="2.2" step="0.1" value="1.0" />
   </div>
   <label class="setting-check">
@@ -998,12 +981,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <input id="chk-nav" type="checkbox" />
   </label>
   <label class="setting-check">
-    <span>Afficher les labels clés</span>
-    <input id="chk-labels" type="checkbox" checked />
-  </label>
-  <label class="setting-check">
-    <span>Liens courbés (organique)</span>
-    <input id="chk-curved" type="checkbox" checked />
+    <span>Toujours afficher les index</span>
+    <input id="chk-labels" type="checkbox" />
   </label>
 </div>
 
@@ -1032,20 +1011,28 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   // ---------- Config State ----------
   const config = {
     mode: "nebula",       // "nebula" | "projects" | "notes"
-    glow: 1.25,
-    edgeAlpha: 0.20,
+    glow: 0.30,           // Subtle halo instead of heavy bloom
+    edgeAlpha: 0.24,
     repelScale: 1.0,
     showNavLinks: false,
-    showKeyLabels: true,
-    curvedEdges: true,
+    showKeyLabels: false,
+    autoRotate: true,
     paused: false,
     activeChapter: null,
   };
 
-  // ---------- Camera ----------
+  // ---------- 3D Orbit Camera ----------
   const cam = {
-    x: 0, y: 0, z: 0.65,
-    tx: 0, ty: 0, tz: 0.65,
+    yaw: 0.45,
+    pitch: 0.24,
+    dist: 980,
+    tx: 0, ty: 0, tz: 0,
+    // Target values for smooth interpolation
+    tyaw: 0.45,
+    tpitch: 0.24,
+    tdist: 980,
+    ttx: 0, tty: 0, ttz: 0,
+    fov: 760,
   };
 
   let W = window.innerWidth;
@@ -1064,16 +1051,52 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   window.addEventListener("resize", resize);
   resize();
 
-  // ---------- Pre-rendered Glow Sprites (for 60 FPS additive bloom) ----------
-  const spriteCache = new Map();
+  // ---------- Pre-rendered 3D Shaded Sphere Sprites ----------
+  const sphereCache = new Map();
+  const haloCache = new Map();
+
   function hexToRgb(hex) {
     const h = hex.replace("#", "");
     const n = parseInt(h.length === 3 ? h.split("").map(c => c + c).join("") : h, 16);
     return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
   }
 
-  function getGlowSprite(color) {
-    if (spriteCache.has(color)) return spriteCache.get(color);
+  function getSphereSprite(color) {
+    if (sphereCache.has(color)) return sphereCache.get(color);
+    const size = 64;
+    const c = document.createElement("canvas");
+    c.width = size;
+    c.height = size;
+    const g = c.getContext("2d");
+    const [r, gr, b] = hexToRgb(color);
+    const cx = size / 2, cy = size / 2, rad = size * 0.46;
+
+    // 3D lit sphere shading (top-left specular highlight -> rich body -> deep rim)
+    const grad = g.createRadialGradient(
+      cx - rad * 0.32, cy - rad * 0.32, rad * 0.06,
+      cx, cy, rad
+    );
+    grad.addColorStop(0.0, `rgba(${Math.min(255, r + 130)}, ${Math.min(255, gr + 130)}, ${Math.min(255, b + 130)}, 1)`);
+    grad.addColorStop(0.32, `rgba(${Math.min(255, r + 35)}, ${Math.min(255, gr + 35)}, ${Math.min(255, b + 35)}, 1)`);
+    grad.addColorStop(0.75, `rgba(${r}, ${gr}, ${b}, 1)`);
+    grad.addColorStop(1.0, `rgba(${Math.floor(r * 0.42)}, ${Math.floor(gr * 0.42)}, ${Math.floor(b * 0.52)}, 0.98)`);
+
+    g.fillStyle = grad;
+    g.beginPath();
+    g.arc(cx, cy, rad, 0, Math.PI * 2);
+    g.fill();
+
+    // Subtle crisp rim highlight
+    g.strokeStyle = `rgba(255, 255, 255, 0.22)`;
+    g.lineWidth = 1.2;
+    g.stroke();
+
+    sphereCache.set(color, c);
+    return c;
+  }
+
+  function getHaloSprite(color) {
+    if (haloCache.has(color)) return haloCache.get(color);
     const size = 64;
     const c = document.createElement("canvas");
     c.width = size;
@@ -1081,53 +1104,64 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     const g = c.getContext("2d");
     const [r, gr, b] = hexToRgb(color);
     const rad = size / 2;
-    const grad = g.createRadialGradient(rad, rad, 0, rad, rad, rad);
-    grad.addColorStop(0.0, `rgba(255, 250, 240, 1)`);
-    grad.addColorStop(0.14, `rgba(${Math.min(255, r + 60)}, ${Math.min(255, gr + 60)}, ${Math.min(255, b + 60)}, 0.92)`);
-    grad.addColorStop(0.32, `rgba(${r}, ${gr}, ${b}, 0.52)`);
-    grad.addColorStop(0.62, `rgba(${r}, ${gr}, ${b}, 0.14)`);
+    const grad = g.createRadialGradient(rad, rad, rad * 0.15, rad, rad, rad);
+    grad.addColorStop(0.0, `rgba(${r}, ${gr}, ${b}, 0.55)`);
+    grad.addColorStop(0.45, `rgba(${r}, ${gr}, ${b}, 0.18)`);
     grad.addColorStop(1.0, `rgba(${r}, ${gr}, ${b}, 0.0)`);
     g.fillStyle = grad;
     g.fillRect(0, 0, size, size);
-    spriteCache.set(color, c);
+    haloCache.set(color, c);
     return c;
   }
 
-  // ---------- Active Graph Subsets ----------
+  // Subtle background dust particles in 3D for spatial depth
+  const bgStars = Array.from({ length: 140 }, () => {
+    const theta = Math.random() * Math.PI * 2;
+    const phi = Math.acos(2 * Math.random() - 1);
+    const r = 750 + Math.random() * 900;
+    return {
+      x: r * Math.sin(phi) * Math.cos(theta),
+      y: r * Math.sin(phi) * Math.sin(theta),
+      z: r * Math.cos(phi),
+      size: 0.7 + Math.random() * 1.4,
+      alpha: 0.12 + Math.random() * 0.28,
+    };
+  });
+
+  // ---------- 3D Fibonacci Sphere Anchors for Chapters ----------
   let activeNodes = [];
   let activeEdges = [];
   let nodeById = new Map();
   let adjMap = new Map();
   let chapterAnchors = new Map();
 
-  // Assign chapter anchors on a golden-angle spiral so clusters form a balanced cosmic sphere
   function computeChapterAnchors() {
     chapterAnchors.clear();
     const chaps = GRAPH_DATA.chapters;
-    const golden = Math.PI * (3 - Math.sqrt(5));
-    chaps.forEach((ch, idx) => {
-      if (ch.id === "00 - Sommaire") {
-        chapterAnchors.set(ch.id, { x: 0, y: 0 });
-        return;
-      }
-      const k = idx;
-      const radius = 150 + Math.sqrt(k) * 145;
-      const angle = k * golden;
+    const nonRoot = chaps.filter(c => c.id !== "00 - Sommaire");
+    const N = nonRoot.length;
+    const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+
+    chapterAnchors.set("00 - Sommaire", { x: 0, y: 0, z: 0 });
+    nonRoot.forEach((ch, i) => {
+      const y = 1 - (i / Math.max(1, N - 1)) * 2;
+      const rSlice = Math.sqrt(Math.max(0, 1 - y * y));
+      const theta = goldenAngle * i;
+      const sphereR = 270;
       chapterAnchors.set(ch.id, {
-        x: Math.cos(angle) * radius,
-        y: Math.sin(angle) * radius,
+        x: Math.cos(theta) * rSlice * sphereR,
+        y: y * sphereR,
+        z: Math.sin(theta) * rSlice * sphereR,
       });
     });
   }
   computeChapterAnchors();
 
-  // Keep positions persistent across mode switches
   const savedPos = new Map();
 
   function rebuildActiveGraph(runWarmup = true) {
-    // Save existing positions
     for (const n of activeNodes) {
-      savedPos.set(n.id, { x: n.x, y: n.y });
+      savedPos.set(n.id, { x: n.x, y: n.y, z: n.z });
     }
 
     const allowType = (t) => {
@@ -1143,21 +1177,24 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
     for (const raw of GRAPH_DATA.nodes) {
       if (!allowType(raw.type)) continue;
-      const anchor = chapterAnchors.get(raw.chapter) || { x: 0, y: 0 };
+      const anchor = chapterAnchors.get(raw.chapter) || { x: 0, y: 0, z: 0 };
       const prev = savedPos.get(raw.id);
-      const jitter = raw.type === "index" ? 20 : raw.type === "note" ? 95 : 145;
-      const angle = Math.random() * Math.PI * 2;
+      const jitter = raw.type === "index" ? 18 : raw.type === "note" ? 95 : 135;
+      const theta = Math.random() * Math.PI * 2;
+      const phi = Math.acos(2 * Math.random() - 1);
       const dist = Math.random() * jitter;
 
       const node = {
         ...raw,
-        x: prev ? prev.x : anchor.x + Math.cos(angle) * dist,
-        y: prev ? prev.y : anchor.y + Math.sin(angle) * dist,
-        vx: 0,
-        vy: 0,
+        x: prev ? prev.x : anchor.x + dist * Math.sin(phi) * Math.cos(theta),
+        y: prev ? prev.y : anchor.y + dist * Math.sin(phi) * Math.sin(theta),
+        z: prev ? prev.z : anchor.z + dist * Math.cos(phi),
+        vx: 0, vy: 0, vz: 0,
         degree: 0,
         radius: 4,
         rgb: hexToRgb(raw.color),
+        // Projected screen coords
+        sx: 0, sy: 0, sz: 0, scale: 1, visible: true,
       };
       activeNodes.push(node);
       nodeById.set(node.id, node);
@@ -1174,25 +1211,18 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       t.degree++;
       adjMap.get(s.id).add(t.id);
       adjMap.get(t.id).add(s.id);
-      activeEdges.push({
-        source: s,
-        target: t,
-        kind: e.kind,
-        curve: ((s.id.length * 13 + t.id.length * 7) % 11 - 5) * 0.035,
-      });
+      activeEdges.push({ source: s, target: t, kind: e.kind });
     }
 
-    // Compute radii based on type & degree
     for (const n of activeNodes) {
       if (n.type === "index") {
-        n.radius = 6.5 + Math.min(7, Math.sqrt(n.degree) * 1.15);
+        n.radius = 7.5 + Math.min(7, Math.sqrt(n.degree) * 1.15);
       } else if (n.type === "note") {
-        n.radius = 3.8 + Math.min(5.5, Math.sqrt(n.degree) * 0.85);
+        n.radius = 4.6 + Math.min(5.2, Math.sqrt(n.degree) * 0.8);
       } else if (n.type === "project") {
-        n.radius = 4.2 + Math.min(4.5, Math.sqrt(n.degree) * 0.9);
+        n.radius = 5.0 + Math.min(4.5, Math.sqrt(n.degree) * 0.85);
       } else {
-        // tag
-        n.radius = 2.2 + Math.min(3.8, Math.sqrt(n.degree) * 0.72);
+        n.radius = 2.8 + Math.min(3.6, Math.sqrt(n.degree) * 0.65);
       }
     }
 
@@ -1200,11 +1230,9 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
     if (runWarmup) {
       simAlpha = 1.0;
-      const steps = activeNodes.length > 500 ? 95 : 130;
-      for (let i = 0; i < steps; i++) {
-        stepPhysics(true);
-      }
-      simAlpha = 0.28;
+      const steps = activeNodes.length > 500 ? 80 : 115;
+      for (let i = 0; i < steps; i++) stepPhysics(true);
+      simAlpha = 0.25;
       fitToScreen(false);
     } else {
       simAlpha = Math.max(simAlpha, 0.35);
@@ -1222,15 +1250,13 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     document.getElementById("stats-bar").innerHTML = parts.join(" · ");
   }
 
-  // ---------- Barnes-Hut Quadtree for fast O(N log N) repulsion ----------
-  class QuadNode {
-    constructor(x, y, size) {
-      this.x = x;
-      this.y = y;
+  // ---------- 3D Barnes-Hut Octree for fast O(N log N) 3D repulsion ----------
+  class OctNode {
+    constructor(x, y, z, size) {
+      this.x = x; this.y = y; this.z = z;
       this.size = size;
       this.mass = 0;
-      this.cx = 0;
-      this.cy = 0;
+      this.cx = 0; this.cy = 0; this.cz = 0;
       this.body = null;
       this.children = null;
     }
@@ -1238,25 +1264,28 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       if (this.mass === 0) {
         this.body = b;
         this.mass = 1;
-        this.cx = b.x;
-        this.cy = b.y;
+        this.cx = b.x; this.cy = b.y; this.cz = b.z;
         return;
       }
-      if (depth > 16) {
+      if (depth > 12) {
         const m = this.mass + 1;
         this.cx = (this.cx * this.mass + b.x) / m;
         this.cy = (this.cy * this.mass + b.y) / m;
+        this.cz = (this.cz * this.mass + b.z) / m;
         this.mass = m;
         return;
       }
       if (!this.children) {
         const hs = this.size * 0.5;
-        this.children = [
-          new QuadNode(this.x, this.y, hs),
-          new QuadNode(this.x + hs, this.y, hs),
-          new QuadNode(this.x, this.y + hs, hs),
-          new QuadNode(this.x + hs, this.y + hs, hs),
-        ];
+        this.children = new Array(8);
+        for (let i = 0; i < 8; i++) {
+          this.children[i] = new OctNode(
+            this.x + (i & 1 ? hs : 0),
+            this.y + (i & 2 ? hs : 0),
+            this.z + (i & 4 ? hs : 0),
+            hs
+          );
+        }
         const old = this.body;
         this.body = null;
         this._insertChild(old, depth + 1);
@@ -1265,25 +1294,31 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       const m = this.mass + 1;
       this.cx = (this.cx * this.mass + b.x) / m;
       this.cy = (this.cy * this.mass + b.y) / m;
+      this.cz = (this.cz * this.mass + b.z) / m;
       this.mass = m;
     }
     _insertChild(b, depth) {
       const hs = this.size * 0.5;
-      const idx = (b.x >= this.x + hs ? 1 : 0) + (b.y >= this.y + hs ? 2 : 0);
+      const idx =
+        (b.x >= this.x + hs ? 1 : 0) +
+        (b.y >= this.y + hs ? 2 : 0) +
+        (b.z >= this.z + hs ? 4 : 0);
       this.children[idx].insert(b, depth);
     }
     applyForce(b, strength, theta) {
       if (this.mass === 0 || this.body === b) return;
-      let dx = this.cx - b.x;
-      let dy = this.cy - b.y;
-      let distSq = dx * dx + dy * dy + 28;
+      const dx = this.cx - b.x;
+      const dy = this.cy - b.y;
+      const dz = this.cz - b.z;
+      const distSq = dx * dx + dy * dy + dz * dz + 45;
       if (!this.children || (this.size * this.size) / distSq < theta * theta) {
         const invDist = 1 / Math.sqrt(distSq);
         const f = (strength * this.mass) / distSq;
         b.vx -= dx * invDist * f;
         b.vy -= dy * invDist * f;
+        b.vz -= dz * invDist * f;
       } else {
-        for (let i = 0; i < 4; i++) {
+        for (let i = 0; i < 8; i++) {
           this.children[i].applyForce(b, strength, theta);
         }
       }
@@ -1296,163 +1331,209 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     const N = activeNodes.length;
     if (N === 0) return;
 
-    // Bounding box for quadtree
-    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    let minX = Infinity, minY = Infinity, minZ = Infinity;
+    let maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity;
     for (let i = 0; i < N; i++) {
       const n = activeNodes[i];
-      if (n.x < minX) minX = n.x;
-      if (n.y < minY) minY = n.y;
-      if (n.x > maxX) maxX = n.x;
-      if (n.y > maxY) maxY = n.y;
+      if (n.x < minX) minX = n.x; if (n.x > maxX) maxX = n.x;
+      if (n.y < minY) minY = n.y; if (n.y > maxY) maxY = n.y;
+      if (n.z < minZ) minZ = n.z; if (n.z > maxZ) maxZ = n.z;
     }
-    const size = Math.max(maxX - minX, maxY - minY, 100) + 40;
-    const qt = new QuadNode(minX - 20, minY - 20, size);
-    for (let i = 0; i < N; i++) qt.insert(activeNodes[i]);
+    const size = Math.max(maxX - minX, maxY - minY, maxZ - minZ, 120) + 40;
+    const oct = new OctNode(minX - 20, minY - 20, minZ - 20, size);
+    for (let i = 0; i < N; i++) oct.insert(activeNodes[i]);
 
-    const repelBase = (activeNodes.length > 500 ? 1150 : 1650) * config.repelScale;
-    const alpha = isWarmup ? Math.max(0.35, simAlpha) : simAlpha;
+    const repelBase = (activeNodes.length > 500 ? 1500 : 2100) * config.repelScale;
+    const alpha = isWarmup ? Math.max(0.38, simAlpha) : simAlpha;
 
-    // 1. Repulsion + Center & Chapter Gravity
     for (let i = 0; i < N; i++) {
       const n = activeNodes[i];
-      const rFactor = n.type === "index" ? 1.5 : n.type === "tag" ? 0.72 : 1.0;
-      qt.applyForce(n, repelBase * rFactor * alpha, 0.78);
+      const rFactor = n.type === "index" ? 1.45 : n.type === "tag" ? 0.72 : 1.0;
+      oct.applyForce(n, repelBase * rFactor * alpha, 0.85);
 
-      // Gentle pull toward chapter anchor so clusters stay beautifully grouped like a nebula
       const anc = chapterAnchors.get(n.chapter);
       if (anc) {
-        const pull = (n.type === "index" ? 0.022 : n.type === "note" ? 0.014 : 0.008) * alpha;
+        const pull = (n.type === "index" ? 0.025 : n.type === "note" ? 0.015 : 0.009) * alpha;
         n.vx += (anc.x - n.x) * pull;
         n.vy += (anc.y - n.y) * pull;
+        n.vz += (anc.z - n.z) * pull;
       }
 
-      // Soft global gravity toward origin
-      n.vx -= n.x * 0.0035 * alpha;
-      n.vy -= n.y * 0.0035 * alpha;
+      n.vx -= n.x * 0.003 * alpha;
+      n.vy -= n.y * 0.003 * alpha;
+      n.vz -= n.z * 0.003 * alpha;
     }
 
-    // 2. Link Springs
     for (let i = 0; i < activeEdges.length; i++) {
       const e = activeEdges[i];
-      const s = e.source;
-      const t = e.target;
-      let dx = t.x - s.x;
-      let dy = t.y - s.y;
-      let dist = Math.sqrt(dx * dx + dy * dy) || 0.01;
+      const s = e.source, t = e.target;
+      const dx = t.x - s.x;
+      const dy = t.y - s.y;
+      const dz = t.z - s.z;
+      const dist = Math.sqrt(dx * dx + dy * dy + dz * dz) || 0.01;
 
-      let targetDist = 68;
-      let k = 0.045;
+      let targetDist = 80;
+      let k = 0.042;
       if (e.kind === "tag") {
-        targetDist = 42;
+        targetDist = 48;
         k = 0.032;
       } else if (e.kind === "project") {
-        targetDist = 75;
-        k = 0.026;
+        targetDist = 85;
+        k = 0.024;
       } else if (e.kind === "nav") {
-        targetDist = 110;
+        targetDist = 130;
         k = 0.008;
       } else if (s.chapter === t.chapter) {
-        targetDist = 52;
-        k = 0.065;
+        targetDist = 58;
+        k = 0.062;
       }
 
       const force = (dist - targetDist) * k * alpha;
       const fx = (dx / dist) * force;
       const fy = (dy / dist) * force;
-      s.vx += fx;
-      s.vy += fy;
-      t.vx -= fx;
-      t.vy -= fy;
+      const fz = (dz / dist) * force;
+      s.vx += fx; s.vy += fy; s.vz += fz;
+      t.vx -= fx; t.vy -= fy; t.vz -= fz;
     }
 
-    // 3. Integrate velocities with damping
     const damping = isWarmup ? 0.80 : 0.84;
     for (let i = 0; i < N; i++) {
       const n = activeNodes[i];
       if (n === draggedNode) {
-        n.vx = 0;
-        n.vy = 0;
+        n.vx = 0; n.vy = 0; n.vz = 0;
         continue;
       }
-      n.vx *= damping;
-      n.vy *= damping;
-      const speed = Math.hypot(n.vx, n.vy);
-      if (speed > 26) {
-        n.vx = (n.vx / speed) * 26;
-        n.vy = (n.vy / speed) * 26;
+      n.vx *= damping; n.vy *= damping; n.vz *= damping;
+      const speed = Math.sqrt(n.vx * n.vx + n.vy * n.vy + n.vz * n.vz);
+      if (speed > 28) {
+        const s = 28 / speed;
+        n.vx *= s; n.vy *= s; n.vz *= s;
       }
-      n.x += n.vx;
-      n.y += n.vy;
+      n.x += n.vx; n.y += n.vy; n.z += n.vz;
     }
 
     simAlpha = Math.max(0.012, simAlpha * 0.992);
+  }
+
+  // ---------- 3D Projection Helpers ----------
+  function getCameraBasis() {
+    const cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw);
+    const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+    // Right, Up, Forward vectors in world space
+    return {
+      rx: cy, ry: 0, rz: -sy,
+      ux: sy * sp, uy: cp, uz: cy * sp,
+      fx: sy * cp, fy: -sp, fz: cy * cp,
+    };
+  }
+
+  function projectPoint(wx, wy, wz, basis) {
+    const dx = wx - cam.tx;
+    const dy = wy - cam.ty;
+    const dz = wz - cam.tz;
+
+    const cx = dx * basis.rx + dy * basis.ry + dz * basis.rz;
+    const cy = dx * basis.ux + dy * basis.uy + dz * basis.uz;
+    const cz = dx * basis.fx + dy * basis.fy + dz * basis.fz + cam.dist;
+
+    if (cz < 20) return null;
+    const scale = cam.fov / cz;
+    return {
+      sx: W * 0.5 + cx * scale,
+      sy: H * 0.5 + cy * scale,
+      sz: cz,
+      scale,
+    };
   }
 
   // ---------- Interaction State ----------
   let hoveredNode = null;
   let selectedNode = null;
   let draggedNode = null;
-  let isPanning = false;
-  let panStart = { x: 0, y: 0, cx: 0, cy: 0 };
+  let dragMode = null; // "orbit" | "pan" | "node"
+  let pointerStart = { x: 0, y: 0, yaw: 0, pitch: 0, tx: 0, ty: 0, tz: 0 };
   let pointerDownPos = { x: 0, y: 0 };
 
-  function screenToWorld(sx, sy) {
-    return {
-      x: (sx - W / 2) / cam.z + cam.x,
-      y: (sy - H / 2) / cam.z + cam.y,
-    };
-  }
-
-  function findNodeAt(sx, sy) {
-    const p = screenToWorld(sx, sy);
+  function findNodeAt(mx, my) {
+    // Check from front to back (smallest sz)
     let best = null;
-    let bestDist = Infinity;
-    const hitPad = 8 / cam.z;
-    for (let i = activeNodes.length - 1; i >= 0; i--) {
+    let bestZ = Infinity;
+    for (let i = 0; i < activeNodes.length; i++) {
       const n = activeNodes[i];
-      const dx = n.x - p.x;
-      const dy = n.y - p.y;
-      const d = Math.hypot(dx, dy);
-      if (d < n.radius + hitPad && d < bestDist) {
+      if (!n.visible) continue;
+      const r = Math.max(6, n.radius * n.scale + 4);
+      const dx = n.sx - mx;
+      const dy = n.sy - my;
+      if (dx * dx + dy * dy <= r * r && n.sz < bestZ) {
         best = n;
-        bestDist = d;
+        bestZ = n.sz;
       }
     }
     return best;
   }
 
+  canvas.addEventListener("contextmenu", (e) => e.preventDefault());
+
   canvas.addEventListener("mousedown", (e) => {
-    if (e.button !== 0) return;
     pointerDownPos = { x: e.clientX, y: e.clientY };
-    const hit = findNodeAt(e.clientX, e.clientY);
+    const hit = e.button === 0 && !e.shiftKey ? findNodeAt(e.clientX, e.clientY) : null;
+
     if (hit) {
       draggedNode = hit;
-      simAlpha = Math.max(simAlpha, 0.25);
+      dragMode = "node";
+      simAlpha = Math.max(simAlpha, 0.22);
       canvas.classList.add("dragging");
-    } else {
-      isPanning = true;
-      panStart = { x: e.clientX, y: e.clientY, cx: cam.tx, cy: cam.ty };
-      canvas.classList.add("dragging");
+      return;
     }
+
+    if (e.button === 2 || e.shiftKey) {
+      dragMode = "pan";
+    } else if (e.button === 0) {
+      dragMode = "orbit";
+      // Pause auto-rotate when user manually orbits
+      if (config.autoRotate) {
+        config.autoRotate = false;
+        document.getElementById("btn-rotate").classList.remove("active");
+      }
+    }
+
+    pointerStart = {
+      x: e.clientX, y: e.clientY,
+      yaw: cam.tyaw, pitch: cam.tpitch,
+      tx: cam.ttx, ty: cam.tty, tz: cam.ttz,
+    };
+    canvas.classList.add("dragging");
   });
 
   window.addEventListener("mousemove", (e) => {
-    if (draggedNode) {
-      const p = screenToWorld(e.clientX, e.clientY);
-      draggedNode.x = p.x;
-      draggedNode.y = p.y;
-      simAlpha = Math.max(simAlpha, 0.18);
+    if (dragMode === "node" && draggedNode) {
+      const basis = getCameraBasis();
+      const dx = (e.movementX || 0) / Math.max(0.2, draggedNode.scale);
+      const dy = (e.movementY || 0) / Math.max(0.2, draggedNode.scale);
+      draggedNode.x += basis.rx * dx + basis.ux * dy;
+      draggedNode.y += basis.ry * dx + basis.uy * dy;
+      draggedNode.z += basis.rz * dx + basis.uz * dy;
+      simAlpha = Math.max(simAlpha, 0.16);
       return;
     }
-    if (isPanning) {
-      const dx = (e.clientX - panStart.x) / cam.z;
-      const dy = (e.clientY - panStart.y) / cam.z;
-      cam.tx = panStart.cx - dx;
-      cam.ty = panStart.cy - dy;
-      cam.x = cam.tx;
-      cam.y = cam.ty;
+    if (dragMode === "orbit") {
+      const dx = e.clientX - pointerStart.x;
+      const dy = e.clientY - pointerStart.y;
+      cam.tyaw = pointerStart.yaw - dx * 0.0065;
+      cam.tpitch = Math.max(-1.45, Math.min(1.45, pointerStart.pitch + dy * 0.0065));
       return;
     }
+    if (dragMode === "pan") {
+      const basis = getCameraBasis();
+      const dx = e.clientX - pointerStart.x;
+      const dy = e.clientY - pointerStart.y;
+      const factor = cam.dist / cam.fov;
+      cam.ttx = pointerStart.tx - (basis.rx * dx + basis.ux * dy) * factor;
+      cam.tty = pointerStart.ty - (basis.ry * dx + basis.uy * dy) * factor;
+      cam.ttz = pointerStart.tz - (basis.rz * dx + basis.uz * dy) * factor;
+      return;
+    }
+
     const hit = findNodeAt(e.clientX, e.clientY);
     hoveredNode = hit;
     canvas.classList.toggle("pointer", !!hit);
@@ -1460,63 +1541,55 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
   window.addEventListener("mouseup", (e) => {
     const moved = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
-    if (draggedNode) {
+    if (dragMode === "node" && draggedNode) {
       if (moved < 5) selectNode(draggedNode);
-      draggedNode = null;
-    } else if (isPanning && moved < 5) {
-      // Clicked empty space -> close selection if clicking canvas directly
-      if (e.target === canvas) {
-        selectNode(null);
-      }
+    } else if (dragMode === "orbit" && moved < 5 && e.target === canvas) {
+      selectNode(null);
     }
-    isPanning = false;
+    draggedNode = null;
+    dragMode = null;
     canvas.classList.remove("dragging");
   });
 
   canvas.addEventListener("wheel", (e) => {
     e.preventDefault();
-    const factor = e.deltaY < 0 ? 1.14 : 1 / 1.14;
-    const before = screenToWorld(e.clientX, e.clientY);
-    cam.tz = Math.max(0.14, Math.min(5.0, cam.tz * factor));
-    cam.z = cam.tz;
-    const after = screenToWorld(e.clientX, e.clientY);
-    cam.tx += before.x - after.x;
-    cam.ty += before.y - after.y;
-    cam.x = cam.tx;
-    cam.y = cam.ty;
+    const factor = e.deltaY > 0 ? 1.12 : 1 / 1.12;
+    cam.tdist = Math.max(160, Math.min(2600, cam.tdist * factor));
   }, { passive: false });
 
   function fitToScreen(animate = true) {
-    if (!activeNodes.length) return;
-    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    let cx = 0, cy = 0, cz = 0, count = 0;
     for (const n of activeNodes) {
       if (config.activeChapter && n.chapter !== config.activeChapter) continue;
-      if (n.x < minX) minX = n.x;
-      if (n.y < minY) minY = n.y;
-      if (n.x > maxX) maxX = n.x;
-      if (n.y > maxY) maxY = n.y;
+      cx += n.x; cy += n.y; cz += n.z; count++;
     }
-    if (!isFinite(minX)) return;
-    const cx = (minX + maxX) / 2;
-    const cy = (minY + maxY) / 2;
-    const spanX = Math.max(maxX - minX, 200) + 180;
-    const spanY = Math.max(maxY - minY, 200) + 180;
-    const z = Math.min(W / spanX, H / spanY, 1.5);
-    cam.tx = cx;
-    cam.ty = cy;
-    cam.tz = Math.max(0.18, z);
+    if (!count) return;
+    cx /= count; cy /= count; cz /= count;
+
+    let maxR = 120;
+    for (const n of activeNodes) {
+      if (config.activeChapter && n.chapter !== config.activeChapter) continue;
+      const d = Math.hypot(n.x - cx, n.y - cy, n.z - cz);
+      if (d > maxR) maxR = d;
+    }
+
+    const minDim = Math.min(W, H);
+    const targetDist = Math.max(280, Math.min(1800, (maxR * cam.fov) / (minDim * 0.36) + maxR * 0.35));
+
+    cam.ttx = cx; cam.tty = cy; cam.ttz = cz;
+    cam.tdist = targetDist;
     if (!animate) {
-      cam.x = cam.tx;
-      cam.y = cam.ty;
-      cam.z = cam.tz;
+      cam.tx = cx; cam.ty = cy; cam.tz = cz;
+      cam.dist = targetDist;
     }
   }
 
   function flyToNode(node) {
     if (!node) return;
-    cam.tx = node.x;
-    cam.ty = node.y;
-    cam.tz = Math.max(cam.tz, 1.35);
+    cam.ttx = node.x;
+    cam.tty = node.y;
+    cam.ttz = node.z;
+    cam.tdist = Math.min(cam.tdist, 420);
     selectNode(node);
   }
 
@@ -1548,10 +1621,9 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       node.type === "tag" ? "Tag" :
       node.type === "project" ? "Projet BTS" : "Fiche";
 
-    inspBadge.innerHTML = `<span style="width:8px;height:8px;border-radius:50%;background:${node.color};box-shadow:0 0 8px ${node.color};display:inline-block;"></span> ${typeLabel} · ${node.chapter.replace(/^\d+\s*-\s*/, "")}`;
+    inspBadge.innerHTML = `<span style="width:8px;height:8px;border-radius:50%;background:${node.color};display:inline-block;"></span> ${typeLabel} · ${node.chapter.replace(/^\d+\s*-\s*/, "")}`;
     inspTitle.textContent = node.title;
 
-    // Action buttons
     inspActions.innerHTML = "";
     if (node.relPath) {
       const obsUrl = `obsidian://open?vault=${encodeURIComponent(GRAPH_DATA.vaultName)}&file=${encodeURIComponent(node.relPath.replace(/\.md$/, ""))}`;
@@ -1571,30 +1643,24 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       inspActions.appendChild(copyBtn);
     }
 
-    // Body content
     let html = "";
     if (node.summary) {
       html += `<div><div class="sec-label">Résumé</div><div class="summary-box">${escapeHtml(node.summary)}</div></div>`;
     }
-
     if (node.niveau || node.categorie) {
       const meta = [node.langage, node.categorie, node.niveau].filter(Boolean);
       html += `<div><div class="sec-label">Métadonnées</div><div class="pill-list">${meta.map(m => `<span class="pill" style="cursor:default">${escapeHtml(m)}</span>`).join("")}</div></div>`;
     }
-
     if (node.headings && node.headings.length) {
       html += `<div><div class="sec-label">Sections (${node.headings.length})</div><ul class="heading-list">${node.headings.map(h => `<li>${escapeHtml(h)}</li>`).join("")}</ul></div>`;
     }
-
     if (node.tags && node.tags.length) {
       html += `<div><div class="sec-label">Tags</div><div class="pill-list">${node.tags.map(t => `<span class="pill" data-jump="tag:${escapeAttr(t.toLowerCase())}">#${escapeHtml(t)}</span>`).join("")}</div></div>`;
     }
-
     if (node.projets && node.projets.length) {
       html += `<div><div class="sec-label">Projets BTS</div><div class="pill-list">${node.projets.map(p => `<span class="pill" data-jump="project:${escapeAttr(p)}">📁 ${escapeHtml(p)}</span>`).join("")}</div></div>`;
     }
 
-    // Connected notes
     const neighbors = Array.from(adjMap.get(node.id) || [])
       .map(id => nodeById.get(id))
       .filter(Boolean)
@@ -1604,7 +1670,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       const shown = neighbors.slice(0, 35);
       html += `<div><div class="sec-label">Connexions (${neighbors.length})</div><div class="neighbor-list">${shown.map(nb => `
         <div class="neighbor-item" data-jump="${escapeAttr(nb.id)}">
-          <span class="search-item-dot" style="background:${nb.color};box-shadow:0 0 8px ${nb.color};"></span>
+          <span class="search-item-dot" style="background:${nb.color};"></span>
           <span>${escapeHtml(nb.label)}</span>
           <span class="search-item-meta">${escapeHtml(nb.chapter.replace(/^\d+\s*-\s*/, ""))}</span>
         </div>`).join("")}</div></div>`;
@@ -1633,10 +1699,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
   function updateSearch() {
     const q = searchInput.value.trim().toLowerCase();
-    if (!q) {
-      searchResults.classList.remove("open");
-      return;
-    }
+    if (!q) { searchResults.classList.remove("open"); return; }
     const matches = activeNodes
       .filter(n =>
         n.label.toLowerCase().includes(q) ||
@@ -1655,7 +1718,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
     searchResults.innerHTML = matches.map(m => `
       <div class="search-item" data-id="${escapeAttr(m.id)}">
-        <span class="search-item-dot" style="background:${m.color};box-shadow:0 0 8px ${m.color};"></span>
+        <span class="search-item-dot" style="background:${m.color};"></span>
         <span>${escapeHtml(m.label)}</span>
         <span class="search-item-meta">${escapeHtml(m.chapter.replace(/^\d+\s*-\s*/, ""))}</span>
       </div>
@@ -1685,7 +1748,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   function renderLegend() {
     legendGrid.innerHTML = GRAPH_DATA.chapters.map(ch => `
       <div class="legend-chip ${config.activeChapter === ch.id ? "active" : config.activeChapter ? "dim" : ""}" data-chap="${escapeAttr(ch.id)}">
-        <span class="legend-dot" style="background:${ch.color};box-shadow:0 0 8px ${ch.color};"></span>
+        <span class="legend-dot" style="background:${ch.color};"></span>
         <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(ch.label)}</span>
         <span class="legend-count">${ch.count}</span>
       </div>
@@ -1726,8 +1789,12 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
   // ---------- Controls & Settings ----------
   document.getElementById("btn-fit").onclick = () => fitToScreen(true);
-  document.getElementById("btn-zoom-in").onclick = () => { cam.tz = Math.min(5, cam.tz * 1.3); };
-  document.getElementById("btn-zoom-out").onclick = () => { cam.tz = Math.max(0.14, cam.tz / 1.3); };
+  document.getElementById("btn-rotate").onclick = (e) => {
+    config.autoRotate = !config.autoRotate;
+    e.currentTarget.classList.toggle("active", config.autoRotate);
+  };
+  document.getElementById("btn-zoom-in").onclick = () => { cam.tdist = Math.max(160, cam.tdist * 0.78); };
+  document.getElementById("btn-zoom-out").onclick = () => { cam.tdist = Math.min(2600, cam.tdist * 1.28); };
   document.getElementById("btn-pause").onclick = (e) => {
     config.paused = !config.paused;
     e.currentTarget.textContent = config.paused ? "▶" : "⏸";
@@ -1738,7 +1805,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   };
   document.getElementById("btn-screenshot").onclick = () => {
     const link = document.createElement("a");
-    link.download = "graphe-encyclopedie.png";
+    link.download = "graphe-3d-encyclopedie.png";
     link.href = canvas.toDataURL("image/png");
     link.click();
     showToast("Capture PNG téléchargée !");
@@ -1764,11 +1831,7 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
   document.getElementById("chk-labels").onchange = (e) => {
     config.showKeyLabels = e.target.checked;
   };
-  document.getElementById("chk-curved").onchange = (e) => {
-    config.curvedEdges = e.target.checked;
-  };
 
-  // Keyboard shortcuts
   window.addEventListener("keydown", (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
@@ -1783,14 +1846,21 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
     }
   });
 
-  // ---------- Render Loop (Obsidian 2.0 Cosmic Glow) ----------
+  // ---------- 3D Render Loop ----------
   function render() {
     requestAnimationFrame(render);
 
-    // Smooth camera interpolation
-    cam.x += (cam.tx - cam.x) * 0.14;
-    cam.y += (cam.ty - cam.y) * 0.14;
-    cam.z += (cam.tz - cam.z) * 0.14;
+    if (config.autoRotate && !dragMode && !selectedNode) {
+      cam.tyaw += 0.0022;
+    }
+
+    // Smooth camera damping
+    cam.yaw += (cam.tyaw - cam.yaw) * 0.12;
+    cam.pitch += (cam.tpitch - cam.pitch) * 0.12;
+    cam.dist += (cam.tdist - cam.dist) * 0.12;
+    cam.tx += (cam.ttx - cam.tx) * 0.12;
+    cam.ty += (cam.tty - cam.ty) * 0.12;
+    cam.tz += (cam.ttz - cam.tz) * 0.12;
 
     if (!config.paused && simAlpha > 0.013) {
       stepPhysics(false);
@@ -1798,23 +1868,58 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 
     ctx.save();
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-
-    // Deep pitch-black cosmic background with very subtle warm core vignette
     ctx.globalCompositeOperation = "source-over";
-    ctx.fillStyle = "#020205";
+
+    // Rich midnight-blue to indigo-violet background (less dark, atmospheric)
+    const bgLin = ctx.createLinearGradient(0, 0, W, H);
+    bgLin.addColorStop(0.0, "#101738");   // Bleu nuit profond
+    bgLin.addColorStop(0.48, "#171842");  // Indigo nuit
+    bgLin.addColorStop(1.0, "#241646");   // Violet nuit
+    ctx.fillStyle = bgLin;
     ctx.fillRect(0, 0, W, H);
 
-    const bgGrad = ctx.createRadialGradient(W / 2, H / 2, 10, W / 2, H / 2, Math.max(W, H) * 0.62);
-    bgGrad.addColorStop(0, "rgba(28, 12, 6, 0.22)");
-    bgGrad.addColorStop(0.55, "rgba(8, 8, 18, 0.10)");
-    bgGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
-    ctx.fillStyle = bgGrad;
+    // Soft central violet-blue ambient lift
+    const bgRad = ctx.createRadialGradient(W * 0.5, H * 0.48, 20, W * 0.5, H * 0.5, Math.max(W, H) * 0.65);
+    bgRad.addColorStop(0.0, "rgba(108, 92, 231, 0.15)");
+    bgRad.addColorStop(0.55, "rgba(56, 65, 148, 0.06)");
+    bgRad.addColorStop(1.0, "rgba(12, 10, 32, 0.22)");
+    ctx.fillStyle = bgRad;
     ctx.fillRect(0, 0, W, H);
 
-    // Camera transform
-    ctx.translate(W / 2, H / 2);
-    ctx.scale(cam.z, cam.z);
-    ctx.translate(-cam.x, -cam.y);
+    const basis = getCameraBasis();
+
+    // Subtle 3D background stars for parallax depth
+    ctx.fillStyle = "#c9d1ff";
+    for (let i = 0; i < bgStars.length; i++) {
+      const st = bgStars[i];
+      const p = projectPoint(st.x, st.y, st.z, basis);
+      if (!p || p.sx < -10 || p.sx > W + 10 || p.sy < -10 || p.sy > H + 10) continue;
+      ctx.globalAlpha = st.alpha;
+      ctx.beginPath();
+      ctx.arc(p.sx, p.sy, st.size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // Project all nodes
+    const visibleNodes = [];
+    for (let i = 0; i < activeNodes.length; i++) {
+      const n = activeNodes[i];
+      const p = projectPoint(n.x, n.y, n.z, basis);
+      if (!p || p.sx < -80 || p.sx > W + 80 || p.sy < -80 || p.sy > H + 80) {
+        n.visible = false;
+        continue;
+      }
+      n.sx = p.sx;
+      n.sy = p.sy;
+      n.sz = p.sz;
+      n.scale = p.scale;
+      n.visible = true;
+      visibleNodes.push(n);
+    }
+
+    // Painter's algorithm: sort back-to-front (largest sz first)
+    visibleNodes.sort((a, b) => b.sz - a.sz);
 
     const focusNode = hoveredNode || selectedNode;
     const focusSet = focusNode ? adjMap.get(focusNode.id) : null;
@@ -1825,129 +1930,185 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
       return true;
     };
 
-    // 1. Draw Edges with Additive Blending ("lighter") -> creates the fiery glowing filaments!
-    ctx.globalCompositeOperation = "lighter";
-    ctx.lineCap = "round";
+    // Depth fade helper: nodes closer to camera are crisp, far nodes soften into the night-violet mist
+    const depthFactor = (sz) => {
+      const norm = (sz - cam.dist * 0.45) / (cam.dist * 1.15);
+      return Math.max(0.28, Math.min(1.0, 1.08 - norm * 0.65));
+    };
 
+    // 1. Draw crisp 3D edges (normal blending -> no blown-out glow!)
+    ctx.lineCap = "round";
     for (let i = 0; i < activeEdges.length; i++) {
       const e = activeEdges[i];
-      const s = e.source;
-      const t = e.target;
+      const s = e.source, t = e.target;
+      if (!s.visible || !t.visible) continue;
 
-      let alpha = config.edgeAlpha;
-      let width = e.kind === "body" ? 1.05 : 0.7;
+      const midZ = (s.sz + t.sz) * 0.5;
+      const df = depthFactor(midZ);
+
+      let alpha = config.edgeAlpha * df;
+      let width = (e.kind === "body" ? 1.15 : 0.75) * Math.min(1.5, (s.scale + t.scale) * 0.55);
 
       if (focusNode) {
         const direct = s === focusNode || t === focusNode;
         if (direct) {
-          alpha = Math.min(0.95, config.edgeAlpha * 3.4);
-          width = 1.8 / Math.sqrt(cam.z);
+          alpha = Math.min(0.92, config.edgeAlpha * 3.2);
+          width = Math.max(1.5, width * 1.6);
         } else {
-          alpha = 0.015;
+          alpha = 0.025;
           width = 0.5;
         }
       } else if (config.activeChapter) {
         const inChap = s.chapter === config.activeChapter && t.chapter === config.activeChapter;
         const touchChap = s.chapter === config.activeChapter || t.chapter === config.activeChapter;
-        alpha = inChap ? Math.min(0.65, config.edgeAlpha * 2.0) : touchChap ? config.edgeAlpha * 0.45 : 0.014;
+        alpha = inChap ? Math.min(0.6, config.edgeAlpha * 1.9 * df) : touchChap ? config.edgeAlpha * 0.4 * df : 0.02;
       }
 
-      if (alpha < 0.01) continue;
+      if (alpha < 0.015) continue;
 
       const [r, g, b] = s.rgb;
-      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${alpha})`;
-      ctx.lineWidth = width;
-
+      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(3)})`;
+      ctx.lineWidth = Math.max(0.45, width);
       ctx.beginPath();
-      ctx.moveTo(s.x, s.y);
-      if (config.curvedEdges && e.curve !== 0) {
-        const mx = (s.x + t.x) * 0.5 - (t.y - s.y) * e.curve;
-        const my = (s.y + t.y) * 0.5 + (t.x - s.x) * e.curve;
-        ctx.quadraticCurveTo(mx, my, t.x, t.y);
-      } else {
-        ctx.lineTo(t.x, t.y);
-      }
+      ctx.moveTo(s.sx, s.sy);
+      ctx.lineTo(t.sx, t.sy);
       ctx.stroke();
     }
 
-    // 2. Draw Glowing Node Halos with Additive Blending
-    for (let i = 0; i < activeNodes.length; i++) {
-      const n = activeNodes[i];
+    // 2. Draw 3D Spheres (back-to-front) with minimal, refined halo
+    for (let i = 0; i < visibleNodes.length; i++) {
+      const n = visibleNodes[i];
       const hi = isHighlighted(n);
-      const sprite = getGlowSprite(n.color);
-      const glowMult = (n.type === "index" ? 4.8 : n.type === "note" ? 4.0 : 3.4) * config.glow;
-      const r = n.radius * glowMult;
+      const df = depthFactor(n.sz);
+      const r = Math.max(1.8, n.radius * n.scale);
 
-      ctx.globalAlpha = hi ? (focusNode && n === focusNode ? 1.0 : 0.85) : 0.10;
-      ctx.drawImage(sprite, n.x - r, n.y - r, r * 2, r * 2);
-    }
-
-    // 3. Draw Crisp Node Cores (normal blending)
-    ctx.globalCompositeOperation = "source-over";
-    for (let i = 0; i < activeNodes.length; i++) {
-      const n = activeNodes[i];
-      const hi = isHighlighted(n);
-      ctx.globalAlpha = hi ? 0.96 : 0.14;
-      ctx.fillStyle = n === focusNode ? "#ffffff" : n.color;
-
-      ctx.beginPath();
-      if (n.type === "project") {
-        // Diamond shape for BTS Projects
-        const r = n.radius * 0.95;
-        ctx.moveTo(n.x, n.y - r);
-        ctx.lineTo(n.x + r, n.y);
-        ctx.lineTo(n.x, n.y + r);
-        ctx.lineTo(n.x - r, n.y);
-        ctx.closePath();
-      } else {
-        ctx.arc(n.x, n.y, n.radius * 0.62, 0, Math.PI * 2);
+      // Subtle optional halo (much lighter than before)
+      if (config.glow > 0.01 && hi) {
+        const halo = getHaloSprite(n.color);
+        const hr = r * (1.8 + config.glow * 1.6);
+        ctx.globalAlpha = Math.min(0.65, config.glow * 0.75 * df);
+        ctx.drawImage(halo, n.sx - hr, n.sy - hr, hr * 2, hr * 2);
       }
-      ctx.fill();
+
+      // Crisp 3D shaded sphere (or diamond for BTS projects)
+      ctx.globalAlpha = hi ? (0.35 + 0.65 * df) : 0.14;
+
+      if (n.type === "project") {
+        ctx.fillStyle = n === focusNode ? "#ffffff" : n.color;
+        ctx.beginPath();
+        ctx.moveTo(n.sx, n.sy - r * 1.15);
+        ctx.lineTo(n.sx + r * 1.15, n.sy);
+        ctx.lineTo(n.sx, n.sy + r * 1.15);
+        ctx.lineTo(n.sx - r * 1.15, n.sy);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,0.45)";
+        ctx.lineWidth = 0.9;
+        ctx.stroke();
+      } else {
+        const sprite = getSphereSprite(n.color);
+        ctx.drawImage(sprite, n.sx - r, n.sy - r, r * 2, r * 2);
+      }
 
       if (n === selectedNode || n === hoveredNode) {
-        ctx.globalAlpha = 0.95;
+        ctx.globalAlpha = 0.96;
         ctx.strokeStyle = "#ffffff";
-        ctx.lineWidth = 1.6 / cam.z;
+        ctx.lineWidth = 1.8;
         ctx.beginPath();
-        ctx.arc(n.x, n.y, n.radius + 3.5 / cam.z, 0, Math.PI * 2);
+        ctx.arc(n.sx, n.sy, r + 4, 0, Math.PI * 2);
         ctx.stroke();
       }
     }
 
-    // 4. Draw Crisp Labels (indexes when zoomed out, notes when zoomed in, or focused neighborhood)
+    // Helper: 1st-degree module labels for the active node (hovered or selected)
+    function getFirstDegreeLabelIds(focus) {
+      if (!focus) return null;
+      const ids = new Set([focus.id]);
+      const rawNeighbors = adjMap.get(focus.id);
+      if (!rawNeighbors) return ids;
+
+      if (focus.id === "note:00 - Accueil") {
+        // Sur Accueil : montrer uniquement les index de langages / chapitres (1er degré)
+        for (const nid of rawNeighbors) {
+          const nb = nodeById.get(nid);
+          if (nb && nb.type === "index") ids.add(nid);
+        }
+      } else if (focus.type === "index") {
+        // Sur un index de langage : montrer ses fiches directes + Accueil
+        for (const nid of rawNeighbors) {
+          const nb = nodeById.get(nid);
+          if (nb && (nb.type === "note" || nb.id === "note:00 - Accueil")) ids.add(nid);
+        }
+      } else {
+        // Sur une fiche, un tag ou un projet : montrer ses voisins directs (1er degré)
+        for (const nid of rawNeighbors) {
+          ids.add(nid);
+        }
+      }
+      return ids;
+    }
+
+    const firstDegreeLabelIds = getFirstDegreeLabelIds(focusNode);
+
+    // 3. Draw Crisp Labels (hovered/selected node + its 1st-degree modules only)
     ctx.globalAlpha = 1;
     ctx.textAlign = "center";
     ctx.textBaseline = "top";
 
-    for (let i = 0; i < activeNodes.length; i++) {
-      const n = activeNodes[i];
-      const isFocused = focusNode && (n === focusNode || (focusSet && focusSet.has(n.id)));
-      if (focusNode && !isFocused) continue;
+    for (let i = 0; i < visibleNodes.length; i++) {
+      const n = visibleNodes[i];
+      const isPrimary = n === focusNode;
+      const isFirstDegree = firstDegreeLabelIds && firstDegreeLabelIds.has(n.id);
+      const showAlwaysIndex = config.showKeyLabels && n.type === "index" && n.scale > 0.45 && !focusNode;
 
-      const showByZoom =
-        (n.type === "index" && config.showKeyLabels && cam.z > 0.36) ||
-        (n.type === "note" && cam.z > 1.55) ||
-        (n.type === "project" && cam.z > 1.75) ||
-        (n.type === "tag" && cam.z > 2.35);
+      if (!isFirstDegree && !showAlwaysIndex) continue;
+      if (config.activeChapter && n.chapter !== config.activeChapter && !isFirstDegree) continue;
 
-      if (!isFocused && !showByZoom) continue;
-      if (config.activeChapter && n.chapter !== config.activeChapter && !isFocused) continue;
+      const r = Math.max(2, n.radius * n.scale);
+      const fontSize = isPrimary ? 13.5 : isFirstDegree ? 11.5 : Math.max(10, Math.min(13, 12 * Math.pow(n.scale, 0.25)));
+      ctx.font = `${isPrimary || n.type === "index" ? "700" : "500"} ${fontSize.toFixed(1)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
 
-      const fontSize = Math.max(9.5, Math.min(14, (n.type === "index" ? 13 : 11) / Math.pow(cam.z, 0.35)));
-      ctx.font = `${n.type === "index" || n === focusNode ? "700" : "500"} ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+      const labelY = n.sy + r + (isPrimary ? 7 : 5);
 
-      const labelY = n.y + n.radius + 4 / cam.z;
-      ctx.fillStyle = "rgba(2, 2, 5, 0.78)";
-      ctx.fillText(n.label, n.x + 1 / cam.z, labelY + 1 / cam.z);
+      if (isPrimary) {
+        const textW = ctx.measureText(n.label).width;
+        const padX = 9, padY = 4;
+        const boxX = n.sx - textW / 2 - padX;
+        const boxY = labelY - padY;
+        const boxW = textW + padX * 2;
+        const boxH = fontSize + padY * 2;
 
-      ctx.fillStyle = n === focusNode ? "#ffffff" : n.type === "index" ? "#fff4e0" : "#e2e6f5";
-      ctx.fillText(n.label, n.x, labelY);
+        ctx.fillStyle = "rgba(16, 18, 44, 0.94)";
+        ctx.strokeStyle = n.color;
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.roundRect(boxX, boxY, boxW, boxH, 7);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#ffffff";
+        ctx.fillText(n.label, n.sx, labelY);
+      } else if (isFirstDegree) {
+        const textW = ctx.measureText(n.label).width;
+        const padX = 6, padY = 2.5;
+        ctx.fillStyle = "rgba(16, 18, 44, 0.78)";
+        ctx.beginPath();
+        ctx.roundRect(n.sx - textW / 2 - padX, labelY - padY, textW + padX * 2, fontSize + padY * 2, 5);
+        ctx.fill();
+
+        ctx.fillStyle = "#eef0ff";
+        ctx.fillText(n.label, n.sx, labelY);
+      } else {
+        ctx.fillStyle = "rgba(12, 14, 36, 0.85)";
+        ctx.fillText(n.label, n.sx + 1, labelY + 1);
+        ctx.fillStyle = "#f4f0ff";
+        ctx.fillText(n.label, n.sx, labelY);
+      }
     }
 
     ctx.restore();
   }
 
-  // Init & Start
   rebuildActiveGraph(true);
   requestAnimationFrame(render);
 })();
@@ -1960,12 +2121,11 @@ const GRAPH_DATA = __GRAPH_DATA_JSON__;
 def main():
     data = build_graph_data()
     json_str = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-    # Escape </script> just in case a note summary contains it
     json_str = json_str.replace("</", "<\\/")
     html = HTML_TEMPLATE.replace("__GRAPH_DATA_JSON__", json_str)
     with open(OUTPUT_HTML, "w", encoding="utf-8") as fp:
         fp.write(html)
-    print(f"Graphe généré avec succès : {OUTPUT_HTML}")
+    print(f"Graphe 3D généré avec succès : {OUTPUT_HTML}")
     print(
         f"Stats : {data['stats']['notes']} fiches, "
         f"{data['stats']['tags']} tags, "
