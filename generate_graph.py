@@ -616,8 +616,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .legend-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4px;
+    grid-template-columns: 1fr;
+    gap: 3px;
   }
   .legend-chip {
     display: flex;
