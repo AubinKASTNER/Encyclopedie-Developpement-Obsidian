@@ -26,25 +26,20 @@ projets_bts:
 
 ---
 
-## 🗺️ Parcours du cours complet (6 fiches progressives)
+## 🗺️ Parcours du cours complet (12 fiches progressives)
 
-### 1. Comprendre le système sous le capot
-- [[Linux - Fonctionnement, Noyau, Shell et Arborescence FHS]] — Architecture matérielle ↔ noyau ↔ shell, distributions et gestionnaires de paquets (`apt`, `dnf`, `pacman`), arborescence standard **FHS** (`/etc`, `/var/www/html`, `/mnt/c` sous WSL), chemins absolus/relatifs, inodes et liens symboliques (`ln -s`).
-
-### 2. Maîtriser le terminal au quotidien
-- [[Linux - Commandes Utiles et Manipulation de Fichiers]] — Syntaxe des commandes, manuel `man`, navigation (`pwd`, `cd`, `ls`), création et manipulation (`mkdir -p`, `touch`, `cp`, `mv`, `rm`), lecture et recherche (`cat`, `less`, `head`, `tail -f`, `grep`, `find`), archives (`tar`, `zip`) et éditeurs `nano` / `vim`.
-
-### 3. Gérer la sécurité multi-utilisateurs
-- [[Linux - Utilisateurs, Groupes et Droits (chmod, chown, sudo)]] — Comptes `root`, utilisateurs et comptes de service (`www-data`, `mysql`), fichiers `/etc/passwd`, `/etc/shadow`, `/etc/group`, décodage complet de `ls -l`, calcul octal de `chmod` (`755`, `644`, `600`), `chown`, `umask`, droits spéciaux (SUID, SGID, Sticky Bit) et ACL.
-
-### 4. Contrôler les flux, les processus et les services
-- [[Linux - Redirections, Pipes, Processus et Services (systemd)]] — Descripteurs `stdin`/`stdout`/`stderr`, redirections (`>`, `>>`, `2>&1`, `/dev/null`), chaînage avec pipes (`|`, `tee`, `xargs`), processus (`ps`, `htop`, `kill`), gestion des services avec `systemctl` et `journalctl`, surveillance disque/RAM (`df`, `du`, `free`).
-
-### 5. Administrer un serveur en réseau
-- [[Linux - Réseau, SSH, Pare-feu et Administration Serveur]] — Diagnostic réseau (`ip`, `ss`, `ping`, `dig`, `curl`), administration sécurisée **SSH** par clés Ed25519, transferts `scp` et `rsync`, pare-feu **`ufw`** et mise en production complète d'un serveur **LAMP** pour `eduQuiz`.
-
-### 6. Automatiser avec Bash et Cron
-- [[Linux - Scripts Bash et Automatisation (Cron)]] — Structure d'un script fiable (`#!/usr/bin/env bash`, `set -euo pipefail`), variables, paramètres, conditions, boucles et fonctions, script complet de sauvegarde MariaDB `EDUQUIZ` et planification périodique avec **`crontab`**.
+1. [[01 - Linux - Noyau et FHS]] — Architecture matérielle ↔ noyau ↔ shell, distributions et `apt`, arborescence **FHS** (`/etc`, `/var/www/html`, `/mnt/c`), chemins, inodes et liens (`ln -s`).
+2. [[02 - Linux - Commandes]] — Syntaxe des commandes, `man`, raccourcis terminal, navigation (`pwd`, `cd`, `ls`, `tree`, `stat`, `file`) et manipulation (`mkdir -p`, `touch`, `cp`, `mv`, `rm`).
+3. [[03 - Linux - Recherche et Archives]] — Lecture et recherche (`cat`, `less`, `head`, `tail -f`, `grep`, `find`, `cut`/`sort`/`uniq`), archives (`tar`, `zip`) et éditeurs `nano` / `vim`.
+4. [[04 - Linux - Utilisateurs]] — Modèle multi-utilisateurs (UID/GID), `/etc/passwd`, `/etc/shadow`, `/etc/group`, `adduser`, `usermod -aG`, `su` et `visudo`.
+5. [[05 - Linux - Droits]] — Décodage `ls -l`, `r`/`w`/`x` fichier vs dossier, `chmod` (`755`, `644`, `600`), `chown`, `umask`, droits spéciaux (SUID, SGID, Sticky Bit) et ACL.
+6. [[06 - Linux - Flux et Pipes]] — Descripteurs `stdin`/`stdout`/`stderr`, redirections (`>`, `>>`, `2>&1`, `/dev/null`) et chaînage (`|`, `tee`, `xargs`).
+7. [[07 - Linux - Processus]] — États des processus, `ps`, `htop`, tâches arrière-plan (`jobs`, `fg`, `bg`), signaux (`kill`, `SIGTERM`/`SIGKILL`) et ressources (`df`, `du`, `free`, `uptime`).
+8. [[08 - Linux - Systemd]] — Pilotage des services avec `systemctl` (`status`, `reload`, `enable`) et consultation des journaux avec `journalctl`.
+9. [[09 - Linux - Réseau et SSH]] — Diagnostic réseau (`ip`, `ss`, `ping`, `dig`, `curl`), administration **SSH** par clés Ed25519, durcissement `sshd_config`, transferts `scp` et `rsync`.
+10. [[10 - Linux - Pare-feu et LAMP]] — Pare-feu **`ufw`** en zéro confiance et déploiement complet d'un serveur **LAMP** pour `eduQuiz` (VirtualHost `public/`).
+11. [[11 - Linux - Bash]] — Anatomie d'un script fiable (`#!/usr/bin/env bash`, `set -euo pipefail`), variables, paramètres spéciaux, conditions (`if`/`case`), boucles et fonctions.
+12. [[12 - Linux - Cron]] — Script de sauvegarde automatique MariaDB `EDUQUIZ` et planification périodique avec **`crontab`**.
 
 ---
 
@@ -80,23 +75,10 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > Tu as déjà pratiqué Linux dans plusieurs contextes concrets durant ton BTS SIO :
 >
-> | Projet / TP | Contexte Linux pratiqué |
-> | :--- | :--- |
-> | **TP-SYSTEME_LINUX** | Premiers pas en CLI sous VM VirtualBox (mode pont), exploration de `/`, `/etc`, `/var`, `/home`, `cd`, `pwd`, `ls -a`, `man` |
-> | **COURS_TP_LINUX_2** | Arborescence `VILLES`, `mkdir -p` avec accolades, `touch`, `cp`, `mv`, `rm`, `find`, `grep`, `cat`, `less`, `nano`, `head` |
-> | **Environnement WSL** | Pont Windows ↔ Linux via `/mnt/c/BTS` et hébergement web local dans `/var/www/html` |
-> | **eduQuiz** | Déploiement sur pile **LAMP** (Linux, Apache2, MariaDB, PHP), VirtualHost `public/` et module `rewrite` |
-> | **AgendaCoachSportif** | Protection RGPD des données JSON en Python via les permissions Unix `os.chmod(fichier, 0o600)` |
-
----
-
-## 🔗 Passerelles avec les autres fiches du coffre
-
-- [[PHP - Architecture MVC et Routage]] — Comprendre le front controller `public/index.php` et `.htaccess` sur Apache
-- [[PHP - Sécurité Web (XSS, CSRF, Injection SQL, RBAC)]] — Compléter la sécurité applicative par le durcissement serveur
-- [[PHP - Tests Unitaires (PHPUnit), Documentation et CI-CD]] — Commandes Linux exécutées dans un runner GitHub Actions Ubuntu
-- [[SQL - DML, Transactions, Administration et Sécurité]] — Administration MariaDB, utilisateurs SQL et sauvegardes
-- [[YAML - Ancres, Alias, Fusion et Cas Réels (Docker, CI-CD, Symfony)]] — Conteneurs Docker et pipelines Linux en YAML
-- [[YAML - Concepts Avancés (Kubernetes, OpenAPI, Ansible et Parsing)]] — Automatisation de serveurs Linux avec Ansible et Kubernetes
-- [[Python - Fichiers, JSON, Dates, SMTP et SQLite]] — Appel des droits POSIX `0o600` depuis Python (`AgendaCoachSportif`)
-- [[00 - Accueil]] · [[00 - Index par Catégorie]]
+> | Projet / TP | Contexte Linux pratiqué | Fiches liées |
+> | :--- | :--- | :--- |
+> | **TP-SYSTEME_LINUX** | Premiers pas en CLI sous VM VirtualBox (mode pont), exploration de `/`, `/etc`, `/var`, `/home`, `cd`, `pwd`, `ls -a`, `man` | [[01 - Linux - Noyau et FHS]], [[02 - Linux - Commandes]], [[09 - Linux - Réseau et SSH]] |
+> | **COURS_TP_LINUX_2** | Arborescence `VILLES`, `mkdir -p` avec accolades, `touch`, `cp`, `mv`, `rm`, `find`, `grep`, `cat`, `less`, `nano`, `head` | [[02 - Linux - Commandes]], [[03 - Linux - Recherche et Archives]] |
+> | **Environnement WSL** | Pont Windows ↔ Linux via `/mnt/c/BTS` et hébergement web local dans `/var/www/html` | [[01 - Linux - Noyau et FHS]] |
+> | **eduQuiz** | Déploiement sur pile **LAMP** (Linux, Apache2, MariaDB, PHP), VirtualHost `public/`, module `rewrite` et sauvegarde `cron` | [[10 - Linux - Pare-feu et LAMP]], [[12 - Linux - Cron]] |
+> | **AgendaCoachSportif** | Protection RGPD des données JSON en Python via les permissions Unix `os.chmod(fichier, 0o600)` | [[05 - Linux - Droits]] |

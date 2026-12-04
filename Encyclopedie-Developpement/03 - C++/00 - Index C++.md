@@ -26,12 +26,24 @@ projets_bts:
 
 ---
 
-## 🗺️ Sommaire des fiches C++
+## 🗺️ Parcours d'apprentissage (11 fiches atomiques)
 
-1. [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]] — `#include`, `using namespace std;`, `cin`/`cout`/`getline`/`printf`, types primitifs, code ASCII, `if/else`, `switch/case/default`, boucles `for`/`while`/`do...while`, `<random>` et sécurisation de `cin`.
-2. [[C++ - Fonctions, Références et Pointeurs]] — Prototypes, `void` vs fonctions typées, passage par valeur vs référence (`&`) vs référence constante (`const string&`), passage de tableaux, pointeurs (`*`, `&`, `nullptr`), `this`, mémoire dynamique (`new`/`delete` vs `std::unique_ptr`) et séparation `.h`/`.cpp`.
-3. [[C++ - Tableaux 1D-2D et Conteneurs STL]] — Tableaux parallèles, matrices 2D (`tabPrixAgence[4][7]`, indirection d'indices `pizzaIngredients[10][7]`), `sizeof`, et conteneurs modernes de la **STL** (`std::vector`, `std::array`, `std::map`, `<algorithm>`, `<fstream>`).
-4. [[C++ - POO (Classes, Surcharge et Héritage)]] — `class`, `public`/`private`/`protected`, définition hors classe (`Date::...`), constructeurs/destructeur, liste d'initialisation, méthodes `const`, surcharge, héritage (`class dateFrance : public Date`), polymorphisme `virtual`/`override`, surcharge d'opérateurs, `struct`, `enum class` et `try/catch`.
+### Fondamentaux
+1. [[01 - C++ - Bases|Bases]] — `#include`, `using namespace std;`, `main()`, variables, `const` et types primitifs.
+2. [[02 - C++ - Entrées-Sorties|Entrées-Sorties]] — `cout`, `cin >>`, `getline`, `printf`, `cin.ignore` et sécurisation de saisie.
+3. [[03 - C++ - Conditions|Conditions]] — `if/else`, opérateurs logiques, codes ASCII, `switch/case/break/default` et pièges réels.
+4. [[04 - C++ - Boucles|Boucles]] — `for`, `while`, `do...while`, drapeaux booléens et aléatoire moderne `<random>`.
+
+### Fonctions, Mémoire & Structures de données
+5. [[05 - C++ - Fonctions|Fonctions]] — Prototypes, passage par valeur / `&` / `const &`, passage de tableaux et séparation `.h`/`.cpp`.
+6. [[06 - C++ - Pointeurs|Pointeurs]] — `*`, `&`, `nullptr`, pointeur `this` (`->`), `new`/`delete` vs `std::unique_ptr` (RAII).
+7. [[07 - C++ - Tableaux|Tableaux]] — Tableaux C 1D, tableaux parallèles, matrices 2D, indirection d'indices, min/max et pièges mémoire.
+8. [[08 - C++ - STL|STL]] — Conteneurs modernes : `std::vector`, `std::array`, `std::map` et `<algorithm>`.
+9. [[09 - C++ - Fichiers|Fichiers]] — Lecture et écriture de fichiers texte avec `<fstream>` (`ifstream` / `ofstream`).
+
+### Programmation Orientée Objet
+10. [[10 - C++ - Classes|Classes]] — `class`, `Date::`, constructeurs, liste d'initialisation, `~Date()`, `const`, surcharge, `struct` et `enum class`.
+11. [[11 - C++ - Héritage|Héritage]] — `class DateFrance : public Date`, polymorphisme `virtual`/`override`, destructeur virtuel et `try/catch`.
 
 ---
 
@@ -42,19 +54,10 @@ projets_bts:
 >
 > | Dossier / Fichier | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |
-> | **Premier programme** (`PremierProgramme.cpp`) | `cin`/`cout`, `while`, calcul du PPCM | [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]] |
-> | **Société de voyage** (`justeprix.cpp`) | Jeu du Juste Prix, `while`, fonction `alea()`, conditions | [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]] |
-> | **Société de voyage** (`societe_voyage.cpp`) | Menu `switch/case`, matrice 2D `tabPrixAgence[4][7]`, min/max | [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]], [[C++ - Tableaux 1D-2D et Conteneurs STL]] |
-> | **Pizza** (`Devoir-testCar-corrigé.cpp`) | Caractères `char`, comparaisons ASCII (`'A'..'Z'`, `'0'..'9'`), `%` | [[C++ - Bases, Entrées-Sorties, Conditions et Boucles]] |
-> | **Pizza** (`Devoir corrigé.cpp`) | Tableaux parallèles (`tabNom[32]`, `tabPrenom[32]`, `tabPresent[32]`), `while` avec drapeau `classeComplete` | [[C++ - Tableaux 1D-2D et Conteneurs STL]] |
-> | **Pizza** (`facture-tableaux-final 5-*.cpp`) | Passage par référence (`double &totalprix`, `string &i`), matrice d'indices `pizzaIngredients[10][7]`, `getline` | [[C++ - Fonctions, Références et Pointeurs]], [[C++ - Tableaux 1D-2D et Conteneurs STL]] |
-> | **Date** (`gestionDate2026.cpp`) | POO complète : `class Date`, `Date::`, constructeurs, `~Date()`, `this`, surcharge `rajout(...)`, héritage `dateFrance : public Date` | [[C++ - POO (Classes, Surcharge et Héritage)]] |
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index C♯|Index C♯]] *(langage descendant de la famille C)*
-- [[Python - Algorithmique Mathématique, Matrices et Graphes]]
-- [[Python - POO en Python]]
+> | **Premier programme** (`PremierProgramme.cpp`) | `cin`/`cout`, `while`, calcul du PPCM | [[01 - C++ - Bases\|Bases]], [[04 - C++ - Boucles\|Boucles]] |
+> | **Société de voyage** (`justeprix.cpp`) | Jeu du Juste Prix, `while`, `alea()`, conditions | [[03 - C++ - Conditions\|Conditions]], [[04 - C++ - Boucles\|Boucles]] |
+> | **Société de voyage** (`societe_voyage.cpp`) | Menu `switch/case`, matrice 2D `tabPrixAgence[4][7]`, min/max | [[03 - C++ - Conditions\|Conditions]], [[07 - C++ - Tableaux\|Tableaux]] |
+> | **Pizza** (`Devoir-testCar-corrigé.cpp`) | Caractères `char`, comparaisons ASCII (`'A'..'Z'`, `'0'..'9'`), `%` | [[03 - C++ - Conditions\|Conditions]] |
+> | **Pizza** (`Devoir corrigé.cpp`) | Tableaux parallèles (`tabNom[32]`, `tabPrenom[32]`, `tabPresent[32]`), `while` | [[04 - C++ - Boucles\|Boucles]], [[07 - C++ - Tableaux\|Tableaux]] |
+> | **Pizza** (`facture-tableaux-final 5-*.cpp`) | Références (`double &totalprix`, `string &i`), matrice `pizzaIngredients[10][7]`, `getline` | [[02 - C++ - Entrées-Sorties\|Entrées-Sorties]], [[05 - C++ - Fonctions\|Fonctions]], [[07 - C++ - Tableaux\|Tableaux]] |
+> | **Date** (`gestionDate2026.cpp`) | POO : `class Date`, `Date::`, `~Date()`, `this`, surcharge `rajout(...)`, héritage `dateFrance` | [[06 - C++ - Pointeurs\|Pointeurs]], [[10 - C++ - Classes\|Classes]], [[11 - C++ - Héritage\|Héritage]] |

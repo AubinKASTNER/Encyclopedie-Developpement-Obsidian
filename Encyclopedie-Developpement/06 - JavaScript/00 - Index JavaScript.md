@@ -29,10 +29,16 @@ projets_bts:
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| 1 | [[JS - Bases, Variables, Conditions, Boucles et Fonctions]] | Fondamental | `const` / `let` vs `var`, égalité stricte `===`, conditions, toutes les boucles, fonctions fléchées, template literals |
-| 2 | [[JS - Manipulation du DOM et Événements]] | Fondamental | Sélecteurs (`querySelector`), `classList`, `addEventListener`, `createElement`, `textContent` vs `innerHTML`, validation de formulaires |
-| 3 | [[JS - Interactions UI, Modales et Timers]] | Intermédiaire | Splash screen, sidebar coulissante, lightbox/modale accessible, `setTimeout` / `setInterval`, `visibilitychange`, `localStorage` |
-| 4 | [[JS - JavaScript Moderne, Asynchrone et Fetch]] | Avancé | `map` / `filter` / `reduce`, déstructuration, JSON, `Promise`, `async`/`await`, appels API `fetch()` vers PHP, modules ES |
+| 01 | [[01 - JS - Bases]] | Fondamental | `const` / `let` vs `var`, égalité stricte `===`, template literals, objets littéraux, `Number.isNaN()` |
+| 02 | [[02 - JS - Conditions]] | Fondamental | `if / else if / else`, opérateur ternaire `? :`, `switch` |
+| 03 | [[03 - JS - Boucles]] | Fondamental | `for`, `for...of`, `.forEach()`, `while`, `do...while` |
+| 04 | [[04 - JS - Fonctions]] | Fondamental | Fonctions classiques, valeurs par défaut, fonctions fléchées `=>`, paramètres rest `...args` |
+| 05 | [[05 - JS - DOM]] | Fondamental | Sélecteurs (`querySelector`), `dataset`, `textContent` vs `innerHTML` (XSS), `createElement`/`append` |
+| 06 | [[06 - JS - Événements]] | Fondamental | `addEventListener` vs `onclick` inline, délégation `.closest()`, validation `submit`, touche `Escape` |
+| 07 | [[07 - JS - UI et Modales]] | Intermédiaire | Splash screen, sidebar coulissante, lightbox/modale accessible (ARIA + clavier), `visibilitychange` |
+| 08 | [[08 - JS - Timers et Storage]] | Intermédiaire | `setTimeout` / `setInterval` (`clearInterval`), `localStorage` et `sessionStorage` |
+| 09 | [[09 - JS - ES6+]] | Avancé | `map` / `filter` / `find` / `reduce`, déstructuration, spread `...`, `?.` / `??`, JSON, modules ES & classes |
+| 10 | [[10 - JS - Async et Fetch]] | Avancé | `Promise`, `async`/`await`, appels API `fetch()` GET/POST vers PHP, vérification `response.ok` |
 
 ---
 
@@ -48,15 +54,7 @@ projets_bts:
 
 ## 🎯 Feuille de route recommandée
 
-1. Clarifier définitivement les différences entre le JS ancien de 1SIO2 et le JS moderne ES6+ avec [[JS - Bases, Variables, Conditions, Boucles et Fonctions]].
-2. Maîtriser le DOM propre et sécurisé (sans `document.write` ni failles XSS) dans [[JS - Manipulation du DOM et Événements]].
-3. Réviser et fiabiliser tes composants d'interface (modale, sidebar, timers) avec [[JS - Interactions UI, Modales et Timers]].
-4. Franchir le cap indispensable du BTS SIO SLAM : les appels asynchrones vers un backend PHP via [[JS - JavaScript Moderne, Asynchrone et Fetch]].
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index HTML & CSS|Index HTML & CSS]]
-- [[00 - Index PHP|Index PHP]]
+1. Clarifier définitivement les différences entre le JS ancien de 1SIO2 et le JS moderne ES6+ avec [[01 - JS - Bases]], [[02 - JS - Conditions]], [[03 - JS - Boucles]] et [[04 - JS - Fonctions]].
+2. Maîtriser le DOM propre et sécurisé (sans `document.write` ni failles XSS) dans [[05 - JS - DOM]] et [[06 - JS - Événements]].
+3. Réviser et fiabiliser tes composants d'interface (modale, sidebar, timers, stockage) avec [[07 - JS - UI et Modales]] et [[08 - JS - Timers et Storage]].
+4. Franchir le cap indispensable du BTS SIO SLAM : ES6+ et les appels asynchrones vers un backend PHP via [[09 - JS - ES6+]] et [[10 - JS - Async et Fetch]].

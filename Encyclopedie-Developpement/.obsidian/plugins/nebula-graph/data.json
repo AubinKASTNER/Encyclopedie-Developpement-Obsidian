@@ -109,5 +109,10 @@
   "heightFrom": "constellation",
   "tilt": 50,
   "heightScale": 1,
-  "pins": {}
+  "pins": {
+    "04 - Python/00 - Index Python.md": [
+      -12930.38,
+      14866.5
+    ]
+  }
 }

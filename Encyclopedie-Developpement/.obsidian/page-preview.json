@@ -1,3 +1,7 @@
 {
-  "search": true
+  "search": false,
+  "preview": false,
+  "bookmarks": true,
+  "outline": true,
+  "graph": true
 }

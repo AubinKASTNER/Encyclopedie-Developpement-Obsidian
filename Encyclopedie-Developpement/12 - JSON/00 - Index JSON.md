@@ -27,13 +27,16 @@ projets_bts:
 ## 🗺️ Parcours de lecture recommandé
 
 ### 1. Les fondamentaux et l'outillage
-- [[JSON - Syntaxe, Types, Bonnes Pratiques et Outils]] — Les 6 types officiels, règles strictes de la RFC 8259, dates ISO 8601, tes vrais fichiers BTS, manipulation en ligne de commande avec `jq` et comparatif JSON / YAML / XML.
+- [[01 - JSON - Syntaxe]] — Les 6 types officiels, règles strictes de la RFC 8259, dates ISO 8601 et codes postaux.
+- [[02 - JSON - Outils]] — Tes vrais fichiers BTS, manipulation en ligne de commande avec `jq` et comparatif JSON / YAML / XML.
 
 ### 2. Sérialisation & écosystème API REST
-- [[JSON - Sérialisation Multi-Langages et API REST]] — Lire et écrire du JSON en Python, PHP, JavaScript/TypeScript, C#, Go et Rust ; concevoir une API REST JSON propre (verbes HTTP, codes de statut, pagination et format d'erreur homogène).
+- [[03 - JSON - Sérialisation]] — Lire et écrire du JSON en Python, PHP, JavaScript/TypeScript, C#, Go et Rust.
+- [[04 - JSON - API REST]] — Concevoir une API REST JSON propre : verbes HTTP, codes de statut, pagination et format d'erreur RFC 9457.
 
 ### 3. Validation, sécurité, streaming & bases de données
-- [[JSON - JSON Schema, JSON-LD, JWT et Stockage BDD (JSONB)]] — Valider un contrat avec JSON Schema, données liées JSON-LD, jetons JWT (et pièges de sécurité), NDJSON pour le streaming, requêtes JSONPath et stockage indexé `JSONB` dans PostgreSQL.
+- [[05 - JSON - JSON Schema]] — Valider un contrat avec JSON Schema, données liées JSON-LD, NDJSON pour le streaming et requêtes JSONPath.
+- [[06 - JSON - JWT et JSONB]] — Jetons JWT (et pièges de sécurité) et stockage indexé `JSONB` dans PostgreSQL.
 
 ---
 
@@ -42,18 +45,8 @@ projets_bts:
 > [!example] Dans tes projets BTS
 > Tu as déjà rencontré et manipulé JSON dans plusieurs contextes complémentaires :
 >
-> | Projet | Fichier | Rôle concret |
-> | :--- | :--- | :--- |
-> | **AgendaCoachSportif** | `MATH/Projet/AgendaCoachSportif/rendez_vous.json` | Persistance locale des rendez-vous clients (tableau JSON d'objets lu/écrit en Python) |
-> | **SymfonyProject** | `SymfonyProject/my_project/composer.json` | Déclaration des dépendances PHP/Symfony 8.1, autoloading PSR-4 et scripts Composer |
-> | **AP-PHP** | `AP-PHP/package.json` & `composer.json` | Manifestes de dépendances front-end (npm) et back-end (Composer) |
-
----
-
-## 🔗 Passerelles avec les autres fiches
-
-- [[Python - Fichiers, JSON, Dates, SMTP et SQLite]] — Lecture/écriture réelle de `rendez_vous.json` dans `AgendaCoachSportif`
-- [[00 - Index YAML|Index YAML]] — Sur-ensemble de JSON orienté configuration humaine (Docker, CI/CD, Symfony)
-- [[00 - Index XML|Index XML]] — Alternative historique fortement typée (XSD, `.csproj`, `phpunit.dist.xml`, SOAP)
-- [[00 - Index SQL|Index SQL]] — Stockage hybride relationnel + `JSON` / `JSONB`
-- [[00 - Accueil]] · [[00 - Index par Catégorie]]
+> | Projet | Fichier | Rôle concret | Fiche associée |
+> | :--- | :--- | :--- | :--- |
+> | **AgendaCoachSportif** | `MATH/Projet/AgendaCoachSportif/rendez_vous.json` | Persistance locale des rendez-vous clients (tableau JSON d'objets lu/écrit en Python) | [[02 - JSON - Outils]] · [[03 - JSON - Sérialisation]] |
+> | **SymfonyProject** | `SymfonyProject/my_project/composer.json` | Déclaration des dépendances PHP/Symfony 8.1, autoloading PSR-4 et scripts Composer | [[02 - JSON - Outils]] · [[06 - JSON - JWT et JSONB]] |
+> | **AP-PHP** | `AP-PHP/package.json` & `composer.json` | Manifestes de dépendances front-end (npm) et back-end (Composer) | [[02 - JSON - Outils]] |

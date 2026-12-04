@@ -26,12 +26,19 @@ projets_bts:
 
 ---
 
-## 🗺️ Sommaire des fiches VB.NET
+## 🗺️ Parcours d'apprentissage (8 fiches atomiques)
 
-1. [[VB.NET - Bases, Variables, Conditions et Boucles]] — `Option Explicit/Strict`, `Module`, `Dim ... As`, opérateurs (`^`, `&`, `AndAlso`, `IsNot`), `If/ElseIf`, `Select Case`, boucles (`For`, `For Each`, `While`, `Do Loop`), `TryCast`, `List(Of T)` et `Try/Catch`.
-2. [[VB.NET - Procédures, Fonctions et POO (DLL)]] — `Sub` vs `Function`, `ByVal` vs `ByRef`, retour historique vs `Return`, classes, `Me`, `Sub New`, `Property`, héritage (`Inherits`, `Overridable`/`Overrides`), `Interface`, et bibliothèque financière **DLL** appelée depuis C#.
-3. [[VB.NET - WinForms, Événements et Dates]] — Événements `Handles` (simple et multi-contrôles), filtrage clavier `KeyPress`, `Now` / `Format` / `DateDiff`, composant `Timer`, `MessageBox.Show` et fermeture propre (`Application.Exit()` vs `End`).
-4. [[VB.NET - Connexion Base de Données (ADO.NET)]] — Mode **déconnecté** (`SqlDataAdapter`, `SqlCommandBuilder`, `DataSet`, `DataRow`, navigation par curseur) et mode **connecté** (`SqlCommand`, `ExecuteNonQuery`), correction de la faille d'injection SQL et débogage du `DataSet`.
+### Fondamentaux
+1. [[01 - VB.NET - Bases|Bases]] — `Option Explicit/Strict`, `Module`, `Dim ... As`, opérateurs (`^`, `&`, `AndAlso`, `IsNot`), conversions (`Val()`, `TryParse`) et `Try/Catch`.
+2. [[02 - VB.NET - Conditions|Conditions]] — `If/ElseIf/Else`, `Select Case` (intervalles `To`, `Is >=`), opérateur ternaire `If()` et piège `And` vs `AndAlso`.
+3. [[03 - VB.NET - Boucles|Boucles]] — `For`, `For Each`, `While`, `Do ... Loop`, `TryCast` et collections `List(Of T)`.
+4. [[04 - VB.NET - Fonctions|Fonctions]] — `Sub` vs `Function`, retour historique VB6 vs `Return`, `ByVal` vs `ByRef`.
+
+### POO, Interface Graphique & Données
+5. [[05 - VB.NET - POO et DLL|POO et DLL]] — Classes, `Me`, `Sub New`, `Property`, héritage (`Inherits`, `Overridable`/`Overrides`), `Interface` et DLL appelée depuis C#.
+6. [[06 - VB.NET - WinForms|WinForms]] — Événements `Handles` (simple et multi-contrôles), filtrage clavier `KeyPress`, `MessageBox.Show` et `Application.Exit()`.
+7. [[07 - VB.NET - Dates|Dates]] — `Now`, `Format` (`HH` vs `hh`), `DateDiff`, `TimeSpan` et composant `Timer`.
+8. [[08 - VB.NET - ADO.NET|ADO.NET]] — Mode déconnecté (`SqlDataAdapter`, `SqlCommandBuilder`, `DataSet`) et mode connecté (`SqlCommand`, requêtes paramétrées).
 
 ---
 
@@ -42,18 +49,9 @@ projets_bts:
 >
 > | Projet | Notions clés pratiquées | Fiches associées |
 > | :--- | :--- | :--- |
-> | **Calcul** | WinForms, `KeyPress`, `Char.IsDigit`, `e.Handled`, `Val()` | [[VB.NET - WinForms, Événements et Dates]] |
-> | **Chronometre** | `Option Explicit On`, `Now`, `Format`, `DateDiff`, `.Enabled`, `End` | [[VB.NET - WinForms, Événements et Dates]] |
-> | **PIZZA_VB** | `Handles` multi-contrôles, `For Each`, `TryCast`, `AndAlso`, limite à 4 ingrédients | [[VB.NET - Bases, Variables, Conditions et Boucles]], [[VB.NET - WinForms, Événements et Dates]] |
-> | **DevoirVB** (`ClDevoir` + `PPDevoir`) | `Module`, `Sub Main()`, `Class`, `ByVal`, retour historique (`moyenne = ...`), `Convert.ToDouble`, `CStr` | [[VB.NET - Procédures, Fonctions et POO (DLL)]] |
-> | **CalculVb** (dans `CreditCeleste2partie`) | DLL `Namespace Credit`, `Public Class CalculVB`, `Me`, `Sub New` surchargés, dichotomie `For 1 To 100`, **appelée depuis C#** | [[VB.NET - Procédures, Fonctions et POO (DLL)]], [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]] |
-> | **DATABASE** | ADO.NET déconnecté (`SqlDataAdapter`, `DataSet`, `SqlCommandBuilder`, `DBNull.Value`) + connecté (`INSERT`) | [[VB.NET - Connexion Base de Données (ADO.NET)]] |
-
----
-
-## 🔗 Liens connexes
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index C♯|Index C♯]] *(langage frère sur la même plateforme .NET)*
-- [[C♯ - Bibliothèques DLL et Interopérabilité VB.NET]]
-- [[00 - Index SQL|Index SQL]]
+> | **Calcul** | WinForms, `KeyPress`, `Char.IsDigit`, `e.Handled`, `Val()` | [[01 - VB.NET - Bases\|Bases]], [[06 - VB.NET - WinForms\|WinForms]] |
+> | **Chronometre** | `Option Explicit On`, `Now`, `Format`, `DateDiff`, `.Enabled`, `End` | [[01 - VB.NET - Bases\|Bases]], [[07 - VB.NET - Dates\|Dates]] |
+> | **PIZZA_VB** | `Handles` multi-contrôles, `For Each`, `TryCast`, `AndAlso`, limite à 4 ingrédients | [[02 - VB.NET - Conditions\|Conditions]], [[03 - VB.NET - Boucles\|Boucles]], [[06 - VB.NET - WinForms\|WinForms]] |
+> | **DevoirVB** (`ClDevoir` + `PPDevoir`) | `Module`, `Sub Main()`, `Class`, `ByVal`, retour historique (`moyenne = ...`), `Convert.ToDouble`, `CStr` | [[04 - VB.NET - Fonctions\|Fonctions]], [[05 - VB.NET - POO et DLL\|POO et DLL]] |
+> | **CalculVb** (dans `CreditCeleste2partie`) | DLL `Namespace Credit`, `Public Class CalculVB`, `Me`, `Sub New` surchargés, dichotomie `For 1 To 100`, **appelée depuis C#** | [[03 - VB.NET - Boucles\|Boucles]], [[05 - VB.NET - POO et DLL\|POO et DLL]], [[11 - C♯ - DLL\|C♯ DLL]] |
+> | **DATABASE** | ADO.NET déconnecté (`SqlDataAdapter`, `DataSet`, `SqlCommandBuilder`, `DBNull.Value`) + connecté (`INSERT`) | [[08 - VB.NET - ADO.NET\|ADO.NET]] |

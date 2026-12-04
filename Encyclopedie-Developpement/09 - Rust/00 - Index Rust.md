@@ -25,12 +25,18 @@ projets_bts: []
 
 ## 🗺️ Parcours des fiches Rust
 
-1. [[Rust - Bases, Variables, Conditions et Boucles]] — Philosophie de Rust, outillage `cargo`, immuabilité par défaut (`let` vs `let mut`), *shadowing*, types scalaires et composés, expressions `if`, boucles (`loop`, `while`, `for`) et fonctions à retour implicite.
-2. [[Rust - Ownership, Borrowing et Lifetimes]] — Le cœur du langage : pile (*stack*) vs tas (*heap*), les 3 règles d'Ownership, *Move* vs `Copy`/`Clone`, références immuables `&T` et mutables `&mut T`, slices (`&str`, `&[T]`) et durées de vie (*Lifetimes* `'a`).
-3. [[Rust - Structs, Enums, Pattern Matching et Gestion d'Erreurs]] — Modélisation avec `struct`, `impl` et `enum` algébriques, filtrage exhaustif `match`, absence de `null` remplacée par `Option<T>`, gestion explicite des erreurs avec `Result<T, E>`, opérateur `?`, `thiserror` et `anyhow`.
-4. [[Rust - Traits, Génériques, Collections et Itérateurs]] — Collections standard (`Vec`, `HashMap`, `HashSet`, `String`), génériques `<T>`, **Traits** (statiques et dynamiques `dyn Trait`), closures et chaînes d'itérateurs *zero-cost*.
-5. [[Rust - Connexion Base de Données et API Web (SQLx et Axum)]] — Écosystème backend moderne : `Cargo.toml`, requêtes SQL paramétrées et typées avec **SQLx** (PostgreSQL / SQLite), transactions, sérialisation JSON avec **Serde** et API REST avec **Axum**.
-6. [[Rust - Concurrence, Asynchrone et Concepts Avancés]] — Threads OS, canaux `mpsc`, `Arc<Mutex<T>>`, `Send`/`Sync`, programmation asynchrone avec **Tokio** (`async`/`await`, `join!`, `select!`), pointeurs intelligents (`Box`, `Rc`, `RefCell`), aperçu des macros, `unsafe` et tests unitaires.
+1. [[01 - Rust - Bases]] — Philosophie de Rust, outillage `cargo`, immuabilité par défaut (`let` vs `let mut`), *shadowing*, types scalaires et composés (tuples, tableaux fixes).
+2. [[02 - Rust - Conditions et Boucles]] — Expressions `if`, boucles (`loop`, `while`, `for`) et fonctions à retour implicite.
+3. [[03 - Rust - Ownership]] — Pile (*stack*) vs tas (*heap*), les 3 règles d'Ownership, *Move* vs `Copy`/`Clone`, emprunts `&T` et `&mut T` (*Borrow Checker*).
+4. [[04 - Rust - Lifetimes]] — Slices (`&str`, `&[T]`) et durées de vie (*Lifetimes* `'a`, structs avec lifetime, `'static`).
+5. [[05 - Rust - Structs et Enums]] — Modélisation avec `struct`, blocs `impl`, `enum` algébriques, `match` exhaustif, `if let` et `let ... else`.
+6. [[06 - Rust - Erreurs]] — Absence de `null` remplacée par `Option<T>`, gestion explicite avec `Result<T, E>`, opérateur `?`, `thiserror` et `anyhow`.
+7. [[07 - Rust - Traits et Génériques]] — Génériques `<T>` (monomorphisation), **Traits**, dispatch statique (`impl Trait` / `where`) vs dynamique (`Box<dyn Trait>`).
+8. [[08 - Rust - Collections]] — Collections standard (`Vec`, `HashMap`, `HashSet`, `String` vs `&str`), closures et chaînes d'itérateurs *zero-cost*.
+9. [[09 - Rust - SQLx]] — Configuration `Cargo.toml`/`.env`, pool PostgreSQL/SQLite, CRUD paramétré et transactions atomiques avec **SQLx**.
+10. [[10 - Rust - Axum]] — API REST complète avec **Axum** et **Serde**, extracteurs (`State`, `Path`, `Json`) et bonnes pratiques serveur.
+11. [[11 - Rust - Concurrence]] — Threads OS (`spawn`, `move`), canaux `mpsc`, état partagé `Arc<Mutex<T>>` et traits marqueurs `Send`/`Sync`.
+12. [[12 - Rust - Async]] — Programmation asynchrone avec **Tokio** (`async`/`await`, `join!`, `select!`), pointeurs intelligents (`Box`, `Rc`, `RefCell`), macros, `unsafe` et tests unitaires (`cargo test`).
 
 ---
 
@@ -46,13 +52,3 @@ projets_bts: []
 
 > [!tip] Approche conseillée pour progresser
 > Ne lutte pas contre le compilateur `rustc` : lis toujours ses messages d'erreur jusqu'au bout. Il explique précisément *pourquoi* une règle est violée et propose souvent la correction exacte, complétée par `cargo clippy` qui joue le rôle de mentor de bonnes pratiques.
-
----
-
-## 🔗 Liens connexes
-
-- [[00 - Accueil]]
-- [[00 - Index par Catégorie]]
-- [[00 - Index C++|Index C++]] *(gestion mémoire bas niveau, références et pointeurs)*
-- [[00 - Index Go|Index Go]] *(autre langage moderne compilé pour le backend et le cloud)*
-- [[JSON - Sérialisation Multi-Langages et API REST]]
