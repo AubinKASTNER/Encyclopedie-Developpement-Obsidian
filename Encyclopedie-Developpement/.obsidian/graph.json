@@ -15,129 +15,129 @@
       }
     },
     {
-      "query": "path:\"01 - C♯\"",
+      "query": "path:\"01 - Programmation/C♯\"",
       "color": {
         "a": 1,
         "rgb": 8141549
       }
     },
     {
-      "query": "path:\"02 - VB.NET\"",
+      "query": "path:\"01 - Programmation/VB.NET\"",
       "color": {
         "a": 1,
         "rgb": 5195493
       }
     },
     {
-      "query": "path:\"03 - C++\"",
+      "query": "path:\"01 - Programmation/C++\"",
       "color": {
         "a": 1,
         "rgb": 2450411
       }
     },
     {
-      "query": "path:\"04 - Python\"",
+      "query": "path:\"01 - Programmation/Python\"",
       "color": {
         "a": 1,
         "rgb": 165063
       }
     },
     {
-      "query": "path:\"05 - PHP\"",
+      "query": "path:\"01 - Programmation/PHP\"",
       "color": {
         "a": 1,
         "rgb": 9647082
       }
     },
     {
-      "query": "path:\"06 - JavaScript\"",
+      "query": "path:\"01 - Programmation/JavaScript\"",
       "color": {
         "a": 1,
         "rgb": 14251782
       }
     },
     {
-      "query": "path:\"07 - HTML & CSS\"",
+      "query": "path:\"01 - Programmation/HTML & CSS\"",
       "color": {
         "a": 1,
         "rgb": 15357964
       }
     },
     {
-      "query": "path:\"08 - SQL & Bases de Données\"",
-      "color": {
-        "a": 1,
-        "rgb": 890008
-      }
-    },
-    {
-      "query": "path:\"09 - Rust\"",
+      "query": "path:\"01 - Programmation/Rust\"",
       "color": {
         "a": 1,
         "rgb": 12730636
       }
     },
     {
-      "query": "path:\"10 - TypeScript\"",
+      "query": "path:\"01 - Programmation/TypeScript\"",
       "color": {
         "a": 1,
         "rgb": 3242182
       }
     },
     {
-      "query": "path:\"11 - Go\"",
+      "query": "path:\"01 - Programmation/Go\"",
       "color": {
         "a": 1,
         "rgb": 44504
       }
     },
     {
-      "query": "path:\"12 - JSON\" OR path:\"13 - YAML\" OR path:\"14 - XML\"",
+      "query": "path:\"01 - Programmation/Ruby\"",
+      "color": {
+        "a": 1,
+        "rgb": 14753096
+      }
+    },
+    {
+      "query": "path:\"02 - Bases de Données\"",
+      "color": {
+        "a": 1,
+        "rgb": 890008
+      }
+    },
+    {
+      "query": "path:\"03 - Formats de Données\"",
       "color": {
         "a": 1,
         "rgb": 366185
       }
     },
     {
-      "query": "path:\"15 - Diagrammes et Modélisation\"",
+      "query": "path:\"04 - Conception & Modélisation\"",
       "color": {
         "a": 1,
         "rgb": 14362487
       }
     },
     {
-      "query": "path:\"16 - OS\"",
+      "query": "path:\"05 - OS\"",
       "color": {
         "a": 1,
         "rgb": 4674921
       }
     },
     {
-      "query": "path:\"17 - Docker\"",
+      "query": "path:\"06 - Infrastructure & DevOps/Docker\"",
       "color": {
         "a": 1,
         "rgb": 2397933
       }
     },
     {
-      "query": "path:\"18 - Apache\"",
+      "query": "path:\"06 - Infrastructure & DevOps/Apache\"",
       "color": {
         "a": 1,
         "rgb": 13771048
       }
     },
     {
-      "query": "path:\"19 - Git\"",
+      "query": "path:\"06 - Infrastructure & DevOps/Git\"",
       "color": {
         "a": 1,
         "rgb": 15749170
-      }
-    },
-    {
-      "query": "path:\"20 - Ruby\"",
-      "color": {
-        "a": 1,
-        "rgb": 14753096
       }
     }
   ],
@@ -151,6 +151,6 @@
   "repelStrength": 16,
   "linkStrength": 0.85,
   "linkDistance": 180,
-  "scale": 0.09571811442573809,
-  "close": false
+  "scale": 0.04354834246933549,
+  "close": true
 }
