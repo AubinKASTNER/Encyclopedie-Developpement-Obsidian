@@ -5,29 +5,41 @@ const { Plugin, ItemView, Notice } = require("obsidian");
 const VIEW_TYPE = "encyclopedie-graph-3d-view";
 
 const CHAPTER_COLORS = {
-  "00 - Sommaire": "#f1f0f7",
-  "01 - C♯": "#a78bfa",
-  "02 - VB.NET": "#818cf8",
-  "03 - C++": "#f472b6",
-  "04 - Python": "#c084fc",
-  "05 - PHP": "#e879f9",
-  "06 - JavaScript": "#e2d9f3",
-  "07 - HTML & CSS": "#fb7185",
-  "08 - SQL & Bases de Données": "#38bdf8",
-  "09 - Rust": "#fb923c",
-  "10 - TypeScript": "#60a5fa",
-  "11 - Go": "#2dd4bf",
-  "12 - JSON": "#a3e635",
-  "13 - YAML": "#f9a8d4",
-  "14 - XML": "#c4b5fd",
-  "15 - Diagrammes et Modélisation": "#93c5fd",
-  "16 - OS": "#34d399",
-  "17 - Docker": "#4f86f7",
-  "18 - Apache": "#f87171",
-  "19 - Git": "#d8b4fe",
+  "00 - Sommaire": "#ffffff",
+  "C♯": "#a855f7",
+  "VB.NET": "#6366f1",
+  "C++": "#3b82f6",
+  "Python": "#ffe600",
+  "PHP": "#d946ef",
+  "JavaScript": "#ffb703",
+  "HTML & CSS": "#ff5400",
+  "Ruby": "#ff1744",
+  "Rust": "#ff7b00",
+  "TypeScript": "#00a8ff",
+  "Go": "#00f5d4",
+  "SQL": "#00e5ff",
+  "JSON": "#a3ff12",
+  "YAML": "#ff4d8d",
+  "XML": "#ff9f1c",
+  "Diagrammes": "#c77dff",
+  "Linux": "#00ff88",
+  "Docker": "#00bbf9",
+  "Apache": "#ff2a6d",
+  "Git": "#ff6b4a",
 };
 
-const DEFAULT_COLOR = "#c7c5d8";
+const VIVID_FALLBACK_PALETTE = [
+  "#3b82f6", "#a855f7", "#a3ff12", "#ff5400",
+  "#00bbf9", "#ff4d8d", "#ffd43b", "#00ff88",
+  "#d946ef", "#00f5d4", "#ff2a6d", "#ff9f1c",
+];
+
+function getChapterColor(chapter) {
+  if (CHAPTER_COLORS[chapter]) return CHAPTER_COLORS[chapter];
+  let hash = 0;
+  for (let i = 0; i < chapter.length; i++) hash = ((hash << 5) - hash + chapter.charCodeAt(i)) | 0;
+  return VIVID_FALLBACK_PALETTE[Math.abs(hash) % VIVID_FALLBACK_PALETTE.length];
+}
 
 function hexToRgb(hex) {
   const h = hex.replace("#", "");
@@ -58,7 +70,9 @@ function buildVaultGraphData(app) {
   for (const file of files) {
     const relPath = file.path;
     const stem = file.basename;
-    const chapter = relPath.includes("/") ? relPath.split("/")[0] : "Racine";
+    const parts = relPath.split("/");
+    // Utilise le sous-dossier (langage/outil : Python, C♯, Docker...) s'il existe, sinon le dossier racine
+    const chapter = parts.length >= 3 ? parts[1] : parts.length === 2 ? parts[0] : "Racine";
     const id = `note:${stem}`;
     pathToId.set(relPath, id);
 
@@ -81,7 +95,7 @@ function buildVaultGraphData(app) {
     else if (typeof fm.projets_bts === "string") projets = [fm.projets_bts.trim()].filter(Boolean);
 
     const isIndex = stem.startsWith("00 -");
-    const color = CHAPTER_COLORS[chapter] || DEFAULT_COLOR;
+    const color = getChapterColor(chapter);
 
     nodes.push({
       id,
@@ -154,7 +168,7 @@ function buildVaultGraphData(app) {
       title: `Tag #${tn}`,
       type: "tag",
       chapter: domChap,
-      color: CHAPTER_COLORS[domChap] || DEFAULT_COLOR,
+      color: getChapterColor(domChap),
       langage: "",
       categorie: "Tag",
       niveau: "",
@@ -198,7 +212,7 @@ function buildVaultGraphData(app) {
     .map(([id, count]) => ({
       id,
       label: id.replace(/^\d+\s*-\s*/, ""),
-      color: CHAPTER_COLORS[id] || DEFAULT_COLOR,
+      color: getChapterColor(id),
       count,
     }));
 

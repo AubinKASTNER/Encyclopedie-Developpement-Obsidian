@@ -18,31 +18,45 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 VAULT_DIR = os.path.join(BASE_DIR, "Encyclopedie-Developpement")
 OUTPUT_HTML = os.path.join(BASE_DIR, "graph-encyclopedie.html")
 
-# Palette inspirée de la vidéo Obsidian : tons argentés/lavande dominants + accents bijoux subtils
+# Couleurs vives et bien distinctes par langage / module (avec fallback vif automatique)
 CHAPTER_COLORS = {
-    "00 - Sommaire": "#f1f0f7",
-    "01 - C♯": "#a78bfa",
-    "02 - VB.NET": "#818cf8",
-    "03 - C++": "#f472b6",
-    "04 - Python": "#c084fc",
-    "05 - PHP": "#e879f9",
-    "06 - JavaScript": "#e2d9f3",
-    "07 - HTML & CSS": "#fb7185",
-    "08 - SQL & Bases de Données": "#38bdf8",
-    "09 - Rust": "#fb923c",
-    "10 - TypeScript": "#60a5fa",
-    "11 - Go": "#2dd4bf",
-    "12 - JSON": "#a3e635",
-    "13 - YAML": "#f9a8d4",
-    "14 - XML": "#c4b5fd",
-    "15 - Diagrammes et Modélisation": "#93c5fd",
-    "16 - OS": "#34d399",
-    "17 - Docker": "#4f86f7",
-    "18 - Apache": "#f87171",
-    "19 - Git": "#d8b4fe",
+    "00 - Sommaire": "#ffffff",
+    "C♯": "#a855f7",
+    "VB.NET": "#6366f1",
+    "C++": "#3b82f6",
+    "Python": "#ffe600",
+    "PHP": "#d946ef",
+    "JavaScript": "#ffb703",
+    "HTML & CSS": "#ff5400",
+    "Ruby": "#ff1744",
+    "Rust": "#ff7b00",
+    "TypeScript": "#00a8ff",
+    "Go": "#00f5d4",
+    "SQL": "#00e5ff",
+    "JSON": "#a3ff12",
+    "YAML": "#ff4d8d",
+    "XML": "#ff9f1c",
+    "Diagrammes": "#c77dff",
+    "Linux": "#00ff88",
+    "Docker": "#00bbf9",
+    "Apache": "#ff2a6d",
+    "Git": "#ff6b4a",
 }
 
-DEFAULT_COLOR = "#c7c5d8"
+VIVID_FALLBACK_PALETTE = [
+    "#3b82f6", "#a855f7", "#a3ff12", "#ff5400",
+    "#00bbf9", "#ff4d8d", "#ffd43b", "#00ff88",
+    "#d946ef", "#00f5d4", "#ff2a6d", "#ff9f1c",
+]
+
+
+def get_chapter_color(chapter: str) -> str:
+    if chapter in CHAPTER_COLORS:
+        return CHAPTER_COLORS[chapter]
+    h = 0
+    for ch in chapter:
+        h = ((h << 5) - h + ord(ch)) & 0xFFFFFFFF
+    return VIVID_FALLBACK_PALETTE[h % len(VIVID_FALLBACK_PALETTE)]
 
 
 def parse_frontmatter_fallback(raw: str) -> dict:
@@ -162,7 +176,8 @@ def build_graph_data():
     for fpath in md_files:
         rel_path = os.path.relpath(fpath, VAULT_DIR).replace("\\", "/")
         stem = os.path.splitext(os.path.basename(fpath))[0]
-        chapter = rel_path.split("/")[0]
+        parts = rel_path.split("/")
+        chapter = parts[1] if len(parts) >= 3 else parts[0]
 
         with open(fpath, "r", encoding="utf-8", errors="ignore") as fp:
             text = fp.read()
@@ -201,7 +216,7 @@ def build_graph_data():
             "title": title,
             "type": "index" if is_index else "note",
             "chapter": chapter,
-            "color": CHAPTER_COLORS.get(chapter, DEFAULT_COLOR),
+            "color": get_chapter_color(chapter),
             "langage": str(fm.get("langage") or ""),
             "categorie": str(fm.get("categorie") or ""),
             "niveau": str(fm.get("niveau") or ""),
@@ -286,7 +301,7 @@ def build_graph_data():
                 "title": f"Tag #{t_norm}",
                 "type": "tag",
                 "chapter": dom_chapter,
-                "color": CHAPTER_COLORS.get(dom_chapter, DEFAULT_COLOR),
+                "color": get_chapter_color(dom_chapter),
                 "langage": "",
                 "categorie": "Tag",
                 "niveau": "",
@@ -338,7 +353,7 @@ def build_graph_data():
             {
                 "id": chap,
                 "label": re.sub(r"^\d+\s*-\s*", "", chap),
-                "color": CHAPTER_COLORS.get(chap, DEFAULT_COLOR),
+                "color": get_chapter_color(chap),
                 "count": chap_counts[chap],
             }
         )
