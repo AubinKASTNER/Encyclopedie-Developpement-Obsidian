@@ -14,10 +14,10 @@ tags:
 
 # Encyclopédie du Développement — BTS SIO SLAM & Au-delà
 
-> [!nav] Accès rapide — 214 notes (194 fiches atomiques) · 19 chapitres
+> [!nav] Accès rapide — 225 notes (204 fiches atomiques) · 20 chapitres
 > **Langages BTS :** [[00 - Index C♯|C#]] [[00 - Index VB.NET|VB.NET]] [[00 - Index C++|C++]] [[00 - Index Python|Python]] [[00 - Index PHP|PHP]] [[00 - Index JavaScript|JavaScript]] [[00 - Index HTML & CSS|HTML & CSS]] [[00 - Index SQL|SQL]]
 >
-> **Langages, Formats & Infra :** [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] · [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] · [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
+> **Langages, Formats & Infra :** [[00 - Index Rust|Rust]] [[00 - Index TypeScript|TypeScript]] [[00 - Index Go|Go]] [[00 - Index Ruby|Ruby]] · [[00 - Index JSON|JSON]] [[00 - Index YAML|YAML]] [[00 - Index XML|XML]] · [[00 - Index Diagrammes|Diagrammes]] [[00 - Index Linux|Linux]] [[00 - Index Docker|Docker]] [[00 - Index Apache|Apache]] [[00 - Index Git|Git]]
 >
 > **Accès directs :** [✦ Graphe 3D Voie Lactée](obsidian://encyclopedie-graph-3d) · [[06 - PHP - PDO|PDO (PHP)]] [[13 - C♯ - ADO.NET|ADO.NET (C#)]] [[07 - Diagrammes - MCD|MCD]] [[05 - Linux - Droits|Droits Linux]] [[07 - Docker - Compose|Docker Compose]] [[05 - Apache - Htaccess|.htaccess]] [[01 - Git - Concepts|Git Concepts]]
 
@@ -192,6 +192,19 @@ tags:
 > - [[10 - Go - Goroutines|10 · Goroutines]]
 > - [[11 - Go - Tests|11 · Tests]]
 
+> [!tip]- Ruby — 10 fiches · Blocs/Procs, Classes, Modules/Mixins, RSpec & Rails
+> **Index complet :** [[00 - Index Ruby|Ouvrir l'index Ruby]]
+> - [[01 - Ruby - Bases|01 · Bases]]
+> - [[02 - Ruby - Conditions|02 · Conditions]]
+> - [[03 - Ruby - Boucles|03 · Boucles]]
+> - [[04 - Ruby - Méthodes|04 · Méthodes]]
+> - [[05 - Ruby - Collections|05 · Collections]]
+> - [[06 - Ruby - Blocs et Procs|06 · Blocs & Procs]]
+> - [[07 - Ruby - Classes|07 · Classes]]
+> - [[08 - Ruby - Modules et Héritage|08 · Modules & Héritage]]
+> - [[09 - Ruby - Exceptions et Fichiers|09 · Exceptions & Fichiers]]
+> - [[10 - Ruby - Gems et Rails|10 · Gems & Rails]]
+
 ---
 
 ## Formats de Données & Configuration
@@ -321,6 +334,7 @@ tags:
 > - [[01 - Rust - Bases|Rust — Bases]] · [[02 - Rust - Conditions et Boucles|Conditions & Boucles]]
 > - [[01 - TS - Bases|TS — Bases]] · [[02 - TS - Typage|Typage]]
 > - [[01 - Go - Bases|Go — Bases]] · [[02 - Go - Conditions et Boucles|Conditions & Boucles]]
+> - [[01 - Ruby - Bases|Ruby — Bases]] · [[02 - Ruby - Conditions|Conditions]] · [[03 - Ruby - Boucles|Boucles]]
 
 > [!abstract]- POO, Traits, Interfaces & Modularité
 > - [[08 - C♯ - Classes|C# — Classes]] · [[09 - C♯ - Héritage|Héritage]] · [[10 - C♯ - Interfaces|Interfaces]] · [[11 - C♯ - DLL|DLL]]
@@ -331,6 +345,7 @@ tags:
 > - [[03 - TS - Interfaces et Types|TS — Interfaces]] · [[04 - TS - Classes|Classes]]
 > - [[05 - Rust - Structs et Enums|Rust — Structs & Enums]] · [[07 - Rust - Traits et Génériques|Traits]]
 > - [[05 - Go - Pointeurs et Structs|Go — Structs]] · [[06 - Go - Interfaces|Interfaces]]
+> - [[07 - Ruby - Classes|Ruby — Classes]] · [[08 - Ruby - Modules et Héritage|Modules & Héritage]]
 
 > [!abstract]- Concurrence, Asynchrone, Mémoire & Concepts Avancés
 > - [[03 - Rust - Ownership|Rust — Ownership]] · [[04 - Rust - Lifetimes|Lifetimes]] · [[11 - Rust - Concurrence|Concurrence]] · [[12 - Rust - Async|Async]]

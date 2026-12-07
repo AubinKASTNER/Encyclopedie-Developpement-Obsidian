@@ -132,6 +132,13 @@
         "a": 1,
         "rgb": 15749170
       }
+    },
+    {
+      "query": "path:\"20 - Ruby\"",
+      "color": {
+        "a": 1,
+        "rgb": 14753096
+      }
     }
   ],
   "collapse-display": true,
