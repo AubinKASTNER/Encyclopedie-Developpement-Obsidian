@@ -92,7 +92,7 @@ Les drapeaux se placent entre crochets `[...]` à la fin d'une `RewriteRule`, s�
 | `[NC]` | **No Case** — insensible à la casse (`Admin` == `admin`) | Règles sur les noms de domaine ou extensions |
 | `[F]` | **Forbidden** — renvoie immédiatement une erreur `403 Forbidden` | Bloquer un accès suspect ou un type de fichier |
 
-> [!warning] Point de vigilance — Erreurs fréquentes en TP
+> [!warning] Point de vigilance — Erreurs fréquentes
 > 1. **Le `.htaccess` semble complètement ignoré (erreur 404 sur `/login`)** : vérifie deux choses : `AllowOverride All` est-il bien présent dans le VirtualHost, et `sudo a2enmod rewrite` a-t-il bien été exécuté ?
 > 2. **Erreur `500 Internal Server Error` juste après avoir édité `.htaccess`** : faute de syntaxe dans une directive. Consulte immédiatement `sudo tail -n 20 /var/log/apache2/error.log`, Apache t'indique le numéro de ligne exact !
 > 3. **Boucle de redirection infinie (`ERR_TOO_MANY_REDIRECTS`)** : tu as écrit une `RewriteRule` vers `index.php` sans la condition `RewriteCond %{REQUEST_FILENAME} !-f`, donc `index.php` se réécrit lui-même à l'infini.

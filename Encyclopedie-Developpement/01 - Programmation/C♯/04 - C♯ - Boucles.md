@@ -74,7 +74,7 @@ while (i < lesTypesExistants.Count && !trouve)
 ```
 
 ### `do ... while` (complément indispensable)
-Absente de tes TP C#, mais essentielle pour redemander une saisie tant qu'elle est invalide :
+Indispensable pour redemander une saisie tant qu'elle est invalide :
 
 ```csharp
 int choix;
@@ -161,7 +161,7 @@ foreach (int note in notes)
 
 > [!warning] Point de vigilance
 > 1. **Modifier une collection pendant un `foreach`** : faire `lesEtapes.Remove(e)` à l'intérieur d'un `foreach (Etape e in lesEtapes)` provoque une `InvalidOperationException` (*La collection a été modifiée*). Utilise plutôt une boucle `for` à l'envers (`for (int i = list.Count - 1; i >= 0; i--)`) ou `list.RemoveAll(e => ...)`.
-> 2. **Boucle `while` infinie** : vérifie toujours que la variable de condition (`i++`, `temps -= 60`, re-saisie) évolue bien dans toutes les branches. Dans `MiniExcursion.cs`, la méthode `donneDuréePrévuehhmm()` faisait `while (temps >= 60) { temps -= 60; }` sans compter les heures (`heures++`) — alors qu'une simple division entière `int h = temps / 60; int m = temps % 60;` suffit et s'exécute en $O(1)$ !
+> 2. **Boucle `while` infinie** : vérifie toujours que la variable de condition (`i++`, re-saisie, etc.) évolue bien dans toutes les branches. Et pour convertir des minutes en heures/minutes, préfère une simple division entière (`int h = temps / 60; int m = temps % 60;`) en $O(1)$ plutôt qu'une boucle de soustractions successives.
 
 ---
 

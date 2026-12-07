@@ -40,14 +40,6 @@ Si ton `Dockerfile` ou ton `compose.yaml` indique `FROM php:latest` ou `image: p
 | `postgres:16-alpine` | Alpine Linux (`musl libc`) | ~240 Mo (vs ~430 Mo) | **Idéal** pour les services standards, Nginx, PostgreSQL, Go |
 | `scratch` / `distroless` | Aucun OS, aucun shell | ~10–25 Mo | **Production ultime** pour Go, Rust, Java, Node compilé |
 
-> [!warning] Point de vigilance dans ton projet BTS
-> Dans `/var/www/html/SymfonyProject/my_project/compose.override.yaml`, on trouve :
-> ```yaml
-> mailer:
->   image: axllent/mailpit
-> ```
-> Ici, aucun tag n'est précisé (`:latest` implicite). Pour un outil strictement de **développement local** dans `compose.override.yaml`, c'est acceptable, mais en production il faudrait épingler une version précise (ex. `axllent/mailpit:v1.21`). À l'inverse, `compose.yaml` épingle bien `postgres:${POSTGRES_VERSION:-16}-alpine` !
-
 ---
 
 ## 2. Ne jamais tourner en `root` dans un conteneur

@@ -48,7 +48,7 @@ projets_bts:
 > On observe une très belle évolution dans ta façon d'écrire du JavaScript entre la 1re année et ton portfolio :
 > - **Cours 1re année (`JAVASCRIPT_KASTNER_AUBIN_1SIO2`)** : apprentissage des bases en style historique ES3 (`var`, `document.write`, `prompt`, `isNaN`, `new Array`, `Date`, double boucle `for` dans `P2_CODE1`, gestionnaires inline `onclick`/`onMouseOver`, convertisseur dollars/euros `P3_Convertisseur_dollars_euros.html`, diaporama `P3_CODE4.html`).
 > - **Site Portfolio (`site_portfolio/script.js`)** : passage réussi au **JavaScript moderne ES6+** ! `const`, fonctions fléchées `() => {}`, `.forEach()`, `addEventListener`, `querySelectorAll`, `classList`, `data-*`, gestion de splash overlay, sidebar, lightbox de certifications et titre d'onglet dynamique.
-> - **Prochaine étape (`AP-PHP/public/assets/js/main.js`)** : le fichier est actuellement vide — l'occasion idéale d'y appliquer `fetch()` et le JS asynchrone moderne pour dynamiser **eduQuiz** !
+> - **Application Web (`AP-PHP` / eduQuiz)** : un terrain idéal pour appliquer `fetch()` et le JS asynchrone moderne afin de dynamiser les quiz sans rechargement complet de la page.
 
 ---
 
@@ -56,5 +56,5 @@ projets_bts:
 
 1. Clarifier définitivement les différences entre le JS ancien de 1SIO2 et le JS moderne ES6+ avec [[01 - JS - Bases]], [[02 - JS - Conditions]], [[03 - JS - Boucles]] et [[04 - JS - Fonctions]].
 2. Maîtriser le DOM propre et sécurisé (sans `document.write` ni failles XSS) dans [[05 - JS - DOM]] et [[06 - JS - Événements]].
-3. Réviser et fiabiliser tes composants d'interface (modale, sidebar, timers, stockage) avec [[07 - JS - UI et Modales]] et [[08 - JS - Timers et Storage]].
+3. Construire et maîtriser des composants d'interface robustes (modale, sidebar, timers, stockage) avec [[07 - JS - UI et Modales]] et [[08 - JS - Timers et Storage]].
 4. Franchir le cap indispensable du BTS SIO SLAM : ES6+ et les appels asynchrones vers un backend PHP via [[09 - JS - ES6+]] et [[10 - JS - Async et Fetch]].

@@ -142,7 +142,7 @@ dgvVendeurs.DataSource = Globales.uneConcession.GetVendeurs(); // Exploite les p
 ## 5. Points de vigilance
 
 > [!warning] Point de vigilance
-> 1. **Processus fantôme lors de `this.Hide()`** : dans `frmAccueil.cs`, si tu caches la fenêtre principale avec `this.Hide()` et que l'utilisateur clique sur la croix rouge `[X]` de `frmIntroduction`, `frmAccueil` reste ouverte mais **invisible** en mémoire : l'application ne se ferme jamais ! Pense à gérer `FormClosed` (ex. `Globales.fenAccueil.Show();` ou `Application.Exit();`).
+> 1. **Processus fantôme lors de `this.Hide()`** : si tu caches la fenêtre principale avec `this.Hide()` et que l'utilisateur clique sur la croix rouge `[X]` de la fenêtre secondaire, la fenêtre principale reste ouverte mais **invisible** en mémoire et l'application ne se ferme jamais ! Pense à gérer `FormClosed` (ex. réafficher la fenêtre parente ou appeler `Application.Exit();`).
 > 2. **Éviter les instances multiples** : cliquer plusieurs fois sur un bouton faisant `new frmIntroduction().Show()` ouvre plusieurs fenêtres identiques. Utilise soit `ShowDialog()`, soit le pattern **Singleton** (voir [[08 - C♯ - Classes|Classes]]).
 > 3. **Ne jamais supprimer un événement dans `.cs` sans le débrancher dans le Designer** : sinon Visual Studio génère une erreur de compilation dans `.Designer.cs`. Passe par l'onglet *Événements (éclair ⚡)* de la fenêtre Propriétés pour le détacher proprement.
 > 4. **Séparer l'IHM du métier** : évite d'écrire les requêtes SQL ou calculs complexes directement dans un `_Click`. Place-les dans des classes dédiées (DAO / Métier).

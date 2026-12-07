@@ -94,11 +94,11 @@ void Date::Affiche() const {
 
 ---
 
-## 4. Points de vigilance (bug réel repéré dans tes TP !)
+## 4. Points de vigilance
 
-> [!warning] Point de vigilance — Oubli de `&` dans `saisirLesInfos` (`facture-tableaux-final 5-*.cpp`, ligne 16)
+> [!warning] Point de vigilance — Oubli de `&` sur un paramètre de sortie
 > ```cpp
-> // ❌ BUG RÉEL : paramètres passés PAR VALEUR (copie) !
+> // ❌ Piège classique : paramètres passés PAR VALEUR (copie) !
 > void saisirLesInfos(string civilite, string nom, string prenom, string rue, string cpos, string ville)
 > {
 >     cout << "nom : ";
@@ -107,7 +107,7 @@ void Date::Affiche() const {
 > ```
 > Dès que `saisirLesInfos(...)` se termine, toutes les coordonnées saisies sont **perdues** : les variables du `main()` restent vides !
 >
-> **✅ Version corrigée (avec `&` sur chaque paramètre de sortie) :**
+> **✅ Version correcte (avec `&` sur chaque paramètre de sortie) :**
 > ```cpp
 > void saisirLesInfos(string &civilite, string &nom, string &prenom, string &rue, string &cpos, string &ville)
 > ```

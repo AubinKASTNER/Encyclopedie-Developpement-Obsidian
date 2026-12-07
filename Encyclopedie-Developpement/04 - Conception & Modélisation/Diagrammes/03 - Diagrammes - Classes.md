@@ -198,13 +198,8 @@ public class Entretien
 }
 ```
 
-> [!warning] Point de vigilance — Bug réel repéré dans `Atelier.cs` (ligne 29)
-> Dans ta méthode `nécessiteEntretien(Vehicule unVéhicule)`, tu as écrit :
-> `int nbKmDernierEntretien = unVéhicule.getUnEntretien(nbEntretiens - 1).getNbKmCompteur();`
->
-> **Piège** : la multiplicité UML entre `Vehicule` et `Entretien` est `0..*` ! Si un véhicule neuf possède `0` entretien, `nbEntretiens - 1` vaut `-1`, `getUnEntretien(-1)` retourne `null`, et `.getNbKmCompteur()` provoque une **`NullReferenceException`** !
-
-Voici la version sécurisée qui respecte la multiplicité `0..*` :
+> [!tip] Conseil — Traduire une multiplicité `0..*` en code défensif
+> Lorsqu'une relation UML possède une multiplicité `0..*` (comme entre `Vehicule` et `Entretien`), la collection peut être **vide**. Avant d'accéder au dernier élément (par exemple à l'indice `nbEntretiens - 1`), il faut toujours vérifier que `nbEntretiens > 0` afin d'éviter une `NullReferenceException` ou une erreur d'indice hors limites :
 
 ```csharp
 int nbEntretiens = unVéhicule.getNbEntretiens();

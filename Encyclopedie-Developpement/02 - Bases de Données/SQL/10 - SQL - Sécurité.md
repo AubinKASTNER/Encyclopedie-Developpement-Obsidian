@@ -24,28 +24,20 @@ projets_bts:
 
 ## 1. Gestion des utilisateurs et principe du moindre privilège (DCL)
 
-> [!example] Dans tes projets BTS
-> Dans `EDUQUIZ/database/init.sql`, tu as créé un utilisateur dédié à la base :
-> ```sql
-> CREATE USER IF NOT EXISTS 'Eduquiz'@'localhost' IDENTIFIED BY '0000';
-> GRANT ALL PRIVILEGES ON EDUQUIZ.* TO 'Eduquiz'@'localhost';
-> FLUSH PRIVILEGES;
-> ```
+Pour sécuriser l'accès d'une application (comme **EDUQUIZ**) à sa base de données, il faut créer un **compte applicatif dédié** respectant deux règles fondamentales :
+1. **Mot de passe fort stocké hors dépôt Git** : ne versionne jamais un mot de passe faible ou en dur dans un script SQL ; injecte-le via un fichier `.env` ou des variables d'environnement serveur.
+2. **Principe du moindre privilège** : évite `GRANT ALL PRIVILEGES` qui donnerait à l'application Web le droit de faire `DROP TABLE` ou `ALTER TABLE` en cas de faille. N'accorde que les droits DML strictement nécessaires :
 
-> [!warning] Point de vigilance — Sécurité DCL dans `init.sql`
-> Deux points à corriger impérativement avant toute mise en production :
-> 1. **Mot de passe faible en dur (`'0000'`) et versionné dans Git** : utilise un mot de passe fort stocké hors dépôt (fichier `.env` ou variables d'environnement serveur).
-> 2. **Principe du moindre privilège** : `GRANT ALL PRIVILEGES` donne à l'application Web le droit de faire `DROP TABLE` ou `ALTER TABLE` ! Si une faille est exploitée, l'attaquant peut détruire toute la base. Un compte applicatif ne doit recevoir que les droits strictement nécessaires (DML) :
-> ```sql
-> -- ✅ Compte applicatif restreint au strict nécessaire
-> CREATE USER IF NOT EXISTS 'eduquiz_app'@'localhost' IDENTIFIED BY 'MotDePasseLongEtAleatoire!2026';
-> GRANT SELECT, INSERT, UPDATE, DELETE ON EDUQUIZ.* TO 'eduquiz_app'@'localhost';
-> FLUSH PRIVILEGES;
->
-> -- Révoquer un privilège ou vérifier les droits accordés :
-> REVOKE DELETE ON EDUQUIZ.role FROM 'eduquiz_app'@'localhost';
-> SHOW GRANTS FOR 'eduquiz_app'@'localhost';
-> ```
+```sql
+-- ✅ Compte applicatif restreint au strict nécessaire
+CREATE USER IF NOT EXISTS 'eduquiz_app'@'localhost' IDENTIFIED BY 'MotDePasseLongEtAleatoire!2026';
+GRANT SELECT, INSERT, UPDATE, DELETE ON EDUQUIZ.* TO 'eduquiz_app'@'localhost';
+FLUSH PRIVILEGES;
+
+-- Révoquer un privilège ou vérifier les droits accordés :
+REVOKE DELETE ON EDUQUIZ.role FROM 'eduquiz_app'@'localhost';
+SHOW GRANTS FOR 'eduquiz_app'@'localhost';
+```
 
 ---
 

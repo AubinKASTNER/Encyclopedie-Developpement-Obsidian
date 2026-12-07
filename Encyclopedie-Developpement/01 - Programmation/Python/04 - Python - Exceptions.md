@@ -76,10 +76,8 @@ logging.error("Échec de lecture du fichier JSON")
 
 ## 3. Point de vigilance
 
-> [!warning] Point de vigilance — Division par zéro non protégée
-> Dans `MATH/Projet/QuizMathFariat/main.py` :
-> `y = randint(0, 100)` puis `answer = calcul[0] / calcul[1]`. Si `y == 0` et l'opérateur est `/`, le programme lève `ZeroDivisionError` !
-> **Correction** : tirer `y = randint(1, 100)` pour la division, ou relancer le tirage si `y == 0`.
+> [!warning] Point de vigilance — Division par zéro avec des valeurs aléatoires
+> Lorsqu'on génère un dénominateur aléatoire (par exemple `y = randint(0, 100)` avant `x / y`), le cas `y == 0` provoque une exception `ZeroDivisionError`. Pour l'éviter, il faut borner le tirage à partir de `1` (`randint(1, 100)`) pour la division, ou relancer le tirage si `y == 0`.
 
 > [!nav] Continuer la lecture
 > [[03 - Python - Boucles|← Boucles]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[05 - Python - Fonctions|Fonctions →]]

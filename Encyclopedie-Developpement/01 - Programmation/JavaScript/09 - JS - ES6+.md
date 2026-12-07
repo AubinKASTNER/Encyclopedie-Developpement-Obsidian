@@ -22,8 +22,8 @@ projets_bts:
 > [!info] Pourquoi du comment
 > Le JavaScript moderne (ES6 et versions suivantes) fournit des outils puissants pour manipuler des tableaux sans boucles imbriquées, déstructurer des objets, échanger en JSON et organiser son code en modules et classes propres.
 
-> [!example] Dans tes projets BTS — Bilan honnête & prochaine étape
-> Ces notions sont **encore absentes** de tes projets BTS actuels (et `AP-PHP/public/assets/js/main.js` est encore vide), mais elles font partie des attendus majeurs du **BTS SIO SLAM** et du travail en entreprise. Cette fiche te donne la boîte à outils complète pour passer directement à la pratique sur **eduQuiz** !
+> [!example] Application aux projets BTS (`eduQuiz`)
+> Ces notions font partie des attendus majeurs du **BTS SIO SLAM** et du travail en entreprise. Cette fiche te donne la boîte à outils complète pour structurer la logique JavaScript côté client sur **eduQuiz** (`AP-PHP/public/assets/js/`).
 
 ---
 

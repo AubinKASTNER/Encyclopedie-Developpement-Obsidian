@@ -87,8 +87,8 @@ catch (const invalid_argument &e)
 > };
 > ```
 
-> [!warning] Point de vigilance — Double construction dans `dateFrance` (`gestionDate2026.cpp`, ligne 420)
-> Sans `: Date(aa, mm, jj)`, C++ appelle d'abord `Date::Date()` (qui initialise `1/1/2020`), puis ton constructeur écrase tout avec `setJour`, `setMois`, `setAnnee`. Passe toujours par la **liste d'initialisation** `: Date(aa, mm, jj)` !
+> [!warning] Point de vigilance — Appeler le constructeur parent dans la liste d'initialisation
+> Dans un constructeur de classe fille, sans `: Date(aa, mm, jj)`, C++ appelle d'abord `Date::Date()` (qui initialise des valeurs par défaut), avant d'exécuter le corps du constructeur enfant (double initialisation inutile). Passe toujours par la **liste d'initialisation** `: Date(aa, mm, jj)` !
 
 ---
 

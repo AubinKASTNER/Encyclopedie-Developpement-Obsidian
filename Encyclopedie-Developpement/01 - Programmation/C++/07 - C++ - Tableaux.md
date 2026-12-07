@@ -85,25 +85,21 @@ cout << "Plus chère : " << tabDestination[idxDestMax] << " (" << tabAgence[idxA
 
 ---
 
-## 4. Points de vigilance (bugs mémoire réels détectés dans tes TP !)
+## 4. Points de vigilance
 
-> [!warning] Point de vigilance — Comportements indéfinis (*Undefined Behavior*) réels !
+> [!warning] Point de vigilance — Comportements indéfinis (*Undefined Behavior*)
 > En C++, dépasser les bornes d'un tableau C **ne lève pas d'exception** : le programme lit de la mémoire voisine aléatoire ou crashe !
 >
-> 1. **💥 Accès hors bornes après une boucle dans `societe_voyage.cpp` (ligne 291)** :
->    Après `for (i = 0; i < 4; i++)` et `for (j = 0; j < 7; j++)`, `i` vaut **`4`** et `j` vaut **`7`** !
+> 1. **💥 Accès hors bornes après une boucle `for`** :
+>    Si tu déclares `i` et `j` avant les boucles, après `for (i = 0; i < 4; i++)` et `for (j = 0; j < 7; j++)`, `i` vaut **`4`** et `j` vaut **`7`** !
 >    ```cpp
->    // ❌ BUG RÉEL : tabDestination[7] et tabAgence[4] sont HORS BORNES (indices valides : 0..6 et 0..3) !
+>    // ❌ PIÈGE : tabDestination[7] et tabAgence[4] sont HORS BORNES (indices valides : 0..6 et 0..3) !
 >    cout << "La destination " << tabDestination[j] << " de l'agence " << tabAgence[i] ...
 >    ```
->    **Correction** : sauvegarde `iMax` et `jMax` dans le `if` pendant la boucle et déclare `int i` **à l'intérieur** du `for (int i = 0; ...)`.
+>    **Bonne pratique** : sauvegarde `iMax` et `jMax` dans le `if` pendant la boucle et déclare `int i` **à l'intérieur** du `for (int i = 0; ...)`.
 >
-> 2. **💥 `sizeof` sur un tableau (`facture-tableaux-final 5-*.cpp`, ligne 308)** :
->    ```cpp
->    int i; // ⚠️ Non initialisé !
->    int longueur = sizeof(pizzaIngredients[i]) / sizeof(pizzaIngredients[i][0]);
->    ```
->    `sizeof(tab)/sizeof(tab[0])` renvoie toujours la **capacité totale** (7), même si une pizza n'a que 5 ingrédients — et **ne fonctionne plus** sur un tableau passé en paramètre d'une fonction (où `sizeof(tab)` renvoie la taille d'un pointeur : 8 octets !).
+> 2. **💥 Piège de `sizeof` sur un tableau C** :
+>    `sizeof(tab) / sizeof(tab[0])` renvoie toujours la **capacité totale** allouée (et non le nombre d'éléments réellement utilisés), et **ne fonctionne plus** sur un tableau passé en paramètre d'une fonction (où `sizeof(tab)` renvoie la taille d'un pointeur : 8 octets !). Garde plutôt la taille dans une variable dédiée, ou utilise `std::vector` / `std::array`.
 
 ---
 

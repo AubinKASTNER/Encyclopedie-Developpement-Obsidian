@@ -140,35 +140,17 @@ Grâce au **CTS** (*Common Type System*) de .NET, les types correspondent exacte
 
 ## 5. Points de vigilance
 
-> [!warning] Point de vigilance — Bug réel repéré dans `CreditCeleste2partie/Crédit/Crédit/Credit.cs` !
-> Compare attentivement l'ordre des paramètres dans le constructeur VB.NET (`CalculVb.vb`, ligne 12) et son appel depuis C# (`Credit.cs`, lignes 30-45) :
->
-> ```vbnet
-> ' Dans CalculVb.vb : (montant, taux, duree, mensualite)
-> Public Sub New(montant As Double, taux As Double, duree As Double, mensualite As Double)
-> ```
-> ```csharp
-> // ❌ Dans Credit.cs : duree et taux ont été INVERSÉS !
-> CalculVB calcul = new CalculVB(
->     double.Parse(txtMontant.Text),
->     double.Parse(txtDuree.Text),   // ⚠️ Passé dans "taux" !
->     double.Parse(txtTaux.Text),    // ⚠️ Passé dans "duree" !
->     0
-> );
-> ```
->
-> **Comment éviter ce piège à 100 % en C# ?** Utilise les **arguments nommés** (*named arguments*) :
-> ```csharp
-> // ✅ Impossible d'inverser l'ordre des paramètres !
-> CalculVB calcul = new CalculVB(
->     montant: montant,
->     taux: taux,
->     duree: duree,
->     mensualite: 0
-> );
-> ```
->
-> **Autres pièges classiques des DLL** :
+> [!warning] Point de vigilance
+> - **Inversion de paramètres de même type** : lorsqu'un constructeur ou une méthode attend plusieurs paramètres du même type (ex. `(double montant, double taux, double duree, double mensualite)`), il est facile d'inverser deux arguments à l'appel sans erreur de compilation. Pour éviter ce piège à 100 % en C#, utilise les **arguments nommés** (*named arguments*) :
+>   ```csharp
+>   // ✅ Impossible d'inverser l'ordre des paramètres !
+>   CalculVB calcul = new CalculVB(
+>       montant: montant,
+>       taux: taux,
+>       duree: duree,
+>       mensualite: 0
+>   );
+>   ```
 > - **Oublier `public`** sur une classe de bibliothèque → erreur de compilation *« inaccessible en raison de son niveau de protection »*.
 > - **Dépendance circulaire** : le projet A référence B qui référence A → interdit par le compilateur. Il faut extraire les types communs dans une troisième DLL (ex. `Commun.dll`).
 > - **Sensibilité à la casse** : VB.NET est insensible à la casse (`calculTaux` = `CalculTaux`), mais C# y est sensible ! Respecte donc la casse exacte de la déclaration VB lors de l'appel en C#.

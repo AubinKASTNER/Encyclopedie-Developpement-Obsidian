@@ -5,7 +5,7 @@ Coffre **Obsidian** réunissant mes cours, mes projets BTS SIO (option SLAM) et 
 - **225 notes** (`204` fiches atomiques courtes + `20` index de chapitres + `1` accueil) structurées et reliées entre elles (`[[...]]`)
 - **20 chapitres** organisés en **6 pôles thématiques** (`Programmation`, `Bases de Données`, `Formats de Données`, `Conception & Modélisation`, `OS`, `Infrastructure & DevOps`)
 - **Format atomique** (`NN - Langage - Titre court.md`) : 1 notion précise par fiche, classée dans l'ordre d'apprentissage
-- **Explications « pourquoi du comment »**, extraits réels de projets BTS (anonymisés RGPD), compléments fondamentaux, concepts avancés et points de vigilance
+- **Explications « pourquoi du comment »**, extraits propres et fonctionnels de projets BTS (anonymisés RGPD), compléments fondamentaux, concepts avancés et bonnes pratiques générales
 - **[`agent.md`](agent.md)** à la racine : guide des conventions du coffre pour tout agent IA qui maintient ou enrichit l'encyclopédie
 
 ---

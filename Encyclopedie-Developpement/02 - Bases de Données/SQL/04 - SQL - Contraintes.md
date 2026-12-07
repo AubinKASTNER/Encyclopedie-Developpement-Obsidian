@@ -77,7 +77,7 @@ Que fait le SGBDR si on supprime une ligne parente référencée par une FK ?
 
 ## 3. Point de vigilance : piège MySQL sur `FOREIGN KEY`
 
-> [!warning] Point de vigilance — `REFERENCES` en ligne ignoré par MySQL + FK dupliquées (`PIZZA.sql`, `SOPREMA.sql`)
+> [!warning] Point de vigilance — `REFERENCES` en ligne ignoré par MySQL et cohérence des FK
 > ```sql
 > -- ❌ En MySQL / InnoDB, REFERENCES écrit directement sur une colonne est SILENCIEUSEMENT IGNORÉ !
 > CodeA INT REFERENCES ARTICLE(CodeA)
@@ -86,7 +86,7 @@ Que fait le SGBDR si on supprime une ligne parente référencée par une FK ?
 > CodeA INT NOT NULL,
 > FOREIGN KEY (CodeA) REFERENCES ARTICLE(CodeA)
 > ```
-> Vérifie aussi les exports automatiques (Looping) : `PIZZA.sql`/`SOPREMA.sql` contenaient parfois des colonnes FK dupliquées (`CodeA` et `CodeA_1`) ou des tailles incohérentes entre table parente et table enfant (`CodeCO VARCHAR(10)` vs `VARCHAR(50)` — MySQL exige **exactement** le même type et la même taille pour créer une FK !).
+> Vérifie aussi les scripts générés automatiquement (ex. depuis Looping) pour éviter les colonnes FK dupliquées (`CodeA` et `CodeA_1`) ou les tailles incohérentes entre table parente et table enfant (ex. `VARCHAR(10)` vs `VARCHAR(50)` — MySQL exige **exactement** le même type et la même taille pour créer une FK !).
 
 ---
 

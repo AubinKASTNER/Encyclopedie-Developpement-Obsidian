@@ -95,8 +95,8 @@ projets_bts:
 - **Structure type** :
   1. `> [!info] Pourquoi du comment`
   2. Explications progressives + exemples complets commentés
-  3. `> [!example] Dans tes projets BTS` *(uniquement si un vrai projet existe — ne jamais inventer de projet BTS)*
-  4. `> [!warning] Point de vigilance`
+  3. `> [!example] Dans tes projets BTS` *(uniquement si un vrai projet existe — ne jamais inventer de projet BTS, et **ne reprendre que des extraits justes et propres**, jamais de code buggé, incomplet ou critique)*
+  4. `> [!warning] Point de vigilance` *(pièges classiques et bonnes pratiques **générales et neutres** du langage — **ne jamais** signaler de bug, d'oubli ou d'erreur repéré dans les fichiers BTS personnels)*
   5. Barre `> [!nav] Continuer la lecture` *(sans section `Liens connexes`)*
 - **Blocs de code** : toujours au niveau racine (pas de gros bloc dans un callout `>`) et toujours avec un langage PrismJS explicite (`csharp`, `vbnet`, `cpp`, `python`, `php`, `javascript`, `typescript`, `rust`, `go`, `ruby`, `sql`, `html`, `css`, `json`, `yaml`, `xml`, `bash`, `dockerfile`, `apacheconf`, `twig`, `toml`, `text`).
 - **Diagrammes Mermaid** : uniquement `flowchart`, `sequenceDiagram`, `classDiagram`, `stateDiagram-v2`, `erDiagram` ; labels spéciaux entre guillemets et `<br/>` pour les retours à la ligne.

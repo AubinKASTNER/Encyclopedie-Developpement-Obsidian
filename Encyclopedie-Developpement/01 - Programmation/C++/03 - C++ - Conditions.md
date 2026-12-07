@@ -74,12 +74,12 @@ switch (chMenu)
 
 ---
 
-## 4. Points de vigilance (pièges réels de tes TP !)
+## 4. Points de vigilance
 
 > [!warning] Point de vigilance
-> 1. **🔥 Piège classique du `or` dans `facture-tableaux-final 5-a-casser.cpp` (ligne 457)** :
+> 1. **🔥 Piège classique du `or` en C++** :
 >    ```cpp
->    // ❌ BUG RÉEL : cette condition est TOUJOURS VRAIE !
+>    // ❌ PIÈGE : cette condition est TOUJOURS VRAIE !
 >    if (choix == "F" or "f")
 >    ```
 >    **Pourquoi ?** En C++, `"f"` est un pointeur non nul vers une chaîne en mémoire, donc évalué à **`true`** ! L'ordinateur lit `(choix == "F") or (true)` → **toujours `true`** même si `choix == "Z"`.
@@ -87,8 +87,7 @@ switch (chMenu)
 >    // ✅ CORRECTION : répéter la comparaison des deux côtés !
 >    if (choix == "F" || choix == "f")
 >    ```
-> 2. **Bug de condition finale dans `justeprix.cpp` (lignes 37-45)** :
->    Si tu trouves le nombre exact **au 10e essai**, `nbChoix == nbATrouve` est vrai **ET** `i == 10` est aussi vrai → le programme affiche « GAGNE » **puis** « PERDU » ! Utilise **`if (nbChoix == nbATrouve) { ... } else { ... }`**.
+> 2. **Conditions de fin mutuellement exclusives** : si une boucle se termine soit quand la cible est trouvée, soit quand un compteur d'essais atteint la limite, utilise **`if (nbChoix == nbATrouve) { ... } else { ... }`** plutôt que deux `if` indépendants (sinon les deux messages peuvent s'afficher si la bonne réponse survient au dernier essai).
 
 ---
 

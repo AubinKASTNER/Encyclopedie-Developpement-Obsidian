@@ -210,7 +210,7 @@ public class VendeurDAO
 ## 5. Points de vigilance
 
 > [!warning] Point de vigilance
-> 1. **Fuite de connexion sans `using` ni `finally`** : dans `frmAccueil.cs` et `ConsLecture`, si une erreur survient pendant `oReader.Read()` (ex. une colonne `NULL` dans la BDD fait planter `oReader.GetString(0)`), l'exécution saute directement dans `catch`, et `oConnexion.Close()` **n'est jamais exécuté** ! Le bloc `using` règle définitivement ce problème.
+> 1. **Fuite de connexion sans `using` ni `finally`** : si `oConnexion.Close()` est placé uniquement en fin de bloc `try` et qu'une erreur survient pendant `oReader.Read()` (ex. une colonne `NULL` dans la BDD fait planter `oReader.GetString(0)`), l'exécution saute directement dans `catch`, et `oConnexion.Close()` **n'est jamais exécuté** ! Le bloc `using` règle définitivement ce problème.
 > 2. **Valeurs `NULL` SQL (`DBNull.Value`)** : appeler `oReader.GetString(0)` sur une colonne `NULL` lève une `SqlNullValueException`. Vérifie toujours avec `oReader.IsDBNull(0)` avant de lire.
 > 3. **Injection SQL** : ne concatène **jamais** une saisie utilisateur dans une chaîne SQL (`"... VALUES ('" + txtNom.Text + "')"`). Utilise systématiquement `@parametre` avec `cmd.Parameters.AddWithValue(...)` (ou `cmd.Parameters.Add("@nom", SqlDbType.VarChar, 50).Value = ...`).
 

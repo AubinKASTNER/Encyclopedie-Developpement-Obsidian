@@ -29,11 +29,11 @@ projets_bts:
 
 > [!example] Dans tes projets BTS
 > Dans **`site_portfolio`** (`style.css`, `style2.css`, `login.css`) et **`TP2_IHM`**, tu maîtrises déjà bien **Flexbox** : `display: flex`, `display: inline-flex`, `flex-direction`, `flex-wrap`, `justify-content`, `align-items`, `gap`, `flex: 1`.
-> En revanche, **CSS Grid** est encore absent de tes projets actuels — cette fiche te donne les deux patterns Grid les plus utiles !
+> Pour compléter Flexbox avec des mises en page en 2 dimensions, cette fiche te donne les deux patterns **CSS Grid** les plus utiles !
 
 ---
 
-## ⚠️ Erreurs Flexbox repérées dans tes fichiers
+## ⚠️ Pièges Flexbox fréquents à éviter
 
 > [!warning] Point de vigilance — 2 erreurs Flexbox fréquentes
 > 1. **`justify-content` / `align-items` sans `display: flex` (ou `grid`)** : ces propriétés n'ont **aucun effet** sur un bloc standard (`display: block`).

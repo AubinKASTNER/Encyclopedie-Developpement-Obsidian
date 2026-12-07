@@ -21,8 +21,8 @@ projets_bts:
 > [!info] Pourquoi du comment
 > Dans une application Web moderne (comme **eduQuiz** ou Symfony), tu ne veux pas recharger toute la page HTML juste pour valider une réponse de QCM, filtrer une liste ou charger un score. JavaScript permet de communiquer **en arrière-plan** avec ton serveur PHP via l'API **`fetch()`** (AJAX moderne), en manipulant des données au format **JSON** de façon **asynchrone** (`Promise`, `async`/`await`) sans jamais figer l'interface.
 
-> [!example] Dans tes projets BTS — Prochaine étape sur eduQuiz
-> `AP-PHP/public/assets/js/main.js` est encore vide : c'est l'endroit idéal pour mettre en pratique `fetch()` et `async`/`await` afin de valider des réponses ou charger des scores sans rechargement complet de la page.
+> [!example] Application aux projets BTS (`eduQuiz`)
+> Dans `AP-PHP/public/assets/js/main.js`, `fetch()` et `async`/`await` permettent de valider des réponses ou charger des scores sans rechargement complet de la page.
 
 ---
 

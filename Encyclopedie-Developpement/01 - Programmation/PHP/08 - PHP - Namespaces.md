@@ -32,11 +32,11 @@ projets_bts:
 > Plus besoin d'écrire des `require_once` partout : un seul `require_once __DIR__ . '/../vendor/autoload.php';` dans `public/index.php` charge automatiquement toutes tes classes au moment où tu fais `new` !
 
 > [!example] Dans tes projets BTS
-> Dans **`SymfonyProject/my_project/composer.json`**, la configuration PSR-4 est déjà présente (`"App\\": "src/"`), tandis que `AP-PHP/composer.json` est encore un fichier vide prêt à être configuré.
+> Dans **`SymfonyProject/my_project/composer.json`**, la configuration PSR-4 est déjà présente (`"App\\": "src/"`).
 
 ---
 
-## 2. Configurer `AP-PHP/composer.json`
+## 2. Exemple de configuration PSR-4 dans `composer.json`
 
 ```json
 {

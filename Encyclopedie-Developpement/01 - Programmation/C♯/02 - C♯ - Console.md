@@ -92,16 +92,7 @@ else
 > [!example] Dans tes projets BTS
 > - **`CSharp_Voyage` et `Voyage`** (`C:\BTS\TP\****\C#\CSharp_Voyage\`) : `Console.WriteLine` / `Console.ReadLine` pour l'interaction utilisateur.
 > - **`ParticipantFormation`** (`C:\BTS\TP\****\C#\ParticipantFormation\`) : utilisation de l'interpolation `$"..."` pour formater proprement l'affichage des participants et de leurs sessions.
-> - **`CreditCeleste2partie/Crédit/Crédit/Credit.cs`** : validation de champs vides avec `string.IsNullOrEmpty(...)` et conversion avec `double.Parse(...)` :
->
-> ```csharp
-> // Extrait réel de CreditCeleste2partie/Crédit/Crédit/Credit.cs
-> if (string.IsNullOrEmpty(txtMontant.Text))
-> {
->     CalculVB calcul = new CalculVB(0, double.Parse(txtDuree.Text), double.Parse(txtTaux.Text), double.Parse(txtMensualite.Text));
->     MessageBox.Show("Le montant est : " + calcul.calculMontant());
-> }
-> ```
+> - **`CreditCeleste2partie/Crédit/Crédit/Credit.cs`** : validation de champs vides avec `string.IsNullOrEmpty(...)` et conversion avec `double.Parse(...)`.
 > - **`DevoirC#`** (`C:\BTS\TP\****\Aubin-KASTNER\DevoirC#\`) : lecture Console avec `Convert.ToDouble(Console.ReadLine())` et pause avec `Console.ReadKey()`.
 
 ---

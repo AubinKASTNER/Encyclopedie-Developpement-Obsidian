@@ -60,12 +60,12 @@ if (password_verify($saisieUtilisateur, $hashEnBdd)) {
 > }
 > ```
 
-> [!warning] Point de vigilance — Failles subtiles à corriger dans ton portfolio
-> 1. **Redirection vers un fichier `.html` non protégé** : la première version `site_portfolio/login.php` redirigeait vers `index.html`. Or Apache sert un `.html` directement sans exécuter PHP : n'importe qui pouvait taper `/index.html` sans se connecter ! Tu as très bien corrigé ça dans `last version/` en passant à `index.php` avec contrôle de `$_SESSION['authenticated']` en haut de page.
-> 2. **Oubli de `session_regenerate_id(true)` après connexion** : sans régénération d'ID au moment du login, tu restes exposé à l'attaque par **fixation de session**.
-> 3. Pense à utiliser `$_POST['password'] ?? ''` pour éviter un Warning si le champ est absent.
+> [!warning] Point de vigilance — Bonnes pratiques lors du login
+> 1. **Toujours rediriger vers une page PHP protégée (`index.php`)** : un fichier `.html` statique est servi directement par Apache sans contrôle de session, n'importe qui pourrait y accéder directement par URL.
+> 2. **Appeler `session_regenerate_id(true)` après connexion** : sans régénération d'identifiant au moment du login, l'application reste exposée à l'attaque par **fixation de session**.
+> 3. Utiliser `$_POST['password'] ?? ''` pour éviter un Warning si le champ est absent.
 
-### Version renforcée du login
+### Implémentation renforcée du login
 ```php
 // ✅ Après password_verify() réussi :
 session_regenerate_id(true); // Nouveau PHPSESSID, ancien détruit

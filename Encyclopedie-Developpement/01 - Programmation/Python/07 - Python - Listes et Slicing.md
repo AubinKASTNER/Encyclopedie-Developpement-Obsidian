@@ -121,34 +121,29 @@ Les compréhensions permettent de construire une liste en une ligne concise, lis
 
 ---
 
-## 5. Points de vigilance & erreurs rencontrées en TP
+## 5. Points de vigilance
 
-> [!warning] Point de vigilance — Deux pièges classiques dans tes TP BTS
+> [!warning] Point de vigilance — Deux pièges classiques sur les listes
 >
-> 1. **L'aliasing mémoire sur les listes** (`MATH/Projet/Tirage au sort/tirageAuSort.py`) :
+> 1. **L'aliasing mémoire sur les listes** :
 >    ```python
->    # ❌ NE COPIE PAS LA LISTE ! Les deux variables pointent sur la MÊME liste en mémoire !
->    studentsChosen = students
->    studentsChosen.pop(index)  # Vide aussi `students` !
+>    # ❌ NE COPIE PAS LA LISTE ! Les deux variables pointent sur la MÊME liste en mémoire
+>    copie = elements
+>    copie.pop(0)  # Modifie aussi `elements` !
 >
 >    # ✅ Crée une vraie copie indépendante :
->    studentsChosen = students.copy()  # ou students[:] ou list(students)
+>    copie = elements.copy()  # ou elements[:] ou list(elements)
 >    ```
 >    *(Note : pour une liste de listes / matrice 2D, utilise `import copy; copie = copy.deepcopy(matrice)` pour copier aussi les sous-listes !)*
 >
-> 2. **Méthodes en place qui retournent `None` et arguments en trop** (`MATH/Python/Les listes/TP5.py`) :
+> 2. **Méthodes en place qui retournent `None`** :
+>    Les méthodes `.reverse()`, `.sort()`, `.append()`, `.clear()` modifient la liste directement sur l'objet (`liste.reverse()`) sans prendre la liste en paramètre et retournent `None`.
 >    ```python
 >    notes = [12, 9, 15, 9, 18, 9]
->    # ❌ Deux erreurs ici : reverse() et copy() ne prennent PAS `notes` en argument,
->    #    et reverse() modifie la liste en place et renvoie None !
->    print(notes.reverse(notes))
->    print(notes.copy(notes))
->
->    # ✅ Version corrigée :
 >    copie = notes.copy()
->    notes.reverse()       # Modifie `notes` en place
+>    notes.reverse()       # Modifie `notes` en place (renvoie None)
 >    print(notes)          # Affiche la liste inversée
->    print(copie[::-1])    # Ou inversion sans modifier la copie
+>    print(copie[::-1])    # Ou inversion par slicing sans modifier la copie
 >    ```
 
 > [!nav] Continuer la lecture

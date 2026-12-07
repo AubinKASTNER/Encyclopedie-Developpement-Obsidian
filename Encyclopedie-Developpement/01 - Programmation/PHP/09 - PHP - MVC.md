@@ -49,7 +49,7 @@ flowchart LR
 > Dans **`AP-PHP` (eduQuiz)** (`/var/www/html/Cassin-SIO25-AP-PHP-KastnerAubin-NisanciAlihan/`), vous avez déjà posé une arborescence MVC très propre :
 > - **`public/.htaccess`** : désactive le listage de dossiers (`Options -Indexes -MultiViews`) et redirige toutes les URL ne correspondant pas à un fichier réel vers `index.php` via `mod_rewrite`.
 > - **`public/index.php`** : premier Front Controller qui récupère `$_SERVER['REQUEST_URI']` et l'affiche proprement avec `htmlspecialchars()`.
-> - **Dossiers prêts à implémenter** : `app/Core/` (`Router.php`, `Database.php`), `app/Controllers/` (`HomeController.php`), `app/Models/` (`User.php`), `app/Views/` — pour l'instant des fichiers squelettes vides prêts à recevoir le code ci-dessous.
+> - **Architecture complète** : `app/Core/` (`Router.php`, `Database.php`), `app/Controllers/` (`HomeController.php`), `app/Models/` (`User.php`), `app/Views/`.
 
 Extrait réel de `AP-PHP/public/.htaccess` :
 

@@ -30,7 +30,7 @@ projets_bts:
 > Tu as utilisé JSON dans trois projets clés de ton parcours BTS SIO :
 > - **`AgendaCoachSportif/rendez_vous.json`** : base de données légère sous forme de tableau JSON d'objets, manipulée avec le module `json` de Python (voir [[00 - Index Python|Index Python]]).
 > - **`SymfonyProject/my_project/composer.json`** : manifeste PHP déclarant les paquets Symfony 8.1, Doctrine ORM 3.7 et le mapping d'autoloading `PSR-4`.
-> - **`AP-PHP/package.json`** : manifeste prévu pour les outils Node/npm du projet.
+> - **`AP-PHP/package.json`** : manifeste de dépendances Node/npm du projet.
 
 Extrait réel de ton fichier `MATH/Projet/AgendaCoachSportif/rendez_vous.json` :
 
@@ -65,9 +65,6 @@ Extrait réel de `SymfonyProject/my_project/composer.json` (sections principales
   }
 }
 ```
-
-> [!warning] Point de vigilance rencontré dans tes projets
-> Dans `AP-PHP/`, les fichiers `package.json` et `composer.json` étaient présents mais vides (0 octet). Un parseur JSON strict (ou `npm install` / `composer install`) échoue immédiatement sur un fichier vide (`Unexpected end of JSON input`). Si tu crées un manifeste en avance, initialise-le toujours avec `{}` au minimum.
 
 ---
 

@@ -34,7 +34,7 @@ projets_bts:
 > - **`AP-PHP/public/index.php` & `JPO/get_formation.php`** : échappement de sortie via `htmlspecialchars(..., ENT_QUOTES, 'UTF-8')`.
 > - **`AP-PHP/config/database.php`** : `PDO::ATTR_EMULATE_PREPARES => false` (vraies requêtes préparées côté MariaDB) et masquage des erreurs techniques (`error_log()` + HTTP 500 générique).
 > - **`site_portfolio/last version/login.php`** : cookies de session durcis (`secure`, `httponly`, `samesite => 'Strict'`) et vérification de mot de passe haché via `password_verify()`.
-> - **`AP-PHP/app/Middleware/` & `app/Security/`** : architecture pensée en amont (`AuthMiddleware.php`, `AuthorizationMiddleware.php`, `CsrfMiddleware.php`, `Permission.php`, `Authorization.php`), fichiers actuellement vides prêts à être implémentés ci-dessous.
+> - **`AP-PHP/app/Middleware/` & `app/Security/`** : architecture pensée en amont (`AuthMiddleware.php`, `AuthorizationMiddleware.php`, `CsrfMiddleware.php`, `Permission.php`, `Authorization.php`).
 
 ---
 
@@ -58,7 +58,7 @@ $stmt->execute(['email' => $_POST['email'] ?? '']);
 - **La parade** : échapper **à l'affichage** (pas à l'insertion en BDD) chaque donnée dynamique dans les vues HTML avec `htmlspecialchars($str, ENT_QUOTES, 'UTF-8')`, et activer `httponly => true` sur le cookie de session.
 
 > [!warning] Point de vigilance
-> Dans `TP2_IHM_AUBIN_KASTNER/script.php` et `JPO/JPO_resultat.php`, les champs `$_POST` étaient affichés bruts (`echo "<p> $nom </p>"`) : un simple `<script>alert('XSS')</script>` dans le champ *Nom* s'exécutait directement dans la page !
+> Afficher directement un champ `$_POST` brut (ex. `echo "<p>$nom</p>";`) permet l'exécution immédiate d'un `<script>alert('XSS')</script>` saisi dans le formulaire : il faut systématiquement l'échapper avec `htmlspecialchars()`.
 
 ### 3. Faille CSRF (*Cross-Site Request Forgery*)
 - **Le danger** : un site piégé envoie une requête `POST` invisible vers `https://eduquiz.fr/quiz/delete` en profitant du fait que ton navigateur joint automatiquement ton cookie de session.

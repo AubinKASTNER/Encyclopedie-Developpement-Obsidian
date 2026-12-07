@@ -80,7 +80,7 @@ JOIN Production ON Production.Id = produire.IdProduction;
 
 ## 4. Point de vigilance : produit cartésien involontaire
 
-> [!warning] Point de vigilance — Produit cartésien involontaire (`TD2_SQL`)
+> [!warning] Point de vigilance — Produit cartésien involontaire
 > ```sql
 > -- ❌ Sans condition de jointure, chaque agence est combinée avec TOUS les voyages !
 > SELECT * FROM AGENCES, VOYAGES, NBPLACES;

@@ -36,9 +36,9 @@ projets_bts:
 
 ---
 
-## ⚠️ Erreurs HTML réelles repérées dans tes fichiers (et comment les corriger)
+## ⚠️ Pièges HTML5 fréquents à éviter
 
-> [!warning] Point de vigilance — 5 erreurs à corriger dans tes projets
+> [!warning] Point de vigilance — 4 règles de validité W3C essentielles
 > 1. **Balises fermantes interdites sur les éléments vides (`</img>`, `</input>`)** :
 >    En HTML5, `<img>`, `<input>`, `<br>`, `<hr>`, `<meta>` et `<link>` sont des *void elements* : ils n'ont **jamais** de balise fermante !
 >    - ❌ `<img src="photo.webp" alt="Aubin"></img>`
@@ -49,10 +49,8 @@ projets_bts:
 >    - ✅ Stylise directement le lien comme un bouton : `<a href="cv.pdf" class="btn">Voir mon CV</a>`
 > 3. **`<footer>` placé à l'intérieur d'une `<section>` dans `<main>`** :
 >    Le pied de page global du site doit être un **frère** de `<header>` et `<main>`, directement dans `<body>`.
-> 4. **`<html lang="en">` oublié dans les TP** :
->    VS Code (`!`) génère `lang="en"` par défaut (ex: `TP2_IHM/script.php`). Pense à le passer à `lang="fr"` pour les synthèses vocales et les correcteurs orthographiques !
-> 5. **`Pizza.html`** :
->    Contient deux documents `<html>` collés à la suite et des balises `<frameset>` / `<frame>` **obsolètes depuis HTML5** (remplacées aujourd'hui par Flexbox/Grid + `include` PHP ou composants).
+> 4. **Attribut `lang="fr"` sur la balise `<html>`** :
+>    VS Code (`!`) génère `lang="en"` par défaut : pense toujours à le passer à `lang="fr"` pour les synthèses vocales et les correcteurs orthographiques !
 
 ---
 

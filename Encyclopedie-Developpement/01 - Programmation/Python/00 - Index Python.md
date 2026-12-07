@@ -63,5 +63,5 @@ projets_bts:
 > | **QuizMathFariat** | `MATH/Projet/QuizMathFariat/` | Validation de saisie (`try/except`), classe `Question` avec encapsulation `__attribut` | [[03 - Python - Boucles]], [[04 - Python - Exceptions]], [[11 - Python - POO]] |
 > | **ScrapperFariah** | `MATH/Projet/Scrapper/ScrapperFariah/` | Web scraping HTTP (`requests` + `BeautifulSoup`), dictionnaires | [[08 - Python - Dicts et Sets]], [[15 - Python - Web Scraping]] |
 > | **Agenda (PySide6)** | `MATH/Projet/Agenda/` | POO (`Client`, `RendezVous`), GUI Qt (`PySide6`, signaux/slots, héritage `QWidget`) | [[11 - Python - POO]], [[16 - Python - PySide6]] |
-> | **Tirage au sort** | `MATH/Projet/Tirage au sort/` | Boucle de saisie robuste, tirage sans remise (et piège d'aliasing de liste !) | [[03 - Python - Boucles]], [[07 - Python - Listes et Slicing]] |
+> | **Tirage au sort** | `MATH/Projet/Tirage au sort/` | Boucle de saisie robuste, tirage sans remise | [[03 - Python - Boucles]], [[07 - Python - Listes et Slicing]] |
 > | **Maths & Algo** | `MATH/Python/` | Euclide/Bézout, Syracuse, matrices 2x2 et 3x3, graphes pondérés, CCF blancs | [[09 - Python - Maths et Matrices]], [[10 - Python - Graphes]] |

@@ -31,7 +31,7 @@ projets_bts:
 ### Fondamentaux
 1. [[01 - C++ - Bases|Bases]] — `#include`, `using namespace std;`, `main()`, variables, `const` et types primitifs.
 2. [[02 - C++ - Entrées-Sorties|Entrées-Sorties]] — `cout`, `cin >>`, `getline`, `printf`, `cin.ignore` et sécurisation de saisie.
-3. [[03 - C++ - Conditions|Conditions]] — `if/else`, opérateurs logiques, codes ASCII, `switch/case/break/default` et pièges réels.
+3. [[03 - C++ - Conditions|Conditions]] — `if/else`, opérateurs logiques, codes ASCII, `switch/case/break/default` et points de vigilance.
 4. [[04 - C++ - Boucles|Boucles]] — `for`, `while`, `do...while`, drapeaux booléens et aléatoire moderne `<random>`.
 
 ### Fonctions, Mémoire & Structures de données

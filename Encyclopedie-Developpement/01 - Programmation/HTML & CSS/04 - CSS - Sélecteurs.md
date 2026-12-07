@@ -31,14 +31,13 @@ projets_bts:
 
 ---
 
-## ⚠️ Erreurs de sélecteurs et propriétés repérées dans tes fichiers
+## ⚠️ Pièges fréquents de sélecteurs et propriétés
 
-> [!warning] Point de vigilance — Erreurs concrètes à corriger
+> [!warning] Point de vigilance — Syntaxe CSS à maîtriser
 > 1. **Espace décisif : `h2 .title` vs `h2.title`** :
 >    - `h2.title` (sans espace) cible un `<h2>` qui possède la classe `title` (`<h2 class="title">`).
 >    - `h2 .title` (avec espace) cible un élément `.title` situé **à l'intérieur** d'un `<h2>` !
-> 2. **`login.css` tronqué à `.erro`** : la règle incomplète en fin de fichier (`.erro`) empêche le style du message d'erreur `.error` de s'appliquer correctement.
-> 3. **`background-color: linear-gradient(...)` et `color: linear-gradient(...)` sont invalides** :
+> 2. **`background-color: linear-gradient(...)` et `color: linear-gradient(...)` sont invalides** :
 >    Un dégradé en CSS est une **image**, pas une couleur !
 >    - Pour un fond dégradé : `background: linear-gradient(135deg, #2563eb, #9333ea);`
 >    - Pour un **texte dégradé** :

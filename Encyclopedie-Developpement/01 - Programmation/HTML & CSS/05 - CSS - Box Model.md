@@ -45,7 +45,7 @@ Avec **`box-sizing: border-box`**, `padding` et `border` sont **inclus dans les 
 
 ---
 
-## ⚠️ Erreurs de dimensionnement repérées dans tes fichiers
+## ⚠️ Pièges de dimensionnement et variables CSS
 
 > [!warning] Point de vigilance — Propriétés invalides ou non définies
 > 1. **`max-width: auto`** : invalide ! Pour annuler une limite de largeur, utilise **`max-width: none`**.

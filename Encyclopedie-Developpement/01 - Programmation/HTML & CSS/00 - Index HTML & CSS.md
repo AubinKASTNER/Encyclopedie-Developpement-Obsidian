@@ -34,11 +34,11 @@ projets_bts:
 
 | # | Fiche | Niveau | Ce que tu vas maîtriser |
 | :-: | :--- | :---: | :--- |
-| 01 | [[01 - HTML - Sémantique]] | Fondamental | Squelette HTML5, balises sémantiques, hiérarchie de titres, erreurs W3C à corriger |
+| 01 | [[01 - HTML - Sémantique]] | Fondamental | Squelette HTML5, balises sémantiques, hiérarchie de titres, bonnes pratiques W3C |
 | 02 | [[02 - HTML - Accessibilité]] | Fondamental | RGAA/WCAG, sécurité des liens (`rel="noopener"`), tableaux accessibles (`scope`), attributs ARIA |
 | 03 | [[03 - HTML - Formulaires]] | Fondamental | `<form>`, types `<input>` HTML5, `label`/`id`, radio vs checkbox (`name="checkbox[]"`), `<fieldset>` |
-| 04 | [[04 - CSS - Sélecteurs]] | Intermédiaire | Sélecteurs, spécificité `(id, classe, balise)`, `:focus-visible`, dégradés et erreurs CSS |
-| 05 | [[05 - CSS - Box Model]] | Intermédiaire | Reset moderne, `box-sizing: border-box` vs `content-box`, erreurs `max-width` et variables |
+| 04 | [[04 - CSS - Sélecteurs]] | Intermédiaire | Sélecteurs, spécificité `(id, classe, balise)`, `:focus-visible`, dégradés et pièges CSS |
+| 05 | [[05 - CSS - Box Model]] | Intermédiaire | Reset moderne, `box-sizing: border-box` vs `content-box`, dimensionnement et variables |
 | 06 | [[06 - CSS - Flexbox et Grid]] | Intermédiaire | Flexbox (1D), **CSS Grid (2D)**, grilles `auto-fit`/`minmax` et `grid-template-areas` |
 | 07 | [[07 - CSS - Responsive]] | Intermédiaire | **Mobile-First**, `@media` queries, `rem`, `dvh`, `clamp()`, `min()`, pièges viewport |
 | 08 | [[08 - CSS - Variables et Animations]] | Intermédiaire | Variables `:root`, `@font-face`, glassmorphism, transitions, `@keyframes`, `prefers-reduced-motion` |
@@ -52,13 +52,12 @@ projets_bts:
 > - **`site_portfolio`** (`/mnt/c/BTS/site_portfolio/`) : ton projet vitrine le plus abouti (`index.html`, `mentions_legales.html`, `login.php`, `style.css`, `style2.css`, `login.css`) avec structure sémantique, variables CSS, Flexbox, glassmorphism (`backdrop-filter: blur`), polices personnalisées (`@font-face` + Google Fonts) et animations `@keyframes`.
 > - **`TP1-IHM` & `TP2_IHM_AUBIN_KASTNER`** (`/mnt/c/BTS/TP/****/TP1-IHM/`) : création de formulaires complets (`formulaire.html`, `case_a_cocher.html`) reliés à un script PHP (`script.php`).
 > - **`JPO`** (`/mnt/c/BTS/TP/****/JPO/`) : page d'inscription aux Journées Portes Ouvertes (`JPO.html`, `JPO.css`) avec formulaire et mise en page CSS.
-> - **`Pizza.html`** : ancien exercice de découverte contenant encore des balises obsolètes (`<frameset>`) — un excellent point de repère pour mesurer tout le chemin parcouru !
 
 ---
 
 ## 🎯 Feuille de route recommandée
 
-1. Éliminer les petites erreurs de syntaxe HTML et maîtriser l'accessibilité avec [[01 - HTML - Sémantique]] et [[02 - HTML - Accessibilité]].
+1. Maîtriser le HTML sémantique et l'accessibilité avec [[01 - HTML - Sémantique]] et [[02 - HTML - Accessibilité]].
 2. Fiabiliser tes formulaires HTML pour qu'ils dialoguent impeccablement avec PHP dans [[03 - HTML - Formulaires]].
 3. Maîtriser sélecteurs, Box Model, Flexbox et **CSS Grid** dans [[04 - CSS - Sélecteurs]], [[05 - CSS - Box Model]] et [[06 - CSS - Flexbox et Grid]].
-4. Réparer tes `@media` queries, adopter le **Mobile-First** et peaufiner tes animations avec [[07 - CSS - Responsive]] et [[08 - CSS - Variables et Animations]].
+4. Maîtriser les `@media` queries, adopter le **Mobile-First** et peaufiner tes animations avec [[07 - CSS - Responsive]] et [[08 - CSS - Variables et Animations]].

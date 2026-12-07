@@ -49,7 +49,7 @@ certButtons.forEach(btn => {
 
 ## ⚠️ Pourquoi abandonner les `onclick` inline ?
 
-> [!warning] Point de vigilance — Pratique obsolète de 1re année
+> [!warning] Point de vigilance — Éviter les attributs inline
 > **Attributs inline (`onclick="maFonction()"`)** : ils mélangent HTML et JavaScript, empêchent d'attacher plusieurs écouteurs au même élément et bloquent la politique de sécurité CSP (`Content-Security-Policy`). Utilise toujours `addEventListener()` dans un fichier `.js` séparé chargé avec `<script src="script.js" defer></script>`.
 
 ---

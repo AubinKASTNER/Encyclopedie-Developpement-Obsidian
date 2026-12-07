@@ -34,7 +34,7 @@ projets_bts:
 
 ## ⚠️ Pourquoi abandonner `document.write()` ?
 
-> [!warning] Point de vigilance — Pratique obsolète de 1re année
+> [!warning] Point de vigilance — Éviter `document.write()`
 > **`document.write()`** : si cette fonction est appelée *après* le chargement de la page, elle **efface intégralement tout le document HTML** ! En plus, elle bloque le rendu du navigateur et favorise les failles XSS. Remplace-la par `textContent` ou `createElement()`.
 
 ---

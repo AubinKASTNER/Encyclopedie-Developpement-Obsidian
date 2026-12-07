@@ -62,7 +62,7 @@ Par défaut, Apache tourne sous un utilisateur système non privilégié nommé 
 > - `/var/www/html/Cassin-SIO25-AP-PHP-KastnerAubin-NisanciAlihan` (**AP-PHP eduQuiz**)
 > - `/var/www/html/SymfonyProject/my_project` (**SymfonyProject**)
 >
-> Tu as sans doute déjà rencontré une erreur de permissions dans Symfony sur le dossier `var/` (cache et logs) : Apache (`www-data`) doit pouvoir **écrire** dans `var/cache` et `var/log`, tandis que ton code source (`src/`, `config/`, `public/`) ne doit être qu'en **lecture seule** pour `www-data`.
+> Dans Symfony, Apache (`www-data`) doit pouvoir **écrire** dans le dossier `var/` (`var/cache` et `var/log`), tandis que ton code source (`src/`, `config/`, `public/`) ne doit être qu'en **lecture seule** pour `www-data`.
 
 ### Permissions recommandées pour un projet web
 

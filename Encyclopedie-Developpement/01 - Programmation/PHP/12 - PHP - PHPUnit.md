@@ -44,7 +44,7 @@ Fichier `phpunit.xml` à la racine du projet :
 ## 2. Exemple concret pour `AP-PHP/tests/UserTest.php`
 
 > [!example] Dans tes projets BTS
-> Dans **`AP-PHP` (eduQuiz)**, le fichier `tests/UserTest.php` est déjà créé dans le dépôt (prêt à être complété avec PHPUnit) :
+> Exemple de suite de tests unitaires PHPUnit pour la classe `User` d'**`AP-PHP` (eduQuiz)** (`tests/UserTest.php`) :
 
 ```php
 <?php

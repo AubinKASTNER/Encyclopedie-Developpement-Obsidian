@@ -60,16 +60,11 @@ try {
 }
 ```
 
-> [!warning] Point de vigilance — Bugs réels dans `AP-PHP/app/Core/Database.php` et `JPO/connect.php`
-> 1. **Dans `AP-PHP/app/Core/Database.php`** :
->    - Tu fais `require '../config/database.php';` en haut du fichier (ce qui crée déjà `$pdo` dans la portée globale), puis dans `getConnection()` tu fais `new PDO($dsn, $user, $pass, $options)` : en PHP, les variables globales ne sont **pas visibles dans une méthode** (`Undefined variable $dsn`, etc.) !
->    - La méthode `getConnection()` ne contient aucun `return $pdo;` et n'assigne pas `$this->connection`.
->    - **Incohérence `.env` vs PHP** : ton fichier `.env` définit `DB_PASSWORD`, alors que `config/database.php` lit `getenv('DB_PASS')` — et aucun chargeur `.env` (comme `vlucas/phpdotenv`) n'est encore chargé pour remplir `getenv()`.
-> 2. **Dans `JPO/connect.php`** :
->    - Identifiants en dur `root` / `root` (à éviter même en TP, préférer un utilisateur dédié aux droits limités).
->    - `die("Connection failed: " . $conn->connect_error)` affiche des informations techniques internes au visiteur.
+> [!warning] Point de vigilance — Portée des variables et gestion des secrets BDD
+> 1. **Portée des variables en PHP** : un `require` placé en dehors d'une méthode crée des variables dans la portée globale, qui ne sont **pas visibles** à l'intérieur d'une méthode `getConnection()`. Il faut lire les variables d'environnement directement dans la méthode et retourner explicitement l'instance `$pdo`.
+> 2. **Cohérence `.env` et identifiants dédiés** : veille à aligner les noms de variables (ex. `DB_PASSWORD` dans `.env` et `getenv('DB_PASSWORD')` en PHP, en chargeant le `.env` avec `vlucas/phpdotenv` si nécessaire), utilise un compte SGBD dédié aux droits limités (jamais `root`), et n'affiche jamais `connect_error` ou `$e->getMessage()` au visiteur.
 
-### Vrai pattern Singleton `Database` corrigé pour `AP-PHP`
+### Exemple complet de pattern Singleton `Database`
 
 ```php
 <?php
@@ -221,9 +216,9 @@ $stmt->execute();
 $result = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ```
 
-> [!warning] Points de vigilance repérés dans `E7.md` et `JPO/stats.php`
-> 1. Dans `E7.md`, tu avais écrit `DATE(log_nature) = :nature` (copier-coller de `DATE()` sur une colonne texte → corrige en `log_nature = :nature`). De plus, quand une variable vaut `null`, passe `PDO::PARAM_NULL` au lieu de `PDO::PARAM_STR` pour que `IS NULL` fonctionne réellement côté SQL !
-> 2. Dans `GitHub/JPO/JPO/stats.php`, tu as fait un `SELECT COUNT(*) AS total FROM VISITEUR WHERE InteretVisiteur = '1' GROUP BY NumFormation` suivi d'un **seul** `$result->fetch_assoc()` sans boucle `while` : cela n'affiche que le compteur de la **première formation** au lieu d'une ligne par formation (ou enlève `GROUP BY` si tu veux le total global).
+> [!warning] Points de vigilance — Filtres optionnels et requêtes `GROUP BY`
+> 1. N'applique pas une fonction de date comme `DATE()` sur une colonne texte (`log_nature = :nature`), et passe explicitement `PDO::PARAM_NULL` quand une variable vaut `null` afin que la clause `(:param IS NULL OR ...)` fonctionne correctement côté SQL.
+> 2. Avec `SELECT COUNT(*) ... GROUP BY colonne`, la requête retourne une ligne par groupe : utilise une boucle (`while ($row = $result->fetch_assoc())` en `mysqli`, ou `fetchAll()` en PDO) pour toutes les lire, ou retire `GROUP BY` si tu veux uniquement le total global.
 
 ### Comparatif rapide PDO vs `mysqli`
 

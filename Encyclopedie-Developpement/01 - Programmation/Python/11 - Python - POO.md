@@ -62,7 +62,7 @@ En Python, il existe trois conventions de visibilité :
 3. `self.__nom` : **name mangling** (renommé en `_NomClasse__nom` en interne pour éviter les collisions lors d'un héritage, comme dans ta classe `Question`).
 
 ### Remplacer les `getX()` / `setX()` par `@property`
-Les méthodes `getNom()` / `getX()` viennent de tes habitudes C#/Java. En Python idiomatique, on expose directement des attributs ou on utilise **`@property`** pour ajouter de la validation sans casser la syntaxe `objet.attribut` :
+Contrairement aux conventions C#/Java basées sur des méthodes `getNom()` / `setNom()`, en Python idiomatique on expose directement des attributs ou on utilise **`@property`** pour ajouter de la validation sans casser la syntaxe `objet.attribut` :
 
 ```python
 class Client:

@@ -47,7 +47,7 @@ do
 
 ## 2. Générer un vrai nombre aléatoire (`<random>`)
 
-Dans `justeprix.cpp`, la fonction `alea()` retournait `713` en dur ! Voici la méthode C++11+ (bien meilleure que l'ancien `rand() % 1000`) :
+Voici la méthode C++11+ (bien meilleure que l'ancien `rand() % 1000`) :
 
 ```cpp
 #include <random>
@@ -75,7 +75,7 @@ int alea(int min, int max)
 ## 4. Points de vigilance
 
 > [!warning] Point de vigilance
-> - **Boucle infinie** (vue dans les brouillons du Juste Prix) : oublier `cin >> nbChoix;` à l'intérieur du `while` fait tourner la boucle à l'infini sur la même valeur.
+> - **Boucle infinie** : oublier de mettre à jour la variable testée (ex. `cin >> nbChoix;` ou l'incrémentation du compteur) à l'intérieur du `while` fait tourner la boucle à l'infini sur la même valeur.
 > - **Portée de `i`** : déclare toujours `int i` à l'intérieur du `for (int i = 0; ...)` pour éviter de réutiliser accidentellement un indice hors bornes après la boucle.
 
 ---

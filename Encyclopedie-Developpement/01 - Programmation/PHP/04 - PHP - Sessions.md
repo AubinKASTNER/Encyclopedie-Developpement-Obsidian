@@ -46,19 +46,10 @@ projets_bts:
 
 ## 2. Déconnexion propre (`logout.php`)
 
-Extrait initial de `site_portfolio/logout.php` :
-```php
-<?php
-session_start();
-session_destroy();
-header("Location: login.php");
-exit;
-```
+> [!warning] Point de vigilance — Déconnexion complète
+> Appeler uniquement `session_destroy()` supprime les données côté serveur, mais ne vide pas `$_SESSION` en mémoire et ne supprime pas le cookie `PHPSESSID` dans le navigateur.
 
-> [!warning] Point de vigilance — Déconnexion incomplète dans `logout.php`
-> `session_destroy()` supprime les données côté serveur, mais ne vide pas `$_SESSION` en mémoire et ne supprime pas le cookie `PHPSESSID` dans le navigateur.
-
-### Version complète selon la doc officielle PHP
+### Déconnexion complète selon la doc officielle PHP
 ```php
 <?php
 // ✅ logout.php complet selon la doc officielle PHP

@@ -65,28 +65,23 @@ for index, rdv in enumerate(rendez_vous, start=1):
 
 ## 3. Points de vigilance
 
-> [!warning] Point de vigilance — Pièges repérés dans tes fichiers BTS
+> [!warning] Point de vigilance — Pièges classiques sur les boucles
 >
-> 1. **Incrémentation inutile de la variable de boucle `for`** (`MATH/Python/jeu.py`) :
+> 1. **Modifier la variable d'une boucle `for`** :
 >    ```python
->    # ❌ Inutile : range(1000) réaffecte k à chaque tour de boucle !
+>    # ❌ Inutile : range(1000) réaffecte k à chaque tour de boucle
 >    for k in range(1000):
->        i = randint(1, 6)
->        if i == 6:
+>        if randint(1, 6) == 6:
 >            scoreA += 1
 >            k += 1  # N'a aucun effet sur le tour suivant
->    # ✅ Version propre : utilise _ si l'indice ne sert pas
+>
+>    # ✅ Utilise _ lorsque l'indice de boucle n'est pas utilisé
 >    for _ in range(1000):
 >        if randint(1, 6) == 6:
 >            scoreA += 1
 >    ```
-> 2. **Confusion compteur vs accumulateur** (`MATH/Python/module1.py`) :
->    ```python
->    # ❌ Tu ajoutais 1 au lieu de i (tu comptais les ventes au lieu de les additionner -> moyenne = 1.0 !)
->    SOMME = SOMME + 1
->    # ✅ Pour sommer les valeurs des fortes ventes :
->    SOMME += i
->    ```
+> 2. **Distinguer compteur et accumulateur** :
+>    Pour compter le nombre d'éléments, on incrémente de `1` (`compteur += 1`). Pour calculer une somme (par exemple avant une moyenne), on ajoute la valeur elle-même (`somme += valeur`).
 
 > [!nav] Continuer la lecture
 > [[02 - Python - Conditions|← Conditions]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[04 - Python - Exceptions|Exceptions →]]

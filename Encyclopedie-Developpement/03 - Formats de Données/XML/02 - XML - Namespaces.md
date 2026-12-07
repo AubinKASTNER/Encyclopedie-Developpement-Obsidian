@@ -112,7 +112,7 @@ Extrait réel de `CreditCeleste/App.config` :
 ```
 
 > [!warning] Point de vigilance : l'encodage et le BOM UTF-8
-> Dans `Credit.csproj`, un caractère invisible **BOM UTF-8** (`EF BB BF`) précède `<?xml ...?>` (ajouté par Visual Studio). Sous Linux ou certains parseurs stricts, un espace ou caractère avant `<?xml` provoque une erreur `XML declaration allowed only at the start of the document`. Enregistre toujours tes fichiers XML en **UTF-8 sans BOM** dès que tu les édites à la main.
+> Certains éditeurs (notamment Visual Studio sur Windows) ajoutent un caractère invisible **BOM UTF-8** (`EF BB BF`) avant `<?xml ...?>`. Sous Linux ou avec certains parseurs stricts, tout caractère avant `<?xml` peut provoquer une erreur `XML declaration allowed only at the start of the document`. Enregistre toujours tes fichiers XML en **UTF-8 sans BOM** dès que tu les édites à la main.
 
 ---
 

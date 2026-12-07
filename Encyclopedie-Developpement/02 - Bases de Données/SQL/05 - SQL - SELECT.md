@@ -75,15 +75,15 @@ Mais le SGBDR l'**exécute** logiquement dans cet ordre :
 
 ---
 
-## 3. Points de vigilance repérés dans tes TD BTS
+## 3. Points de vigilance sur `SELECT`
 
-> [!warning] Point de vigilance — 3 pièges réels vus dans `TD2_SQL` et `JPO.sql`
-> 1. **Wildcard Access `*` vs SQL standard `%`** (`TD2_SQL`) :
+> [!warning] Point de vigilance — 3 pièges classiques en SQL
+> 1. **Wildcard Access `*` vs SQL standard `%`** :
 >    Microsoft Access utilise `LIKE '13*'`, mais **MySQL / PostgreSQL / SQL Server / SQLite** utilisent **`%`** (`LIKE '13%'`) et `_` pour un seul caractère. Ne confonds pas les deux en examen !
-> 2. **Oubli de `DISTINCT`, faute de frappe `ORDY BY` et guillemets doubles `"`** :
->    - Ajoute `SELECT DISTINCT` dès qu'une question demande « la liste des villes / catégories » sans doublon (oublié en Q1 de `TD2_SQL`).
->    - En SQL standard, les chaînes de caractères s'écrivent entre **guillemets simples `'SIO'`** (et non doubles `"SIO"` comme dans `JPO.sql` : les guillemets doubles servent aux identifiants de colonnes/tables en SQL ANSI !).
-> 3. **Guillemets autour des nombres** (`TD2_SQL`) :
+> 2. **`DISTINCT` et guillemets simples `'` en SQL standard** :
+>    - Ajoute `SELECT DISTINCT` dès qu'une question demande « la liste des villes / catégories » sans doublon.
+>    - En SQL standard, les chaînes de caractères s'écrivent entre **guillemets simples `'SIO'`** (les guillemets doubles `"` servent aux identifiants de colonnes/tables en SQL ANSI !).
+> 3. **Éviter les guillemets autour des nombres** :
 >    ```sql
 >    -- ❌ Comparaison alphabétique potentiellement fausse ('200' > '1000' en texte !)
 >    WHERE Prix_voyage > '1000'

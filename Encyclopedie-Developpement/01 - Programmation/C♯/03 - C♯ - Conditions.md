@@ -63,7 +63,7 @@ string statut = (nbInscrits >= nbPlaces) ? "Complet" : "Places disponibles";
 ```
 
 > [!tip] Bonne pratique
-> Si tu retournes directement un booléen, évite `return (a == b) ? true : false;` (qui est redondant — tu l'avais d'ailleurs commenté dans `MiniExcursion.cs` !). Écris simplement `return a == b;`.
+> Si tu retournes directement un booléen, évite `return (a == b) ? true : false;` qui est redondant. Écris simplement `return a == b;`.
 
 ---
 
@@ -102,7 +102,7 @@ switch (choix)
 ## 5. Point de vigilance
 
 > [!warning] Point de vigilance — Piège du `if` non exclusif
-> Dans `CreditCeleste2partie/Crédit/Crédit/Credit.cs`, 4 `if` séparés testent quel champ est vide. Si deux champs sont vides à la fois, les deux `if` s'exécutent et le `double.Parse("")` plante. Utilise `if / else if` + validation préalable.
+> Enchaîner plusieurs `if` indépendants alors qu'un seul cas doit s'exécuter (par exemple pour tester quel champ d'un formulaire est vide) peut déclencher plusieurs branches à la fois si deux champs sont vides simultanément. Utilise `if / else if` accompagné d'une validation préalable des saisies.
 
 ---
 

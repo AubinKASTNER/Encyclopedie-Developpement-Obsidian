@@ -36,10 +36,8 @@ projets_bts:
 > - **MakerBundle** (`bin/console make:...`) et `symfony/apache-pack` ;
 > - **Docker Compose** prêt à l'emploi avec **PostgreSQL 16 (`postgres:16-alpine`)** et **Mailpit** (capture locale des e-mails).
 
-> [!warning] Point de vigilance — `public/index.php` écrasé par l'exercice `Produit`/`Panier`
-> Dans `SymfonyProject/my_project/public/index.php`, tu as remplacé le Front Controller Symfony par ton exercice POO `Produit`/`Panier`. Tant que ce fichier reste ainsi, **aucune route Symfony ne peut répondre** !
->
-> Voici le fichier `public/index.php` standard à restaurer dès que tu veux relancer Symfony :
+> [!tip] Bonne pratique — Préserver le Front Controller `public/index.php`
+> Dans un projet Symfony, le fichier `public/index.php` est le **Front Controller** unique qui démarre le noyau (`App\Kernel`) et dispatche toutes les routes : il ne doit jamais être écrasé par un script d'exercice isolé (sinon aucune route Symfony ne répond).
 > ```php
 > <?php
 >
@@ -51,7 +49,7 @@ projets_bts:
 >     return new Kernel($context['APP_ENV'], (bool) $context['APP_DEBUG']);
 > };
 > ```
-> Astuce : garde plutôt tes petits exercices POO dans un fichier séparé (ex: `public/exercice_panier.php`) ou mieux, crée un vrai contrôleur Symfony !
+> Astuce : garde les petits exercices POO dans un fichier séparé (ex: `public/exercice_panier.php`) ou dans un contrôleur Symfony dédié.
 
 ---
 

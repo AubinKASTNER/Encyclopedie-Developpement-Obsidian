@@ -96,41 +96,36 @@ bool doublon = numerosUtilises.Add(1); // false (déjà présent !)
 
 ## 5. Point de vigilance : le piège de `List.Contains()` sur un objet !
 
-> [!warning] Point de vigilance — Bug réel dans `MiniExcursion.cs` !
-> Dans `C:\BTS\TP\****\C#\MiniExcursion\MiniExcursion\MiniExcursion.cs`, regarde bien tes deux versions de `ajouteEtape` :
+> [!warning] Point de vigilance — `List.Contains()` sur un type référence (`class`)
+> Par défaut, `lesEtapes.Contains(new Etape(...))` renvoie **`false`** même si une étape identique existe déjà dans la liste :
 >
 > ```csharp
-> // ❌ Version 1 : NE FONCTIONNE PAS comme attendu !
-> public Boolean ajouteEtape(int unNumEtape, string uneDescription, int uneDuréePrévue)
+> // ❌ Piège classique : compare les adresses mémoire, pas les valeurs !
+> if (lesEtapes.Contains(new Etape(numEtape, description, duree)))
 > {
->     if (lesEtapes.Contains(new Etape(unNumEtape, uneDescription, uneDuréePrévue)))
->     {
->         return false;
->     }
->     lesEtapes.Add(new Etape(unNumEtape, uneDescription, uneDuréePrévue));
->     return true;
+>     return false;
 > }
 > ```
 >
-> **Pourquoi ça renvoie toujours `false` dans le `if` ?**
-> Parce que pour une `class` (type référence), `Contains()` compare les objets avec `Object.Equals()`, qui par défaut compare **les adresses mémoire** (références), pas les valeurs des attributs ! Comme tu fais `new Etape(...)`, c'est un **nouvel objet en mémoire**, donc son adresse ne sera **jamais** égale à celle d'une étape déjà présente dans `lesEtapes`.
+> **Pourquoi ?**
+> Pour une `class` (type référence), `Contains()` compare les objets avec `Object.Equals()`, qui par défaut compare **les adresses mémoire** (références), et non les valeurs des attributs ! Un `new Etape(...)` crée un **nouvel objet en mémoire**, donc son adresse ne sera **jamais** égale à celle d'une étape déjà présente dans `lesEtapes`.
 >
 > **Deux bonnes solutions :**
-> 1. Ce que tu as corrigé dans `ajouteEtape2` (ou encore plus court avec LINQ `Any`) :
+> 1. Tester explicitement l'identifiant avec LINQ `Any` :
 > ```csharp
-> // ✅ Version corrigée propre avec LINQ
-> public bool ajouteEtape(int unNumEtape, string uneDescription, int uneDuréePrévue)
+> // ✅ Version propre avec LINQ
+> public bool AjouteEtape(int numEtape, string description, int dureePrevue)
 > {
->     if (lesEtapes.Any(e => e.getNumEtape() == unNumEtape))
+>     if (lesEtapes.Any(e => e.GetNumEtape() == numEtape))
 >         return false;
 >
->     lesEtapes.Add(new Etape(unNumEtape, uneDescription, uneDuréePrévue));
+>     lesEtapes.Add(new Etape(numEtape, description, dureePrevue));
 >     return true;
 > }
 > ```
 > 2. Ou redéfinir `Equals(object obj)` et `GetHashCode()` dans la classe `Etape` (voir [[08 - C♯ - Classes|Classes]]).
 >
-> **Autre oubli dans `MiniExcursion.cs`** : le constructeur `public MiniExcursion() { }` n'initialisait pas `lesEtapes = new List<Etape>();` ! Appeler `lesEtapes.Add(...)` sans initialisation provoque une `NullReferenceException`.
+> **Autre réflexe essentiel** : initialise toujours tes collections (`lesEtapes = new List<Etape>();`) dès la déclaration ou dans le constructeur. Appeler `.Add(...)` sur une liste restée à `null` provoque une `NullReferenceException`.
 
 ---
 

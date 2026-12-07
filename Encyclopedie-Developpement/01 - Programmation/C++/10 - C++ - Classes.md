@@ -80,24 +80,15 @@ public:
 > - Déclaration de `class Date` avec `public:` / `private:`, constructeurs surchargés `Date()` et `Date(int aa, int mm, int jj)`, destructeur `~Date()`, et pointeur `this`.
 > - Définition de toutes les méthodes hors classe avec `Date::...` (`bissextile()`, `totJourAnnee()`, `NbjourAnnee()`, `CtrlDate()`).
 > - **Surcharge de méthode** : `rajout(int jj)`, `rajout(int jj, int mm)`, `rajout(int jj, int mm, int aa)`.
-> - **Passage d'objet en paramètre** : `bool Date::compareDate(Date AutreDate)` *(à optimiser avec `const Date &AutreDate` pour éviter la copie !)*.
+> - **Passage d'objet en paramètre** : `bool Date::compareDate(Date AutreDate)`.
 
 ---
 
-## 4. Points de vigilance (bugs réels dans `gestionDate2026.cpp` !)
+## 4. Points de vigilance
 
-> [!warning] Point de vigilance — Bugs réels repérés dans `gestionDate2026.cpp`
-> 1. **🔥 Faute de signe fatale dans `rajout(...)` (lignes 260, 302 et 347)** :
->    ```cpp
->    // ❌ BUG RÉEL : "-= - 28" fait jour = jour - (-28) = jour + 28 !! (BOUCLE INFINIE en février !)
->    jour -= - 28;
->    ```
->    **✅ Correction** : `jour -= 28;` (et évite de dupliquer la logique : `rajout(jj, mm)` peut faire `mois += mm; rajout(jj);`).
->
-> 2. **💥 Fonction non-`void` sans `return` dans `compteJourDate` (lignes 384-405)** :
->    `int Date::compteJourDate(Date AutreDate)` déclare retourner un `int`, mais ne contient **aucun `return`** (*Undefined Behavior*). Active toujours `-Wall -Wextra`.
->
-> 3. **Astuce pro pour `AfficheMois()` (lignes 449-496)** : remplace les 12 `if` par un tableau constant :
+> [!warning] Point de vigilance
+> 1. **Fonction non-`void` sans `return`** : si une fonction déclare retourner un type (ex. `int`) mais qu'un chemin d'exécution se termine sans `return`, le comportement est **indéfini** (*Undefined Behavior*). Active toujours les avertissements du compilateur (`-Wall -Wextra`).
+> 2. **Éviter les cascades de `if` répétitives** : pour associer un numéro de mois (`1..12`) à son libellé, utilise un tableau constant plutôt que 12 `if` successifs :
 >    ```cpp
 >    static const string nomsMois[12] = {
 >        "Janvier", "Fevrier", "Mars", "Avril", "Mai", "Juin",

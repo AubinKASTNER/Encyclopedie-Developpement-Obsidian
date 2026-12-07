@@ -66,7 +66,7 @@ Qt repose sur trois concepts fondamentaux :
 
 ## 2. Formulaire complet avec `QMainWindow`, `QLineEdit` et `QMessageBox`
 
-Voici comment faire évoluer ton prototype `Agenda` vers une vraie fenêtre de saisie de rendez-vous :
+Voici comment concevoir une fenêtre complète de saisie de rendez-vous avec `QMainWindow` :
 ```python
 import sys
 from PySide6 import QtCore, QtWidgets

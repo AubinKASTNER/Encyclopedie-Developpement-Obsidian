@@ -125,15 +125,15 @@ CREATE TABLE Signature (
 
 ---
 
-## 4. Points de vigilance DDL repérés dans tes scripts BTS
+## 4. Points de vigilance DDL : syntaxe et typage
 
-> [!warning] Point de vigilance — Erreurs de syntaxe et de typage
-> 1. **Points-virgules `;` manquants après `CREATE TABLE`** (`****/JPO/JPO.sql`) :
->    Dans `JPO.sql`, il manquait le `;` après la parenthèse fermante de `CREATE TABLE FORMATION(...)` et `CREATE TABLE VISITEUR(...)`, ce qui provoque une erreur de syntaxe bloquante à l'importation MySQL ! Termine **chaque** instruction SQL par `;`.
-> 2. **Typages inadaptés à corriger** :
->    - `JPO.sql` : `InteretVisiteur BOOLEAN` alors qu'il y avait 4 niveaux d'intérêt possibles → utilise `ENUM('Faible', 'Moyen', 'Fort', 'Très fort')` ou `TINYINT`.
->    - `MANPOWER.sql` : `TauxH VARCHAR(50)` pour un taux horaire → empêche tout calcul ou tri numérique ! Utilise `DECIMAL(6, 2)`.
->    - `EDUQUIZ/database/init.sql` : `estValide VARCHAR(50)` (utilise `BOOLEAN DEFAULT FALSE`) et `noteObtenue INT` (utilise `DECIMAL(5, 2)` pour permettre des demi-points comme `14.50` !).
+> [!warning] Point de vigilance — Erreurs de syntaxe et de typage à éviter
+> 1. **Points-virgules `;` après chaque instruction (`CREATE TABLE`)** :
+>    N'oublie jamais le `;` après la parenthèse fermante de `CREATE TABLE (...)`, sinon le SGBDR renvoie une erreur de syntaxe bloquante à l'importation. Termine **chaque** instruction SQL par `;`.
+> 2. **Bien choisir les types dès la création** :
+>    - Choix multiples fermés (ex. plusieurs niveaux d'intérêt) → utilise `ENUM('Faible', 'Moyen', 'Fort', 'Très fort')` ou `TINYINT` plutôt que `BOOLEAN`.
+>    - Montants, prix, taux horaires ou notes avec demi-points (`14.50`) → utilise `DECIMAL(6, 2)` (ou `DECIMAL(5, 2)`) plutôt que `VARCHAR` ou `INT`, afin de permettre les calculs et tris numériques exacts.
+>    - Indicateurs vrai/faux → utilise `BOOLEAN DEFAULT FALSE` plutôt que `VARCHAR`.
 
 ---
 

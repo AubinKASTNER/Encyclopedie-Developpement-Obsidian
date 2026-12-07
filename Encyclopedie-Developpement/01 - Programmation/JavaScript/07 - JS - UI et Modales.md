@@ -29,7 +29,7 @@ projets_bts:
 > 1. **Gestion du scroll initial** : `history.scrollRestoration = "manual"` + `window.scrollTo(0, 0)` au `load`.
 > 2. **Splash screen animé** : ajout des classes `reveal` et `hidden` au clic sur `#enterBtn`, puis suppression du DOM avec `setTimeout(() => introOverlay.remove(), 1000)` synchronisé sur la transition CSS de 1 seconde.
 > 3. **Sidebar coulissante** : ajout/retrait de `open-sidebar`, bascule des boutons ouvrir/fermer et décalage du conteneur avec la variable CSS `var(--sidebar-width)`.
-> 4. **Lightbox / Modale de certifications** : ouverture dynamique selon `data-img`, blocage du scroll arrière (`document.body.style.overflow = "hidden"`), fermeture au clic sur la croix ou sur le fond sombre (`event.target == modal`), et blocage du clic droit sur l'image (`contextmenu` + `e.preventDefault()`).
+> 4. **Lightbox / Modale de certifications** : ouverture dynamique selon `data-img`, blocage du scroll arrière (`document.body.style.overflow = "hidden"`), fermeture au clic sur la croix ou sur le fond sombre, et blocage du clic droit sur l'image (`contextmenu` + `e.preventDefault()`).
 > 5. **Titre d'onglet dynamique** : écoute de `visibilitychange` + `document.hidden` pour afficher un message amusant quand le visiteur change d'onglet, puis restauration de `originalTitle`.
 
 Extrait de ton splash screen dans `site_portfolio/script.js` :
@@ -46,17 +46,16 @@ enterBtn.addEventListener('click', function () {
 
 ---
 
-## ⚠️ Point de vigilance repéré dans ton portfolio
+## ⚠️ Point de vigilance — Vérifier l'existence des éléments du DOM
 
-> [!warning] Point de vigilance — `containerWidth` non vérifié dans `site_portfolio/script.js`
-> Ligne 36, tu vérifies `if (sidebar && openBtn && closeBtn)`, mais tu oublies `containerWidth` ! Si un jour `#container` n'existe pas sur une autre page (ex: `mentions_legales.html`), `containerWidth.style.marginLeft = ...` lève une **`TypeError: Cannot read properties of null`**.
-> *Correction* : `if (containerWidth) containerWidth.style.marginLeft = 'var(--sidebar-width)';`
+> [!warning] Point de vigilance — Éviter les `TypeError` sur un sélecteur `null`
+> Avant de modifier `.style` ou d'attacher un écouteur sur un élément récupéré avec `getElementById` / `querySelector`, vérifie toujours qu'il existe sur la page courante (`if (container) container.style.marginLeft = 'var(--sidebar-width)';`). Sinon, sur une autre page où cet élément est absent (ex: page mentions légales), l'accès à `.style` lève une **`TypeError: Cannot read properties of null`**.
 
 ---
 
-## 📚 Rendre ta modale 100 % accessible (Clavier `Escape` + ARIA)
+## 📚 Rendre une modale 100 % accessible (Clavier `Escape` + ARIA)
 
-Dans ton portfolio, la modale se ferme à la souris, mais pas encore au clavier. Voici une version propre avec une fonction dédiée et `aria-hidden` :
+Pour qu'une modale soit utilisable à la souris comme au clavier et par les lecteurs d'écran, ajoute la fermeture sur la touche `Escape` et gère l'attribut `aria-hidden` :
 
 ```javascript
 function ouvrirModale(imgSrc) {

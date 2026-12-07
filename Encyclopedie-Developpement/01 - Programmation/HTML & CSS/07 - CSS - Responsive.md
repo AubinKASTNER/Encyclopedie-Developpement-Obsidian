@@ -23,16 +23,16 @@ projets_bts:
 
 ---
 
-## ⚠️ Points de vigilance réels repérés dans tes projets
+## ⚠️ Pièges fréquents en Responsive & Accessibilité
 
-> [!warning] Point de vigilance — 3 problèmes critiques de Responsive & Accessibilité
-> 1. **Media queries entièrement commentées ou cassées (`site_portfolio/style.css` & `style2.css`)** :
->    Un commentaire `/* ...` non fermé (ou englobant tout le bloc `@media`) désactive **toutes** tes règles responsive ! Vérifie toujours la coloration syntaxique dans VS Code et teste tes pages avec l'émulateur mobile des DevTools (`Ctrl+Shift+M`).
-> 2. **Dimensions rigides dans `JPO/JPO.css`** :
+> [!warning] Point de vigilance — 3 points critiques de Responsive & Accessibilité
+> 1. **Commentaire CSS non fermé devant les `@media` queries** :
+>    Un commentaire `/* ...` non fermé désactive **toutes** les règles responsive qui suivent ! Vérifie toujours la coloration syntaxique dans VS Code et teste tes pages avec l'émulateur mobile des DevTools (`Ctrl+Shift+M`).
+> 2. **Dimensions rigides sur grands écrans** :
 >    Des valeurs fixes comme `min-width: 600px` ou `right: 600px` provoquent un **débordement horizontal** immédiat sur smartphone (375 px de large). Préfère `width: min(90%, 600px)` et Flexbox/Grid pour positionner tes blocs.
-> 3. **`user-scalable=no` dans `site_portfolio/last version/login.php`** :
->    Ligne 31 : `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">` **interdit aux personnes malvoyantes de zoomer** sur mobile (non-conforme RGAA/WCAG et pénalisé par Lighthouse).
->    - ✅ Remplace toujours par : `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+> 3. **Éviter `user-scalable=no` dans la balise `viewport`** :
+>    `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">` **interdit aux personnes malvoyantes de zoomer** sur mobile (non-conforme RGAA/WCAG et pénalisé par Lighthouse).
+>    - ✅ Utilise toujours : `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
 ---
 

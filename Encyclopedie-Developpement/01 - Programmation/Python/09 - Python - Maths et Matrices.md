@@ -80,8 +80,7 @@ Une matrice $m \times n$ se représente en Python pur par une liste de listes (`
   ```
 
 > [!warning] Point de vigilance — Produit terme à terme vs vrai produit matriciel
-> Dans `MATH/Python/Les matrices/Multiplication_2x2.py`, tu avais calculé `A[i][j] * B[i][j]` (c'est le *produit de Hadamard*, terme à terme) et mis le résultat dans une liste plate 1D.
-> Le **vrai produit matriciel** $C = A \times B$ (pour $A$ de taille $m \times p$ et $B$ de taille $p \times n$) est défini par :
+> Attention à ne pas confondre la multiplication terme à terme (`A[i][j] * B[i][j]`, appelée *produit de Hadamard*) avec le **vrai produit matriciel** $C = A \times B$ (pour $A$ de taille $m \times p$ et $B$ de taille $p \times n$), défini par :
 > $$C_{i,j} = \sum_{k=0}^{p-1} A_{i,k} \cdot B_{k,j}$$
 > ```python
 > # ✅ Vrai produit matriciel général (m x p) * (p x n)
@@ -92,7 +91,7 @@ Une matrice $m \times n$ se représente en Python pur par une liste de listes (`
 >         for i in range(m)
 >     ]
 > ```
-> De même, dans `matriceSystemeLineaire.py`, l'inverse d'une matrice $2\times 2$ $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ n'est pas $\frac{1}{\det} A$, mais $\frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ !
+> De même, l'inverse d'une matrice $2\times 2$ $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ vaut $\frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ (on échange la diagonale principale et on inverse le signe des deux autres coefficients).
 
 ---
 

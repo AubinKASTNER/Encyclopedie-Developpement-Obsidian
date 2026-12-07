@@ -167,12 +167,9 @@ Un objet peut contenir un autre objet ou une `List<AutreClasse>`. C'est la tradu
 
 ---
 
-## 5. Le design pattern Singleton (que tu as noté en TODO dans `frmAccueil.cs` !)
+## 5. Le design pattern Singleton
 
-Dans `CreditCeleste2partie/CreditCeleste/CreditCeleste/frmAccueil.cs` ligne 26, tu avais écrit :
-`// il faut créer un singleton pour que l'utilisateur ne puisse pas ouvrir plusieurs fenêtres d'introduction`
-
-Voici comment implémenter un **Singleton** proprement en C# :
+Pour empêcher l'utilisateur d'ouvrir plusieurs instances d'une même fenêtre (par exemple une fenêtre d'introduction), on implémente un **Singleton** en C# :
 
 ```csharp
 public partial class frmIntroduction : Form
@@ -241,7 +238,7 @@ fen.BringToFront();
 ## 7. Points de vigilance
 
 > [!warning] Point de vigilance
-> 1. **Encapsulation brisée dans `DevoirC#/ClDevoir/ClDevoir/ClDevoir.cs`** : les attributs y avaient été laissés en `public` au lieu de `private`. Un attribut `public` peut être corrompu de n'importe où (`devoir.note = -50;`). Passe **toujours** les champs en `private` et expose des méthodes ou des propriétés contrôlées.
+> 1. **Ne jamais laisser d'attributs en `public`** : un attribut `public` brise l'encapsulation et peut être modifié sans contrôle de n'importe où (`devoir.note = -50;`). Passe **toujours** les champs en `private` et expose des méthodes ou des propriétés contrôlées.
 > 2. **Ne jamais renvoyer une référence mutable sans réfléchir** : `GetVendeurs()` renvoie la `List<Vendeur>` interne. Si l'appelant fait `.Clear()` dessus, il vide la concession ! Pour protéger la collection, on peut renvoyer `IReadOnlyList<Vendeur>` (ou `lesVendeurs.AsReadOnly()`).
 > 3. **Initialiser toutes les listes dans le constructeur** : déclare `private List<Vendeur> lesVendeurs = new List<Vendeur>();` ou initialise-la dans le constructeur pour éviter les `NullReferenceException`.
 

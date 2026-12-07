@@ -35,19 +35,18 @@ projets_bts:
 
 ---
 
-## ⚠️ Erreurs réelles repérées dans tes formulaires (et versions corrigées)
+## ⚠️ Pièges fréquents sur les formulaires HTML
 
-> [!warning] Point de vigilance — 6 pièges rencontrés dans tes TP
+> [!warning] Point de vigilance — 5 bonnes pratiques à respecter
 > 1. **`rows` et `cols` sur un `<input>`** : ces attributs n'existent **que sur `<textarea>`**, jamais sur `<input type="text">`.
 > 2. **`type="select"` sur une balise `<select>`** : `<select>` n'a pas d'attribut `type` ! Écris simplement `<select id="discipline" name="discipline">`.
-> 3. **`id` dupliqué et `for` ne correspondant pas à `id`** :
+> 3. **`id` unique et correspondance exacte `for` / `id`** :
 >    - Un `id` doit être **unique** dans toute la page.
 >    - Le `for` d'un `<label>` doit correspondre **exactement** (à la majuscule près) à l'`id` de son champ : ainsi, cliquer sur le libellé place automatiquement le curseur dans le champ (ou coche la case).
-> 4. **Deux checkboxes "Oui / Non" au lieu de boutons radio (`case_a_cocher.html`)** :
+> 4. **Boutons radio vs cases à cocher (`radio` vs `checkbox`)** :
 >    - Choix **exclusif** (1 seule réponse possible : Oui ou Non) $\rightarrow$ **`<input type="radio">`** partageant le **même `name`**.
 >    - Choix **multiples** (0, 1 ou plusieurs réponses : BTS, IUT, Autre) $\rightarrow$ **`<input type="checkbox">`** avec **`name="inscriptions[]"`**.
-> 5. **Nom de classe avec caractère spécial (`class="N&P"`)** : évite `&` dans les classes CSS (qui obligerait à l'échapper en `.N\&P` en CSS). Préfère le *kebab-case* : `class="nom-prenom"`.
-> 6. **`action="JPO.php"` dans `JPO/JPO.html`** : vérifie toujours que le fichier cible de `action="..."` existe bien (`JPO_resultat.php`).
+> 5. **Nommage des classes CSS** : évite les caractères spéciaux (`&`, espaces...) dans les attributs `class` (qui obligeraient à les échapper en CSS). Préfère le *kebab-case* : `class="nom-prenom"`.
 
 ---
 

@@ -28,13 +28,10 @@ projets_bts:
 
 > [!example] Dans tes projets BTS
 > - **Portfolio (`site_portfolio/script.js`)** : suppression du splash screen avec `setTimeout(() => introOverlay.remove(), 1000)` synchronisé sur la transition CSS de 1 seconde.
-> - **Diaporama (1SIO2 `P3_CODE4.html`)** : enchaînement d'images via `setTimeout("changeImage()", 1000)`.
+> - **Diaporama (1SIO2 `P3_CODE4.html`)** : enchaînement automatique d'images temporisé avec `setTimeout`.
 
-> [!warning] Point de vigilance — 2 bugs de timers repérés dans tes scripts de 1re année
-> 1. **`setTimeout("changeImage()", 1000)` dans `P3_CODE4.html`** :
->    Passer une **chaîne de caractères** à `setTimeout` déclenche un `eval()` caché (lent et bloqué par CSP). Passe **toujours une référence de fonction** : `setTimeout(changeImage, 1000)` (sans parenthèses !).
-> 2. **`setTimeout()` sans argument dans `Exercice1.html`** :
->    Appeler `setTimeout()` sans callback ni délai ne fait rien et déclenche une erreur selon les moteurs.
+> [!warning] Point de vigilance — Passer une fonction à `setTimeout`, jamais une chaîne
+> Ne passe jamais une **chaîne de caractères** à `setTimeout("changeImage()", 1000)` : cela déclenche un `eval()` caché (lent et bloqué par CSP). Passe **toujours une référence de fonction** : `setTimeout(changeImage, 1000)` (sans parenthèses !) ou une fonction fléchée `setTimeout(() => changeImage(), 1000)`.
 
 ---
 

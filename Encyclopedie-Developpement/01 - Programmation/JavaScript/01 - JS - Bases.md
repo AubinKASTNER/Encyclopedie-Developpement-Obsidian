@@ -46,7 +46,7 @@ document.title = messages[Math.floor(Math.random() * messages.length)];
 
 ### 1. `const` vs `let` vs `var` (pourquoi abandonner `var` ?)
 
-Tu as utilisé `var` en 1re année et `const` dans ton portfolio, mais tu n'as encore jamais utilisé **`let`**. Voici la règle simple à appliquer partout :
+Voici la règle simple à appliquer partout pour choisir entre `const`, `let` et `var` :
 
 | Mot-clé | Portée (*scope*) | Réassignable ? | Quand l'utiliser |
 | :--- | :--- | :---: | :--- |
@@ -68,7 +68,7 @@ essais++;
 > - `"5" == 5` vaut `true`
 > - `null == undefined` vaut `true`
 >
-> Dans ton `site_portfolio/script.js` ligne 80, tu as écrit `if (event.target == modal)` : préfère **systématiquement `===` et `!==`** (égalité stricte de valeur ET de type) !
+> Préfère **systématiquement `===` et `!==`** (égalité stricte de valeur ET de type) à `==` / `!=` !
 
 ### 3. Template literals (backticks `` ` ``) et objets littéraux
 

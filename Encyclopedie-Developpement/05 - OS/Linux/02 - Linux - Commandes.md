@@ -84,11 +84,9 @@ stat Strasbourg.bretzel
 file image_renommee.txt
 ```
 
-> [!warning] Points de vigilance — 3 confusions vues dans tes TP BTS !
-> Lors de tes TP `COURS_TP_LINUX_2` et `TP-SYSTEME_LINUX`, trois petites erreurs s'étaient glissées dans tes réponses. Retiens bien la vraie définition pour l'examen :
-> - **`ls -R` (majuscule)** = **Récursif** (affiche le dossier et tous ses sous-dossiers). C'est **`-r` (minuscule)** qui signifie *reverse* (ordre inversé) !
-> - **`ls -h`** = **Human-readable** (affiche `4.0K`, `12M` au lieu d'octets bruts). Ce n'est pas le tri alphabétique (qui est le comportement par défaut de `ls`).
-> - **`touch`** crée un fichier **vide** (et non un fichier *vidéo* !) ou met à jour sa date de dernière modification s'il existe déjà.
+> [!warning] Points de vigilance sur les options de `ls`
+> - **`ls -R` (majuscule)** = **Récursif** (affiche le dossier et tous ses sous-dossiers). C'est **`-r` (minuscule)** qui signifie *reverse* (ordre inversé).
+> - **`ls -h`** = **Human-readable** (affiche `4.0K`, `12M` au lieu d'octets bruts). Le tri alphabétique est déjà le comportement par défaut de `ls`.
 
 ---
 

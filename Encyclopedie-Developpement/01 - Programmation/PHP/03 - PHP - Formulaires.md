@@ -50,12 +50,11 @@ if ($email === false) {
 > - **`site_portfolio/last version/login.php`** : détection de la méthode HTTP avec `$_SERVER["REQUEST_METHOD"] === "POST"`.
 
 > [!warning] Point de vigilance — Accès direct à `$_POST` sans vérification ni échappement
-> Dans `TP2_IHM_AUBIN_KASTNER/script.php` et `JPO/JPO_resultat.php`, tu lis directement `$_POST['nom']` ou `$_POST['checkbox']` puis tu fais `echo $nom;` :
+> Lire directement `$_POST['nom']` ou `$_POST['checkbox']` puis afficher `echo $nom;` expose à deux risques :
 > 1. Si l'utilisateur ouvre la page sans soumettre le formulaire (ou ne coche aucune case), PHP lève un **Warning `Undefined array key`** puis un **`foreach() argument must be of type array|object, null given`**.
-> 2. Afficher directement `$nom` sans `htmlspecialchars()` ouvre une **faille XSS** (voir [[11 - PHP - Sécurité]]).
-> 3. Dans `JPO/JPO.html`, l'attribut `action="JPO.php"` pointait vers un fichier inexistant au lieu de `JPO_resultat.php` !
+> 2. Afficher directement une saisie sans `htmlspecialchars()` ouvre une **faille XSS** (voir [[11 - PHP - Sécurité]]).
 
-### Version corrigée et sécurisée de `script.php`
+### Exemple complet de traitement sécurisé d'un formulaire POST
 
 ```php
 <?php

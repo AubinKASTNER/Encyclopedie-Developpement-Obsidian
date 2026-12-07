@@ -60,14 +60,10 @@ class Panier {
 }
 ```
 
-> [!warning] Point de vigilance — Propriétés inexistantes dans `****/Voiture/index.php`
-> Dans `****/Voiture/index.php`, la classe `Option` ne possède que `public string $nom;`, mais dans `Voiture::calculerTotal()` tu as écrit :
-> ```php
-> $total += $option->prix * $option->quantite; // ❌ Warning : Undefined property Option::$prix / $quantite
-> ```
-> De plus, mettre toutes les propriétés en `public` casse l'**encapsulation** : n'importe qui peut écrire `$produit->prix = -500;` sans contrôle !
+> [!tip] Bonne pratique — Encapsulation et PHP 8+ Property Promotion
+> Mettre toutes les propriétés en `public` casse l'**encapsulation** : n'importe quel code extérieur peut écrire `$produit->prix = -500;` sans contrôle. Il vaut mieux déclarer les propriétés en `private`, valider les invariants dans le constructeur et exposer des méthodes métier ou accesseurs ciblés.
 
-### Version corrigée et moderne (PHP 8+ Property Promotion + encapsulation)
+### Version moderne avec encapsulation (PHP 8+ Property Promotion)
 
 ```php
 <?php

@@ -88,17 +88,17 @@ nombres = re.findall(r"\d+", "Salle C014, 28 formations en 2026")
 
 ## 3. Points de vigilance
 
-> [!warning] Point de vigilance — Pièges repérés dans tes fichiers BTS
+> [!warning] Point de vigilance — Pièges classiques sur les bases
 >
-> 1. **Parenthèses au lieu d'accolades dans une f-string** (`MATH/Python/CCF_BLANC1.py`) :
+> 1. **Accolades `{}` obligatoires dans une f-string** :
 >    ```python
->    # ❌ Ce que tu avais écrit (affiche littéralement "(i + 1)er pli" !)
->    print(f"(i + 1)er pli : {paquetA[i]} > {paquetB[i]} donc A gagne 1 point")
->    # ✅ Version corrigée (avec accolades {} et attention au copier-coller sur le else !)
->    print(f"{i + 1}er pli : {paquetA[i]} > {paquetB[i]} donc A gagne 1 point")
+>    # ❌ Affiche littéralement "(i + 1)er pli"
+>    print(f"(i + 1)er pli : {paquetA[i]} > {paquetB[i]}")
+>    # ✅ Les expressions à évaluer doivent être entre accolades {}
+>    print(f"{i + 1}er pli : {paquetA[i]} > {paquetB[i]}")
 >    ```
-> 2. **Import sauvage `from random import *`** (`CCF_BLANC1.py`, `jeu.py`) :
->    Pollue l'espace de noms global et risque d'écraser des fonctions existantes. Préfère toujours `import random` (puis `random.randint(...)`) ou `from random import randint`.
+> 2. **Éviter l'import générique `from module import *`** :
+>    Il pollue l'espace de noms global et risque d'écraser des fonctions existantes. Préfère toujours `import random` (puis `random.randint(...)`) ou `from random import randint`.
 
 > [!nav] Continuer la lecture
 > [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[02 - Python - Conditions|Conditions →]]

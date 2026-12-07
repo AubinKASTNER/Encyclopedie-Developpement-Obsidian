@@ -64,5 +64,5 @@ projets_bts:
 
 1. Consolider les réflexes de sécurité de base (`??`, `htmlspecialchars`, `declare(strict_types=1)`) dans [[01 - PHP - Bases]], [[02 - PHP - Fonctions]] et [[03 - PHP - Formulaires]].
 2. Maîtriser les sessions, l'authentification et le dialogue sécurisé avec MariaDB/PostgreSQL via [[04 - PHP - Sessions]], [[05 - PHP - Authentification]] et [[06 - PHP - PDO]].
-3. Finaliser l'architecture objet et MVC de ton projet **eduQuiz** avec [[07 - PHP - POO]], [[08 - PHP - Namespaces]], [[09 - PHP - MVC]], [[10 - PHP - Routage]] et [[11 - PHP - Sécurité]].
+3. Maîtriser l'architecture objet et MVC (comme dans le projet **eduQuiz**) avec [[07 - PHP - POO]], [[08 - PHP - Namespaces]], [[09 - PHP - MVC]], [[10 - PHP - Routage]] et [[11 - PHP - Sécurité]].
 4. Industrialiser ton code avec [[12 - PHP - PHPUnit]] et [[13 - PHP - Doxygen et CI]], puis découvrir la puissance d'un framework complet dans [[14 - PHP - Symfony]].

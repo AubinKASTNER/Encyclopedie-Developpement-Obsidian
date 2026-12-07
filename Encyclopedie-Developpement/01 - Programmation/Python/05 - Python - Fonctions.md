@@ -119,21 +119,15 @@ Une fonction **récursive** s'appelle elle-même sur un sous-problème plus peti
 
 Python permet d'indiquer les types attendus des paramètres et du retour (PEP 484). L'interpréteur ne les bloque pas à l'exécution, mais ton IDE (PyCharm/VS Code) et des outils comme `mypy` détectent les bugs avant même de lancer le code !
 
-> [!warning] Point de vigilance — Erreur d'annotation dans `matriceSystemeLineaire.py`
-> Dans `MATH/Python/matriceSystemeLineaire.py`, tu avais essayé d'annoter une matrice 2D ainsi :
+> [!tip] Bonne pratique — Annoter une matrice 2D (Python 3.9+)
+> Les types simples comme `float` ne sont pas indexables (`float[...]` lèverait une `TypeError`). Une matrice de flottants s'annote comme une liste de listes de `float`, idéalement via un alias de type :
 > ```python
-> # ❌ TypeError à l'exécution : 'type' object is not subscriptable sur float[...]
-> def determinant(A : float[[], []]) -> float:
-> ```
-> **Correction (Python 3.9+)** : une matrice de flottants est une liste de listes de `float` :
-> ```python
-> # ✅ Annotation valide et lisible (on peut même créer un alias de type)
 > Matrice = list[list[float]]
 >
 > def determinant(A: Matrice) -> float:
 >     return (A[0][0] * A[1][1]) - (A[0][1] * A[1][0])
 > ```
-> Tu peux aussi utiliser `int | None` (Python 3.10+) pour un retour potentiellement `None`, `dict[str, int]`, `tuple[bool, str]`, etc.
+> On peut aussi utiliser `int | None` (Python 3.10+) pour un retour potentiellement `None`, `dict[str, int]`, `tuple[bool, str]`, etc.
 
 > [!nav] Continuer la lecture
 > [[04 - Python - Exceptions|← Exceptions]] [[00 - Index Python|Index Python]] [[00 - Accueil|Accueil]] [[06 - Python - Lambdas|Lambdas →]]
